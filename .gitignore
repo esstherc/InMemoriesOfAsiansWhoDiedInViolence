@@ -1,0 +1,7 @@
+# Not part of the published site
+.DS_Store
+*.bak*
+*.life-version
+# Photos not used on the site
+photos/_old/
+photos/2026-011/
