@@ -555,6 +555,7 @@
     initMediaFilter(lang);
     initGalleries(lang);
     document.title = page.title;
+    (window.dataLayer = window.dataLayer || []).push({ event: "virtual_page_view", page_path: "/" + rest, page_location: location.href, page_title: page.title, page_language: lang });
     document.querySelector('[data-home]').setAttribute("href", "#/" + lang + "/");
     document.querySelector('[data-skip]').textContent = t.skip;
     var nc = document.querySelector('[data-nav="coverage"]'), na = document.querySelector('[data-nav="about"]');
