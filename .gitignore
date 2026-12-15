@@ -10,3 +10,5 @@ __pycache__/
 research-agent/local/
 .research-state/
 .research-output/
+editor/local/
+*.draft.json

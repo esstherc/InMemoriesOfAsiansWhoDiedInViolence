@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>纪念录 · Memorial Editor</title>
+<link rel="stylesheet" href="editor.css">
+<script defer src="editor.js"></script>
+</head>
+<body>
+<header><strong><i></i> <span id="brand">纪念录</span></strong><span id="status" role="status"></span><button id="lang">English</button></header>
+<div id="workspace" hidden>
+<aside><button id="add" class="primary"></button><input id="query" type="search"><nav id="list"></nav></aside>
+<main>
+<div id="top"><small id="identity"></small><h1 id="name"></h1><nav id="tabs"></nav></div>
+<section id="panel"></section>
+<footer><button id="import"></button><input id="draft" type="file" accept=".json" hidden>
+<button id="export"></button><span></span><button id="check"></button><button id="preview"></button><button id="save" class="primary"></button></footer>
+</main></div>
+<dialog><div class="row"><h2></h2><button id="close">×</button></div><div id="result"></div></dialog>
+<noscript>请通过 Python 启动编辑器并启用 JavaScript。Run editor.py and enable JavaScript.</noscript>
+</body></html>

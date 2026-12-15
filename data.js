@@ -248,6 +248,16 @@ window.ASIAN_DATA = {
    ],
    "media": [
     {
+     "outlet": "Newsweek",
+     "kind": "national",
+     "title": "Jacky Liang’s Cousin Reveals Potential Donation Plans as Fundraiser Paused",
+     "url": "https://www.newsweek.com/jacky-liang-cousin-donation-pause-update-12821625",
+     "date": "2026-12-14",
+     "lang": "en",
+     "type": "legal",
+     "us": true
+    },
+    {
      "outlet": "Brooklyn District Attorney",
      "kind": "official",
      "title": "Brooklyn Teenager to be Prosecuted as an Adult for Murder and Other Charges in Fatal Beating of Subway Passenger",
