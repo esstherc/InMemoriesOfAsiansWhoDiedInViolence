@@ -199,7 +199,10 @@ def build_claude_payload(task, policy, previously_reported, config):
 
 def parse_claude_response(response, task):
     if not isinstance(response, dict) or response.get("stop_reason") != "end_turn":
-        raise ProviderResponseError("NewAPI Claude response was incomplete or did not finish.")
+        reason = response.get("stop_reason", "unknown") if isinstance(response, dict) else "invalid_response"
+        if reason not in ("max_tokens", "pause_turn", "tool_use", "stop_sequence", "unknown", "invalid_response"):
+            reason = "other"
+        raise ProviderResponseError(f"NewAPI Claude response ended with {reason}; report incomplete.")
     queries, observed, opened, text_parts = [], set(), set(), []
     search_uses, fetch_uses = 0, 0
     uses = {}
