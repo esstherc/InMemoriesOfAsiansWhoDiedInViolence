@@ -7122,6 +7122,60 @@ window.ASIAN_DATA = {
      }
     },
     {
+     "date": "2026-05-28",
+     "en": "A Fulton County judge halted further hearings because the defense had only one of the two death-penalty-qualified lawyers required for this case.",
+     "zh": "Fulton 县法官暂停后续听证，因为辩方当时只有一名具备死刑案件资格的律师，未达到此案需要的两名律师。",
+     "src": {
+      "label": "WSB-TV",
+      "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/"
+     }
+    },
+    {
+     "date": "2025-03-10",
+     "en": "The judge ruled that statements made after the arrest and during the Cherokee County guilty plea could be used at the Fulton County trial, while leaving room for objections to specific passages.",
+     "zh": "法官裁定，枪手被捕后的陈述及在 Cherokee 县认罪时的陈述可以用于 Fulton 县审判，但仍可对其中具体段落提出异议。",
+     "src": {
+      "label": "AP",
+      "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd"
+     }
+    },
+    {
+     "date": "2024-08-01",
+     "en": "The defense filed a motion to exclude statements made to investigators after the arrest.",
+     "zh": "辩方提交动议，请求排除枪手被捕后向调查人员作出的陈述。",
+     "src": {
+      "label": "Fulton County Superior Court filing (via Courthouse News)",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf"
+     }
+    },
+    {
+     "date": "2024-03-16",
+     "en": "Three years after the killings, WABE reported no trial date. It attributed delays in part to the pandemic court backlog and the judge's work on another long-running case.",
+     "zh": "案发三年后，WABE 报道此案仍未定审判日期；部分拖延与疫情造成的法院积压，以及法官同时负责另一宗长期审判有关。",
+     "src": {
+      "label": "WABE",
+      "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/"
+     }
+    },
+    {
+     "date": "2023-08-21",
+     "en": "A Fulton County motions hearing addressed prosecutors' request to use statements made after the arrest as evidence.",
+     "zh": "Fulton 县举行了动议听证，讨论检方要求将枪手被捕后所作陈述作为证据的请求。",
+     "src": {
+      "label": "Atlanta News First",
+      "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/"
+     }
+    },
+    {
+     "date": "2022-10-06",
+     "en": "The judge granted prosecutors' request to postpone a trial planned for October 17, 2022, moving its anticipated start to January 2023.",
+     "zh": "法官同意检方请求，推迟原定于 2022 年 10 月 17 日开始的审判，当时预计改到 2023 年 1 月。",
+     "src": {
+      "label": "WABE",
+      "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/"
+     }
+    },
+    {
      "date": "2021-08-30",
      "en": "The Fulton County district attorney filed notice that she would seek hate-crime sentencing enhancements.",
      "zh": "Fulton 县地区检察官提交通知，表示将寻求仇恨犯罪量刑加重。",
@@ -7184,6 +7238,13 @@ window.ASIAN_DATA = {
      "date": "2026-05-28"
     },
     {
+     "outlet": "WSB-TV",
+     "kind": "local_tv",
+     "title": "Judge halts proceedings in Atlanta spa shooting trial",
+     "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/",
+     "date": "2026-05-28"
+    },
+    {
      "outlet": "Philippine Daily Inquirer USA",
      "kind": "community",
      "title": "Atlanta spa shooting: AAPI community faces stalled trial, fading support",
@@ -7196,6 +7257,41 @@ window.ASIAN_DATA = {
      "title": "Atlanta spa shooter's confession allowed in death penalty trial",
      "url": "https://www.courthousenews.com/atlanta-spa-shooters-confession-allowed-in-death-penalty-trial/",
      "date": "2025-03-10"
+    },
+    {
+     "outlet": "AP",
+     "kind": "national",
+     "title": "Statements man charged in Atlanta spa killings made post-arrest can be used at trial, judge rules",
+     "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd",
+     "date": "2025-03-10"
+    },
+    {
+     "outlet": "Fulton County Superior Court filing (via Courthouse News)",
+     "kind": "official",
+     "title": "Defense motion to suppress statements",
+     "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf",
+     "date": "2024-08-01"
+    },
+    {
+     "outlet": "WABE",
+     "kind": "local_news",
+     "title": "Death penalty trial for accused Atlanta spa shooter in limbo",
+     "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/",
+     "date": "2024-03-16"
+    },
+    {
+     "outlet": "Atlanta News First",
+     "kind": "local_tv",
+     "title": "Prosecutors seek to admit Atlanta spa shooter's alleged confession",
+     "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/",
+     "date": "2023-08-21"
+    },
+    {
+     "outlet": "WABE",
+     "kind": "local_news",
+     "title": "Fulton County trial for Atlanta spa shootings delayed",
+     "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/",
+     "date": "2022-10-06"
     },
     {
      "outlet": "Atlanta News First",
@@ -7286,7 +7382,7 @@ window.ASIAN_DATA = {
    "photos": [],
    "ready": false,
    "tally": {
-    "mainstream": 13,
+    "mainstream": 14,
     "mainstream_outlets": [
      "11Alive",
      "AP",
@@ -7300,18 +7396,21 @@ window.ASIAN_DATA = {
      "PBS NewsHour",
      "The Boston Globe",
      "WABE",
-     "WRDW"
+     "WRDW",
+     "WSB-TV"
     ],
     "tracked": [
+     "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
      "CBS News",
-     "FOX 5 Atlanta"
+     "FOX 5 Atlanta",
+     "WABE"
     ],
     "community": [
      "Philippine Daily Inquirer USA"
     ],
-    "total": 20
+    "total": 26
    },
    "last_checked": "2026-12-16",
    "archive": null
@@ -7356,6 +7455,60 @@ window.ASIAN_DATA = {
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
+     }
+    },
+    {
+     "date": "2026-05-28",
+     "en": "A Fulton County judge halted further hearings because the defense had only one of the two death-penalty-qualified lawyers required for this case.",
+     "zh": "Fulton 县法官暂停后续听证，因为辩方当时只有一名具备死刑案件资格的律师，未达到此案需要的两名律师。",
+     "src": {
+      "label": "WSB-TV",
+      "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/"
+     }
+    },
+    {
+     "date": "2025-03-10",
+     "en": "The judge ruled that statements made after the arrest and during the Cherokee County guilty plea could be used at the Fulton County trial, while leaving room for objections to specific passages.",
+     "zh": "法官裁定，枪手被捕后的陈述及在 Cherokee 县认罪时的陈述可以用于 Fulton 县审判，但仍可对其中具体段落提出异议。",
+     "src": {
+      "label": "AP",
+      "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd"
+     }
+    },
+    {
+     "date": "2024-08-01",
+     "en": "The defense filed a motion to exclude statements made to investigators after the arrest.",
+     "zh": "辩方提交动议，请求排除枪手被捕后向调查人员作出的陈述。",
+     "src": {
+      "label": "Fulton County Superior Court filing (via Courthouse News)",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf"
+     }
+    },
+    {
+     "date": "2024-03-16",
+     "en": "Three years after the killings, WABE reported no trial date. It attributed delays in part to the pandemic court backlog and the judge's work on another long-running case.",
+     "zh": "案发三年后，WABE 报道此案仍未定审判日期；部分拖延与疫情造成的法院积压，以及法官同时负责另一宗长期审判有关。",
+     "src": {
+      "label": "WABE",
+      "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/"
+     }
+    },
+    {
+     "date": "2023-08-21",
+     "en": "A Fulton County motions hearing addressed prosecutors' request to use statements made after the arrest as evidence.",
+     "zh": "Fulton 县举行了动议听证，讨论检方要求将枪手被捕后所作陈述作为证据的请求。",
+     "src": {
+      "label": "Atlanta News First",
+      "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/"
+     }
+    },
+    {
+     "date": "2022-10-06",
+     "en": "The judge granted prosecutors' request to postpone a trial planned for October 17, 2022, moving its anticipated start to January 2023.",
+     "zh": "法官同意检方请求，推迟原定于 2022 年 10 月 17 日开始的审判，当时预计改到 2023 年 1 月。",
+     "src": {
+      "label": "WABE",
+      "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/"
      }
     },
     {
@@ -7421,6 +7574,13 @@ window.ASIAN_DATA = {
      "date": "2026-05-28"
     },
     {
+     "outlet": "WSB-TV",
+     "kind": "local_tv",
+     "title": "Judge halts proceedings in Atlanta spa shooting trial",
+     "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/",
+     "date": "2026-05-28"
+    },
+    {
      "outlet": "Philippine Daily Inquirer USA",
      "kind": "community",
      "title": "Atlanta spa shooting: AAPI community faces stalled trial, fading support",
@@ -7433,6 +7593,41 @@ window.ASIAN_DATA = {
      "title": "Atlanta spa shooter's confession allowed in death penalty trial",
      "url": "https://www.courthousenews.com/atlanta-spa-shooters-confession-allowed-in-death-penalty-trial/",
      "date": "2025-03-10"
+    },
+    {
+     "outlet": "AP",
+     "kind": "national",
+     "title": "Statements man charged in Atlanta spa killings made post-arrest can be used at trial, judge rules",
+     "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd",
+     "date": "2025-03-10"
+    },
+    {
+     "outlet": "Fulton County Superior Court filing (via Courthouse News)",
+     "kind": "official",
+     "title": "Defense motion to suppress statements",
+     "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf",
+     "date": "2024-08-01"
+    },
+    {
+     "outlet": "WABE",
+     "kind": "local_news",
+     "title": "Death penalty trial for accused Atlanta spa shooter in limbo",
+     "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/",
+     "date": "2024-03-16"
+    },
+    {
+     "outlet": "Atlanta News First",
+     "kind": "local_tv",
+     "title": "Prosecutors seek to admit Atlanta spa shooter's alleged confession",
+     "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/",
+     "date": "2023-08-21"
+    },
+    {
+     "outlet": "WABE",
+     "kind": "local_news",
+     "title": "Fulton County trial for Atlanta spa shootings delayed",
+     "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/",
+     "date": "2022-10-06"
     },
     {
      "outlet": "Atlanta News First",
@@ -7538,7 +7733,7 @@ window.ASIAN_DATA = {
    ],
    "ready": false,
    "tally": {
-    "mainstream": 12,
+    "mainstream": 13,
     "mainstream_outlets": [
      "11Alive",
      "AP",
@@ -7551,19 +7746,22 @@ window.ASIAN_DATA = {
      "PBS NewsHour",
      "The Boston Globe",
      "WABE",
-     "WRDW"
+     "WRDW",
+     "WSB-TV"
     ],
     "tracked": [
+     "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
      "CBS News",
-     "FOX 5 Atlanta"
+     "FOX 5 Atlanta",
+     "WABE"
     ],
     "community": [
      "AsAmNews",
      "Philippine Daily Inquirer USA"
     ],
-    "total": 20
+    "total": 26
    },
    "last_checked": "2026-12-16",
    "archive": null
@@ -7608,6 +7806,60 @@ window.ASIAN_DATA = {
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
+     }
+    },
+    {
+     "date": "2026-05-28",
+     "en": "A Fulton County judge halted further hearings because the defense had only one of the two death-penalty-qualified lawyers required for this case.",
+     "zh": "Fulton 县法官暂停后续听证，因为辩方当时只有一名具备死刑案件资格的律师，未达到此案需要的两名律师。",
+     "src": {
+      "label": "WSB-TV",
+      "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/"
+     }
+    },
+    {
+     "date": "2025-03-10",
+     "en": "The judge ruled that statements made after the arrest and during the Cherokee County guilty plea could be used at the Fulton County trial, while leaving room for objections to specific passages.",
+     "zh": "法官裁定，枪手被捕后的陈述及在 Cherokee 县认罪时的陈述可以用于 Fulton 县审判，但仍可对其中具体段落提出异议。",
+     "src": {
+      "label": "AP",
+      "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd"
+     }
+    },
+    {
+     "date": "2024-08-01",
+     "en": "The defense filed a motion to exclude statements made to investigators after the arrest.",
+     "zh": "辩方提交动议，请求排除枪手被捕后向调查人员作出的陈述。",
+     "src": {
+      "label": "Fulton County Superior Court filing (via Courthouse News)",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf"
+     }
+    },
+    {
+     "date": "2024-03-16",
+     "en": "Three years after the killings, WABE reported no trial date. It attributed delays in part to the pandemic court backlog and the judge's work on another long-running case.",
+     "zh": "案发三年后，WABE 报道此案仍未定审判日期；部分拖延与疫情造成的法院积压，以及法官同时负责另一宗长期审判有关。",
+     "src": {
+      "label": "WABE",
+      "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/"
+     }
+    },
+    {
+     "date": "2023-08-21",
+     "en": "A Fulton County motions hearing addressed prosecutors' request to use statements made after the arrest as evidence.",
+     "zh": "Fulton 县举行了动议听证，讨论检方要求将枪手被捕后所作陈述作为证据的请求。",
+     "src": {
+      "label": "Atlanta News First",
+      "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/"
+     }
+    },
+    {
+     "date": "2022-10-06",
+     "en": "The judge granted prosecutors' request to postpone a trial planned for October 17, 2022, moving its anticipated start to January 2023.",
+     "zh": "法官同意检方请求，推迟原定于 2022 年 10 月 17 日开始的审判，当时预计改到 2023 年 1 月。",
+     "src": {
+      "label": "WABE",
+      "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/"
      }
     },
     {
@@ -7673,6 +7925,13 @@ window.ASIAN_DATA = {
      "date": "2026-05-28"
     },
     {
+     "outlet": "WSB-TV",
+     "kind": "local_tv",
+     "title": "Judge halts proceedings in Atlanta spa shooting trial",
+     "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/",
+     "date": "2026-05-28"
+    },
+    {
      "outlet": "Philippine Daily Inquirer USA",
      "kind": "community",
      "title": "Atlanta spa shooting: AAPI community faces stalled trial, fading support",
@@ -7685,6 +7944,41 @@ window.ASIAN_DATA = {
      "title": "Atlanta spa shooter's confession allowed in death penalty trial",
      "url": "https://www.courthousenews.com/atlanta-spa-shooters-confession-allowed-in-death-penalty-trial/",
      "date": "2025-03-10"
+    },
+    {
+     "outlet": "AP",
+     "kind": "national",
+     "title": "Statements man charged in Atlanta spa killings made post-arrest can be used at trial, judge rules",
+     "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd",
+     "date": "2025-03-10"
+    },
+    {
+     "outlet": "Fulton County Superior Court filing (via Courthouse News)",
+     "kind": "official",
+     "title": "Defense motion to suppress statements",
+     "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf",
+     "date": "2024-08-01"
+    },
+    {
+     "outlet": "WABE",
+     "kind": "local_news",
+     "title": "Death penalty trial for accused Atlanta spa shooter in limbo",
+     "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/",
+     "date": "2024-03-16"
+    },
+    {
+     "outlet": "Atlanta News First",
+     "kind": "local_tv",
+     "title": "Prosecutors seek to admit Atlanta spa shooter's alleged confession",
+     "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/",
+     "date": "2023-08-21"
+    },
+    {
+     "outlet": "WABE",
+     "kind": "local_news",
+     "title": "Fulton County trial for Atlanta spa shootings delayed",
+     "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/",
+     "date": "2022-10-06"
     },
     {
      "outlet": "Atlanta News First",
@@ -7783,7 +8077,7 @@ window.ASIAN_DATA = {
    ],
    "ready": false,
    "tally": {
-    "mainstream": 13,
+    "mainstream": 14,
     "mainstream_outlets": [
      "11Alive",
      "AP",
@@ -7797,18 +8091,21 @@ window.ASIAN_DATA = {
      "PBS NewsHour",
      "The Boston Globe",
      "WABE",
-     "WRDW"
+     "WRDW",
+     "WSB-TV"
     ],
     "tracked": [
+     "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
      "CBS News",
-     "FOX 5 Atlanta"
+     "FOX 5 Atlanta",
+     "WABE"
     ],
     "community": [
      "Philippine Daily Inquirer USA"
     ],
-    "total": 20
+    "total": 26
    },
    "last_checked": "2026-12-16",
    "archive": null
@@ -7853,6 +8150,60 @@ window.ASIAN_DATA = {
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
+     }
+    },
+    {
+     "date": "2026-05-28",
+     "en": "A Fulton County judge halted further hearings because the defense had only one of the two death-penalty-qualified lawyers required for this case.",
+     "zh": "Fulton 县法官暂停后续听证，因为辩方当时只有一名具备死刑案件资格的律师，未达到此案需要的两名律师。",
+     "src": {
+      "label": "WSB-TV",
+      "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/"
+     }
+    },
+    {
+     "date": "2025-03-10",
+     "en": "The judge ruled that statements made after the arrest and during the Cherokee County guilty plea could be used at the Fulton County trial, while leaving room for objections to specific passages.",
+     "zh": "法官裁定，枪手被捕后的陈述及在 Cherokee 县认罪时的陈述可以用于 Fulton 县审判，但仍可对其中具体段落提出异议。",
+     "src": {
+      "label": "AP",
+      "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd"
+     }
+    },
+    {
+     "date": "2024-08-01",
+     "en": "The defense filed a motion to exclude statements made to investigators after the arrest.",
+     "zh": "辩方提交动议，请求排除枪手被捕后向调查人员作出的陈述。",
+     "src": {
+      "label": "Fulton County Superior Court filing (via Courthouse News)",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf"
+     }
+    },
+    {
+     "date": "2024-03-16",
+     "en": "Three years after the killings, WABE reported no trial date. It attributed delays in part to the pandemic court backlog and the judge's work on another long-running case.",
+     "zh": "案发三年后，WABE 报道此案仍未定审判日期；部分拖延与疫情造成的法院积压，以及法官同时负责另一宗长期审判有关。",
+     "src": {
+      "label": "WABE",
+      "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/"
+     }
+    },
+    {
+     "date": "2023-08-21",
+     "en": "A Fulton County motions hearing addressed prosecutors' request to use statements made after the arrest as evidence.",
+     "zh": "Fulton 县举行了动议听证，讨论检方要求将枪手被捕后所作陈述作为证据的请求。",
+     "src": {
+      "label": "Atlanta News First",
+      "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/"
+     }
+    },
+    {
+     "date": "2022-10-06",
+     "en": "The judge granted prosecutors' request to postpone a trial planned for October 17, 2022, moving its anticipated start to January 2023.",
+     "zh": "法官同意检方请求，推迟原定于 2022 年 10 月 17 日开始的审判，当时预计改到 2023 年 1 月。",
+     "src": {
+      "label": "WABE",
+      "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/"
      }
     },
     {
@@ -7918,6 +8269,13 @@ window.ASIAN_DATA = {
      "date": "2026-05-28"
     },
     {
+     "outlet": "WSB-TV",
+     "kind": "local_tv",
+     "title": "Judge halts proceedings in Atlanta spa shooting trial",
+     "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/",
+     "date": "2026-05-28"
+    },
+    {
      "outlet": "Philippine Daily Inquirer USA",
      "kind": "community",
      "title": "Atlanta spa shooting: AAPI community faces stalled trial, fading support",
@@ -7930,6 +8288,41 @@ window.ASIAN_DATA = {
      "title": "Atlanta spa shooter's confession allowed in death penalty trial",
      "url": "https://www.courthousenews.com/atlanta-spa-shooters-confession-allowed-in-death-penalty-trial/",
      "date": "2025-03-10"
+    },
+    {
+     "outlet": "AP",
+     "kind": "national",
+     "title": "Statements man charged in Atlanta spa killings made post-arrest can be used at trial, judge rules",
+     "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd",
+     "date": "2025-03-10"
+    },
+    {
+     "outlet": "Fulton County Superior Court filing (via Courthouse News)",
+     "kind": "official",
+     "title": "Defense motion to suppress statements",
+     "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf",
+     "date": "2024-08-01"
+    },
+    {
+     "outlet": "WABE",
+     "kind": "local_news",
+     "title": "Death penalty trial for accused Atlanta spa shooter in limbo",
+     "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/",
+     "date": "2024-03-16"
+    },
+    {
+     "outlet": "Atlanta News First",
+     "kind": "local_tv",
+     "title": "Prosecutors seek to admit Atlanta spa shooter's alleged confession",
+     "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/",
+     "date": "2023-08-21"
+    },
+    {
+     "outlet": "WABE",
+     "kind": "local_news",
+     "title": "Fulton County trial for Atlanta spa shootings delayed",
+     "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/",
+     "date": "2022-10-06"
     },
     {
      "outlet": "Atlanta News First",
@@ -8028,7 +8421,7 @@ window.ASIAN_DATA = {
    ],
    "ready": false,
    "tally": {
-    "mainstream": 13,
+    "mainstream": 14,
     "mainstream_outlets": [
      "11Alive",
      "AP",
@@ -8042,18 +8435,21 @@ window.ASIAN_DATA = {
      "PBS NewsHour",
      "The Boston Globe",
      "WABE",
-     "WRDW"
+     "WRDW",
+     "WSB-TV"
     ],
     "tracked": [
+     "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
      "CBS News",
-     "FOX 5 Atlanta"
+     "FOX 5 Atlanta",
+     "WABE"
     ],
     "community": [
      "Philippine Daily Inquirer USA"
     ],
-    "total": 20
+    "total": 26
    },
    "last_checked": "2026-12-16",
    "archive": null
@@ -8280,16 +8676,16 @@ window.ASIAN_DATA = {
     "tracked": 3
    },
    {
-    "outlet": "CBS News",
+    "outlet": "AP",
     "kind": "national",
     "cases": 4,
     "tracked": 2
    },
    {
-    "outlet": "AP",
+    "outlet": "CBS News",
     "kind": "national",
     "cases": 4,
-    "tracked": 1
+    "tracked": 2
    },
    {
     "outlet": "FOX 5 New York",
@@ -8412,6 +8808,12 @@ window.ASIAN_DATA = {
     "tracked": 1
    },
    {
+    "outlet": "WABE",
+    "kind": "local_news",
+    "cases": 2,
+    "tracked": 1
+   },
+   {
     "outlet": "11Alive",
     "kind": "local_tv",
     "cases": 2,
@@ -8444,12 +8846,6 @@ window.ASIAN_DATA = {
    {
     "outlet": "The Boston Globe",
     "kind": "national",
-    "cases": 2,
-    "tracked": 0
-   },
-   {
-    "outlet": "WABE",
-    "kind": "local_news",
     "cases": 2,
     "tracked": 0
    },
@@ -8935,6 +9331,12 @@ window.ASIAN_DATA = {
    },
    {
     "outlet": "WRDW",
+    "kind": "local_tv",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
+    "outlet": "WSB-TV",
     "kind": "local_tv",
     "cases": 1,
     "tracked": 0
