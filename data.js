@@ -6704,6 +6704,15 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-10-06",
+     "en": "In the separate Fulton County case, the judge granted the defense another three months to prepare and set the next status hearing for January 5, 2027. The Cherokee County convictions are unchanged.",
+     "zh": "在另行审理的 Fulton 县案件中，法官又给辩方约三个月准备时间，下一次状态听证定于 2027 年 1 月 5 日。Cherokee 县已有的定罪不受影响。",
+     "src": {
+      "label": "11Alive",
+      "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
+     }
+    },
+    {
      "date": "2026-06-29",
      "en": "In the separate Fulton County case, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026.",
      "zh": "在 Fulton 县的另一宗案件中，法官没有给辩方额外的准备时间，并把下一次听证定在 2026 年 10 月 6 日。",
@@ -6723,6 +6732,13 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "11Alive",
+     "kind": "local_tv",
+     "title": "Atlanta spa shooter death penalty case has status hearing, lawyers will return in three months",
+     "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8",
+     "date": "2026-10-06"
+    },
     {
      "outlet": "WABE",
      "kind": "local_news",
@@ -6840,8 +6856,9 @@ window.ASIAN_DATA = {
    "photos": [],
    "ready": false,
    "tally": {
-    "mainstream": 11,
+    "mainstream": 12,
     "mainstream_outlets": [
+     "11Alive",
      "ABC News",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
@@ -6860,9 +6877,9 @@ window.ASIAN_DATA = {
      "CBS News"
     ],
     "community": [],
-    "total": 16
+    "total": 17
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-16",
    "archive": null
   },
   {
@@ -6890,6 +6907,15 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-10-06",
+     "en": "In the separate Fulton County case, the judge granted the defense another three months to prepare and set the next status hearing for January 5, 2027. The Cherokee County convictions are unchanged.",
+     "zh": "在另行审理的 Fulton 县案件中，法官又给辩方约三个月准备时间，下一次状态听证定于 2027 年 1 月 5 日。Cherokee 县已有的定罪不受影响。",
+     "src": {
+      "label": "11Alive",
+      "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
+     }
+    },
+    {
      "date": "2026-06-29",
      "en": "In the separate Fulton County case, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026.",
      "zh": "在 Fulton 县的另一宗案件中，法官没有给辩方额外的准备时间，并把下一次听证定在 2026 年 10 月 6 日。",
@@ -6909,6 +6935,13 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "11Alive",
+     "kind": "local_tv",
+     "title": "Atlanta spa shooter death penalty case has status hearing, lawyers will return in three months",
+     "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8",
+     "date": "2026-10-06"
+    },
     {
      "outlet": "WABE",
      "kind": "local_news",
@@ -7019,8 +7052,9 @@ window.ASIAN_DATA = {
    "photos": [],
    "ready": false,
    "tally": {
-    "mainstream": 10,
+    "mainstream": 11,
     "mainstream_outlets": [
+     "11Alive",
      "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
@@ -7040,9 +7074,9 @@ window.ASIAN_DATA = {
     "community": [
      "NextShark"
     ],
-    "total": 15
+    "total": 16
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-16",
    "archive": null
   },
   {
@@ -7069,6 +7103,15 @@ window.ASIAN_DATA = {
     "zh": "2021 年 3 月 16 日，Yue 女士在亚特兰大 Piedmont Road 的 Aromatherapy Spa 遇害。当天亚特兰大地区三家水疗店共有八人遇害，其中六人是亚裔女性。枪手于 2021 年 7 月 27 日在 Cherokee 县就另外四起杀人案认罪。亚特兰大的这四起死亡属于 Fulton 县的另一宗案件，他在那里作无罪抗辩，尚未定下开庭日期。Fulton 县地区检察官正在寻求死刑，并表示将寻求仇恨犯罪量刑加重，称种族和性别都起了作用。这两者是否为动机，法院尚未裁定。Cherokee 县地区检察官说，她的调查没有发现枪手对任何种族或族裔有过偏见的证据；调查人员说，枪手告诉他们这些枪击与种族无关。"
    },
    "updates": [
+    {
+     "date": "2026-10-06",
+     "en": "At the October 6 Fulton County status hearing, the judge granted the defense another three months to prepare. The next status hearing was set for January 5, 2027, at 10 a.m.; no trial date was announced.",
+     "zh": "在 10 月 6 日的 Fulton 县状态听证会上，法官又给辩方约三个月准备时间。下一次状态听证定于 2027 年 1 月 5 日上午 10 点；尚未公布审判日期。",
+     "src": {
+      "label": "11Alive",
+      "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
+     }
+    },
     {
      "date": "2026-06-29",
      "en": "At a status hearing in Fulton County, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026. No trial date is set.",
@@ -7098,6 +7141,13 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "11Alive",
+     "kind": "local_tv",
+     "title": "Atlanta spa shooter death penalty case has status hearing, lawyers will return in three months",
+     "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8",
+     "date": "2026-10-06"
+    },
     {
      "outlet": "WABE",
      "kind": "local_news",
@@ -7236,8 +7286,9 @@ window.ASIAN_DATA = {
    "photos": [],
    "ready": false,
    "tally": {
-    "mainstream": 12,
+    "mainstream": 13,
     "mainstream_outlets": [
+     "11Alive",
      "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
@@ -7260,9 +7311,9 @@ window.ASIAN_DATA = {
     "community": [
      "Philippine Daily Inquirer USA"
     ],
-    "total": 19
+    "total": 20
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-16",
    "archive": null
   },
   {
@@ -7289,6 +7340,15 @@ window.ASIAN_DATA = {
     "zh": "2021 年 3 月 16 日，Kim 女士在亚特兰大 Piedmont Road 的 Gold Spa 遇害。当天亚特兰大地区三家水疗店共有八人遇害，其中六人是亚裔女性。枪手于 2021 年 7 月 27 日在 Cherokee 县就另外四起杀人案认罪。亚特兰大的这四起死亡属于 Fulton 县的另一宗案件，他在那里作无罪抗辩，尚未定下开庭日期。Fulton 县地区检察官正在寻求死刑，并表示将寻求仇恨犯罪量刑加重，称种族和性别都起了作用。这两者是否为动机，法院尚未裁定。Cherokee 县地区检察官说，她的调查没有发现枪手对任何种族或族裔有过偏见的证据；调查人员说，枪手告诉他们这些枪击与种族无关。"
    },
    "updates": [
+    {
+     "date": "2026-10-06",
+     "en": "At the October 6 Fulton County status hearing, the judge granted the defense another three months to prepare. The next status hearing was set for January 5, 2027, at 10 a.m.; no trial date was announced.",
+     "zh": "在 10 月 6 日的 Fulton 县状态听证会上，法官又给辩方约三个月准备时间。下一次状态听证定于 2027 年 1 月 5 日上午 10 点；尚未公布审判日期。",
+     "src": {
+      "label": "11Alive",
+      "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
+     }
+    },
     {
      "date": "2026-06-29",
      "en": "At a status hearing in Fulton County, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026. No trial date is set.",
@@ -7318,6 +7378,13 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "11Alive",
+     "kind": "local_tv",
+     "title": "Atlanta spa shooter death penalty case has status hearing, lawyers will return in three months",
+     "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8",
+     "date": "2026-10-06"
+    },
     {
      "outlet": "WABE",
      "kind": "local_news",
@@ -7471,8 +7538,9 @@ window.ASIAN_DATA = {
    ],
    "ready": false,
    "tally": {
-    "mainstream": 11,
+    "mainstream": 12,
     "mainstream_outlets": [
+     "11Alive",
      "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
@@ -7495,9 +7563,9 @@ window.ASIAN_DATA = {
      "AsAmNews",
      "Philippine Daily Inquirer USA"
     ],
-    "total": 19
+    "total": 20
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-16",
    "archive": null
   },
   {
@@ -7524,6 +7592,15 @@ window.ASIAN_DATA = {
     "zh": "2021 年 3 月 16 日，Grant 女士在亚特兰大 Piedmont Road 的 Gold Spa 遇害。当天亚特兰大地区三家水疗店共有八人遇害，其中六人是亚裔女性。枪手于 2021 年 7 月 27 日在 Cherokee 县就另外四起杀人案认罪。亚特兰大的这四起死亡属于 Fulton 县的另一宗案件，他在那里作无罪抗辩，尚未定下开庭日期。Fulton 县地区检察官正在寻求死刑，并表示将寻求仇恨犯罪量刑加重，称种族和性别都起了作用。这两者是否为动机，法院尚未裁定。Cherokee 县地区检察官说，她的调查没有发现枪手对任何种族或族裔有过偏见的证据；调查人员说，枪手告诉他们这些枪击与种族无关。"
    },
    "updates": [
+    {
+     "date": "2026-10-06",
+     "en": "At the October 6 Fulton County status hearing, the judge granted the defense another three months to prepare. The next status hearing was set for January 5, 2027, at 10 a.m.; no trial date was announced.",
+     "zh": "在 10 月 6 日的 Fulton 县状态听证会上，法官又给辩方约三个月准备时间。下一次状态听证定于 2027 年 1 月 5 日上午 10 点；尚未公布审判日期。",
+     "src": {
+      "label": "11Alive",
+      "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
+     }
+    },
     {
      "date": "2026-06-29",
      "en": "At a status hearing in Fulton County, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026. No trial date is set.",
@@ -7553,6 +7630,13 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "11Alive",
+     "kind": "local_tv",
+     "title": "Atlanta spa shooter death penalty case has status hearing, lawyers will return in three months",
+     "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8",
+     "date": "2026-10-06"
+    },
     {
      "outlet": "WABE",
      "kind": "local_news",
@@ -7699,8 +7783,9 @@ window.ASIAN_DATA = {
    ],
    "ready": false,
    "tally": {
-    "mainstream": 12,
+    "mainstream": 13,
     "mainstream_outlets": [
+     "11Alive",
      "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
@@ -7723,9 +7808,9 @@ window.ASIAN_DATA = {
     "community": [
      "Philippine Daily Inquirer USA"
     ],
-    "total": 19
+    "total": 20
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-16",
    "archive": null
   },
   {
@@ -7752,6 +7837,15 @@ window.ASIAN_DATA = {
     "zh": "2021 年 3 月 16 日，Park 女士在亚特兰大 Piedmont Road 的 Gold Spa 遇害。当天亚特兰大地区三家水疗店共有八人遇害，其中六人是亚裔女性。枪手于 2021 年 7 月 27 日在 Cherokee 县就另外四起杀人案认罪。亚特兰大的这四起死亡属于 Fulton 县的另一宗案件，他在那里作无罪抗辩，尚未定下开庭日期。Fulton 县地区检察官正在寻求死刑，并表示将寻求仇恨犯罪量刑加重，称种族和性别都起了作用。这两者是否为动机，法院尚未裁定。Cherokee 县地区检察官说，她的调查没有发现枪手对任何种族或族裔有过偏见的证据；调查人员说，枪手告诉他们这些枪击与种族无关。"
    },
    "updates": [
+    {
+     "date": "2026-10-06",
+     "en": "At the October 6 Fulton County status hearing, the judge granted the defense another three months to prepare. The next status hearing was set for January 5, 2027, at 10 a.m.; no trial date was announced.",
+     "zh": "在 10 月 6 日的 Fulton 县状态听证会上，法官又给辩方约三个月准备时间。下一次状态听证定于 2027 年 1 月 5 日上午 10 点；尚未公布审判日期。",
+     "src": {
+      "label": "11Alive",
+      "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
+     }
+    },
     {
      "date": "2026-06-29",
      "en": "At a status hearing in Fulton County, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026. No trial date is set.",
@@ -7781,6 +7875,13 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "11Alive",
+     "kind": "local_tv",
+     "title": "Atlanta spa shooter death penalty case has status hearing, lawyers will return in three months",
+     "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8",
+     "date": "2026-10-06"
+    },
     {
      "outlet": "WABE",
      "kind": "local_news",
@@ -7927,8 +8028,9 @@ window.ASIAN_DATA = {
    ],
    "ready": false,
    "tally": {
-    "mainstream": 12,
+    "mainstream": 13,
     "mainstream_outlets": [
+     "11Alive",
      "AP",
      "Atlanta Journal-Constitution",
      "Atlanta News First",
@@ -7951,9 +8053,9 @@ window.ASIAN_DATA = {
     "community": [
      "Philippine Daily Inquirer USA"
     ],
-    "total": 19
+    "total": 20
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-16",
    "archive": null
   },
   {
@@ -8308,6 +8410,12 @@ window.ASIAN_DATA = {
     "kind": "local_news",
     "cases": 2,
     "tracked": 1
+   },
+   {
+    "outlet": "11Alive",
+    "kind": "local_tv",
+    "cases": 2,
+    "tracked": 0
    },
    {
     "outlet": "Axios",
@@ -8851,5 +8959,5 @@ window.ASIAN_DATA = {
    }
   ]
  },
- "generated": "2026-12-15"
+ "generated": "2026-12-16"
 };
