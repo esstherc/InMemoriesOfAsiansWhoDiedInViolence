@@ -199,15 +199,25 @@
 
   function hero(lang) {
     var t = T[lang], M = window.ASIAN_MAP, dots = "", I = t.intro(D.people.length);
-    D.people.forEach(function (p, i) {
-      var xy = M.dots[p.id]; if (!xy) return;
-      var x = xy[0] / M.w * 100, y = xy[1] / M.h * 100;
-      dots += '<li><a class="dot" style="left:' + x.toFixed(2) + "%;top:" + y.toFixed(2) + '%" href="#/' + lang + "/p/" + p.id + '" data-name="' + esc(p.name) + '" data-meta="' + cardMeta(lang, p) + '" aria-label="' + esc(p.name) + '"></a></li>';
+    const places = new Map();
+    const key = p => (p.place || "").toLowerCase().replace(/\s+/g, "");
+    D.people.forEach(p => {
+      const xy = M.dots[p.id];
+      if (!xy || !key(p)) return;
+      const city = places.get(key(p)) || { x: 0, y: 0, count: 0 };
+      city.x += xy[0]; city.y += xy[1]; city.count++;
+      places.set(key(p), city);
+    });
+    D.people.forEach(function (p) {
+      const city = places.get(key(p));
+      const xy = M.dots[p.id] || (city && [city.x / city.count, city.y / city.count]);
+      if (!xy) { console.warn("Missing map location", p.id, p.place); return; }
+      dots += '<li><a class="dot" data-id="' + esc(p.id) + '" data-x="' + xy[0] / M.w + '" data-y="' + xy[1] / M.h + '" href="#/' + lang + "/p/" + p.id + '" data-name="' + esc(p.name) + '" data-meta="' + cardMeta(lang, p) + '" aria-label="' + esc(p.name) + '"></a></li>';
     });
     return '<section class="hero" aria-labelledby="hero-title"><div class="glow g1" aria-hidden="true"></div><div class="glow g2" aria-hidden="true"></div>' +
       '<div class="wrap hero-text"><h1 id="hero-title" class="hero-title">' + esc(t.hero) + '</h1></div>' +
       '<p class="reader" aria-hidden="true"><span class="reader-name"></span><span class="reader-meta"></span></p>' +
-      '<div class="map"><svg viewBox="0 0 ' + M.w + " " + M.h + '" aria-hidden="true" focusable="false"><path d="' + M.d + '"/></svg><ul class="dots">' + dots + "</ul></div>" +
+      '<div class="map"><div class="map-window"><div class="map-plane"><svg viewBox="0 0 ' + M.w + " " + M.h + '" aria-hidden="true" focusable="false"><path d="' + M.d + '"/></svg><ul class="dots">' + dots + "</ul></div></div></div>" +
       '<div class="hero-side"><div class="intro">' + I.map(function (x) { return "<p>" + esc(x) + "</p>"; }).join("") + '</div><a class="arrow-link" href="#people" data-scroll>' + esc(lang === "en" ? t.link.charAt(0) + t.link.slice(1).toLowerCase() : t.link) + ' <span aria-hidden="true">↓</span></a></div></section>';
   }
 
@@ -358,6 +368,7 @@
     var currentView = main.querySelector(".cov-views [aria-current]");
     var switchingCoverage = seg[0] === "coverage" && currentView && currentView.hash.startsWith("#/" + lang + "/") && currentView.hash !== location.hash;
     if (stopCoverage) { stopCoverage(); stopCoverage = null; }
+    if (stopMapLayout) { stopMapLayout(); stopMapLayout = null; }
     main.innerHTML = page.html;
     main.className = page.home ? "" : "wrap pad";
     document.body.classList.toggle("is-home", !!page.home);
@@ -427,10 +438,164 @@
     if (e.key === "Escape" && dd && dd.hasAttribute("open")) { dd.removeAttribute("open"); dd.querySelector("summary").focus(); }
   });
 
-  var introPlayed = false;
+  var introPlayed = false, stopMapLayout = null;
+  function layoutCandles(map, list, onZoom) {
+    const frame = map.querySelector(".map-window"), plane = map.querySelector(".map-plane");
+    const zh = document.documentElement.lang.startsWith("zh");
+    const tools = document.createElement("div");
+    tools.className = "map-tools";
+    tools.setAttribute("role", "group");
+    tools.setAttribute("aria-label", zh ? "地图缩放" : "Map zoom");
+    function control(text, label, action) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.title = label;
+      button.setAttribute("aria-label", label);
+      button.textContent = text;
+      button.onclick = action;
+      tools.appendChild(button);
+      return button;
+    }
+    const levels = [1, 1.5, 2, 3, 4, 6];
+    const maxScale = levels[levels.length - 1];
+    let scale = 1, left = 0, top = 0;
+    const nextScale = () => levels.find(n => n > scale) || maxScale;
+    const minus = control("−", zh ? "缩小地图" : "Zoom out", () => zoom(levels.filter(n => n < scale).pop() || 1));
+    const plus = control("+", zh ? "放大地图" : "Zoom in", () => zoom(nextScale()));
+    const reset = control(zh ? "复位" : "Reset", zh ? "恢复全图" : "Reset map", () => zoom(1));
+    const hint = zh ? "按住 Ctrl 或 ⌘ 并滚动鼠标滚轮缩放" : "Hold Ctrl or ⌘ and scroll to zoom";
+    for (const button of [minus, plus]) button.title += " · " + hint;
+    map.appendChild(tools);
+    function pan(x, y) {
+      const limit = scale - 1;
+      left = Math.max(0, Math.min(limit, x));
+      top = Math.max(0, Math.min(limit, y));
+      plane.style.left = -left * 100 + "%";
+      plane.style.top = -top * 100 + "%";
+    }
+    function zoom(next, x = .5, y = .5) {
+      next = Math.max(1, Math.min(maxScale, next));
+      if (next === scale) return;
+      const ratio = next / scale;
+      scale = next;
+      plane.style.width = plane.style.height = scale * 100 + "%";
+      frame.classList.toggle("zoomed", scale > 1);
+      minus.disabled = reset.disabled = scale === 1;
+      plus.disabled = scale === maxScale;
+      pan((left + x) * ratio - x, (top + y) * ratio - y);
+      layout();
+      onZoom(scale > 1);
+    }
+    minus.disabled = reset.disabled = true;
+    frame.ondblclick = e => {
+      if (e.target.closest(".dot")) return;
+      const r = frame.getBoundingClientRect();
+      zoom(nextScale(), (e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
+    };
+    frame.addEventListener("wheel", e => {
+      if (!(e.ctrlKey || e.metaKey) || !e.deltaY || !e.cancelable) return;
+      const r = frame.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
+      e.preventDefault();
+      const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? r.height : 1;
+      const delta = Math.max(-160, Math.min(160, e.deltaY * unit));
+      zoom(scale * Math.exp(-delta * .003), (e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
+    }, { passive: false });
+
+    // Anchor the same map location under the moving midpoint of both fingers.
+    let pinch = null;
+    function fingers(touches) {
+      const [a, b] = touches, r = frame.getBoundingClientRect();
+      return {
+        x: ((a.clientX + b.clientX) / 2 - r.left) / r.width,
+        y: ((a.clientY + b.clientY) / 2 - r.top) / r.height,
+        distance: Math.max(1, Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY))
+      };
+    }
+    frame.addEventListener("touchstart", e => {
+      pinch = null;
+      if (e.touches.length !== 2 || !Array.from(e.touches).every(t => frame.contains(t.target))) return;
+      if (e.cancelable) e.preventDefault();
+      frame.onpointermove = null;
+      const p = fingers(e.touches);
+      pinch = { x: (left + p.x) / scale, y: (top + p.y) / scale, factor: scale / p.distance };
+    }, { passive: false });
+    frame.addEventListener("touchmove", e => {
+      if (!pinch || e.touches.length !== 2) return;
+      if (e.cancelable) e.preventDefault();
+      const p = fingers(e.touches);
+      zoom(pinch.factor * p.distance, p.x, p.y);
+      pan(pinch.x * scale - p.x, pinch.y * scale - p.y);
+    }, { passive: false });
+    frame.ontouchend = frame.ontouchcancel = () => { pinch = null; };
+    frame.onpointerdown = e => {
+      if (scale === 1 || !e.isPrimary || e.button !== 0 || e.target.closest(".dot")) return;
+      const x = left, y = top, r = frame.getBoundingClientRect();
+      frame.setPointerCapture(e.pointerId);
+      frame.onpointermove = move => {
+        if (move.pointerId === e.pointerId)
+          pan(x + (e.clientX - move.clientX) / r.width, y + (e.clientY - move.clientY) / r.height);
+      };
+      frame.onlostpointercapture = () => { frame.onpointermove = null; };
+    };
+    frame.onfocusin = e => {
+      if (scale === 1 || !e.target.matches(".dot:focus-visible")) return;
+      const x = e.target.offsetLeft / frame.clientWidth, y = e.target.offsetTop / frame.clientHeight;
+      if (x < left || x > left + .95 || y < top || y > top + .95) pan(x - .5, y - .5);
+    };
+    // Keep existing anchors first, independent of the order of the memorial cards.
+    const order = new Map(Object.keys(window.ASIAN_MAP.dots).map((id, i) => [id, i]));
+    const priority = dot => order.has(dot.dataset.id) ? order.get(dot.dataset.id) : order.size;
+    const dots = list.slice().sort((a, b) => priority(a) - priority(b) || a.dataset.id.localeCompare(b.dataset.id));
+    function layout() {
+      const { width, height } = plane.getBoundingClientRect();
+      if (!width || !height) return;
+      const diameter = parseFloat(getComputedStyle(dots[0]).width);
+      const gap = diameter * Math.min(1.5, .86 + Math.log2(scale) * .32);
+      const pad = diameter * 0.8;
+      const placed = [];
+      function free(x, y) {
+        return x >= pad && x <= width - pad && y >= pad && y <= height - pad &&
+          placed.every(p => (p.x - x) ** 2 + (p.y - y) ** 2 >= gap * gap);
+      }
+      dots.forEach(dot => {
+        const x = dot.dataset.x * width, y = dot.dataset.y * height;
+        let point = { x, y };
+        // Search outward in screen pixels so the spacing follows the responsive dot size.
+        if (!free(x, y)) {
+          search: for (let ring = 1; ring * gap / 4 <= Math.hypot(width, height); ring++) {
+            const radius = ring * gap / 4;
+            const steps = Math.max(24, ring * 4);
+            for (let i = 0; i < steps; i++) {
+              const angle = 2 * Math.PI * i / steps;
+              const px = x + radius * Math.cos(angle), py = y + radius * Math.sin(angle);
+              if (free(px, py)) { point = { x: px, y: py }; break search; }
+            }
+          }
+        }
+        placed.push(point);
+        dot.style.left = point.x / width * 100 + "%";
+        dot.style.top = point.y / height * 100 + "%";
+      });
+    }
+    layout();
+    if (window.ResizeObserver) {
+      const observer = new ResizeObserver(layout);
+      observer.observe(frame);
+      observer.observe(dots[0]);
+      return () => observer.disconnect();
+    }
+    window.addEventListener("resize", layout);
+    return () => window.removeEventListener("resize", layout);
+  }
   function initHero() {
     var dotsEl = main.querySelector(".dots"); if (!dotsEl) return;
     var list = [].slice.call(dotsEl.querySelectorAll(".dot"));
+    if (!list.length) return;
+    stopMapLayout = layoutCandles(dotsEl.closest(".map"), list, zoomed => {
+      paused = zoomed;
+      show(null);
+    });
     var rName = main.querySelector(".reader-name"), rMeta = main.querySelector(".reader-meta");
     var touch = window.matchMedia && window.matchMedia("(hover: none)").matches;
     function show(a) {
