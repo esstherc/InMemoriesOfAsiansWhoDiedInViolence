@@ -1,6 +1,137 @@
 window.ASIAN_DATA = {
  "people": [
   {
+   "id": "2026-018",
+   "sex": "F",
+   "name": "Olivia Kim Quinn",
+   "age": 50,
+   "age_zh": null,
+   "heritage": "Asian American; specific ancestry unconfirmed",
+   "year": 2026,
+   "place": "San Francisco, CA",
+   "incident": "2026-12-11",
+   "died": "2026-12-11",
+   "how": {
+    "en": "She was shot and killed in San Francisco’s Sunset District by an off-duty Customs and Border Protection officer after a traffic confrontation.",
+    "zh": "她在旧金山日落区的一场交通纠纷后，被一名休班的美国海关与边境保护局人员开枪打死。"
+   },
+   "life": {
+    "en": "Olivia Kim Quinn was 50, a San Francisco native, a mother of two and a special-education paraeducator at Lowell High School. Her husband said she had worked in education since 2017. AsAmNews identified her as Asian American; her specific ancestry has not been independently confirmed.",
+    "zh": "Olivia Kim Quinn 享年 50 岁，在旧金山出生长大，是两个孩子的母亲，也是 Lowell 高中的特殊教育助教。她的丈夫说，她从 2017 年起从事教育工作。AsAmNews 称她为亚裔美国人；更具体的族裔背景目前尚未获得独立核实。"
+   },
+   "what": {
+    "en": "On December 11, 2026, around 5:30 p.m., Quinn was shot by an off-duty U.S. Customs and Border Protection officer near 19th Avenue and Quintara Street in San Francisco. Police described a traffic confrontation. The agency’s account of what preceded the shooting has been disputed by her family. The San Francisco Police Department is investigating her death as a homicide; the circumstances and legal justification for the shooting remain under investigation.",
+    "zh": "2026 年 12 月 11 日下午约 5 点半，Quinn 女士在旧金山市第 19 大道与 Quintara 街附近，被一名休班的美国海关与边境保护局人员开枪打死。警方称事发前有交通纠纷；联邦机构对枪击前情况的描述受到家属质疑。旧金山警方正按他杀案件调查她的死亡；开枪的具体经过及其法律依据仍在调查中。"
+   },
+   "updates": [
+    {
+     "date": "2026-12-14",
+     "en": "San Francisco police said they were reviewing witness statements, the shooter’s statement and dash-camera footage that captured the incident. No arrest had been made as of December 14; police said they were working with the district attorney.",
+     "zh": "旧金山警方称，正在审查目击者陈述、开枪者陈述，以及拍下事件的行车记录仪影像。截至 12 月 14 日，警方尚未逮捕任何人，并表示正与地区检察官办公室合作调查。",
+     "src": {
+      "label": "San Francisco Police Department",
+      "url": "https://www.sanfranciscopolice.org/news/update-investigation-taraval-shooting-26-154b"
+     }
+    },
+    {
+     "date": "2026-12-12",
+     "en": "More than 100 people attended a candlelight vigil at the intersection where she was killed.",
+     "zh": "逾百人在她遇害的路口参加烛光守夜，悼念她。",
+     "src": {
+      "label": "Mission Local",
+      "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/"
+     }
+    }
+   ],
+   "media": [
+    {
+     "outlet": "San Francisco Police Department",
+     "kind": "official",
+     "title": "Update on Investigation in Taraval Shooting #26-154(b)",
+     "url": "https://www.sanfranciscopolice.org/news/update-investigation-taraval-shooting-26-154b",
+     "date": "2026-12-14",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "San Francisco Standard",
+     "kind": "local_news",
+     "title": "CBP agent who fatally shot Lowell High School educator identified",
+     "url": "https://sfstandard.com/2026/12/14/cbp-agent-identified-who-fatally-shot-olivia-kim-quinn/",
+     "date": "2026-12-14",
+     "type": "news",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "Mission Local",
+     "kind": "local_news",
+     "title": "Here’s what we know about a CBP officer’s killing of Olivia Kim Quinn",
+     "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/",
+     "date": "2026-12-13",
+     "type": "news",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "AsAmNews",
+     "kind": "community",
+     "title": "Community mourns woman killed by Customs and Border protection officer",
+     "url": "https://sanfrancisco.asamnews.com/2026/12/13/olivia-kim-quinn-killed-customs-border-protection-officer/",
+     "date": "2026-12-13",
+     "type": "community",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "Mission Local",
+     "kind": "local_news",
+     "title": "Woman killed by CBP officer was Lowell High educator, mother of two",
+     "url": "https://missionlocal.org/2026/12/customs-border-protection-shooting-san-francisco-olivia-kim-quinn/",
+     "date": "2026-12-12",
+     "type": "victim",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "AsAmNews",
+     "kind": "community",
+     "title": "Asian American woman shot and killed by off-duty Customs and Border Protection officer",
+     "url": "https://sanfrancisco.asamnews.com/2026/12/12/customs-protection-protection-shooting-san-francisco-olivia-kim-quinn/",
+     "date": "2026-12-12",
+     "type": "news",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    }
+   ],
+   "photo": null,
+   "photos": [],
+   "ready": true,
+   "tally": {
+    "mainstream": 2,
+    "mainstream_outlets": [
+     "Mission Local",
+     "San Francisco Standard"
+    ],
+    "tracked": [
+     "Mission Local"
+    ],
+    "community": [
+     "AsAmNews"
+    ],
+    "total": 6
+   },
+   "last_checked": "2026-12-15",
+   "archive": null
+  },
+  {
    "id": "2026-016",
    "sex": "M",
    "name": "Jacky Jie Cai Liang",
@@ -24,6 +155,15 @@ window.ASIAN_DATA = {
     "zh": "2026 年 11 月 25 日夜里，感恩节前夜，据警方和家属说法，Liang 先生在结束 11 小时的班后，于约 9 点 20 分乘坐北行的 D 线地铁回家。一群青少年先在车厢里、随后在站台上袭击了他。他靠生命维持系统维持了几天，12 月 4 日去世。法医裁定他的死亡为他杀，死因是头部钝力损伤。"
    },
    "updates": [
+    {
+     "date": "2026-12-14",
+     "en": "A 17-year-old defendant was arraigned on an indictment including second-degree murder. A Brooklyn judge kept the case in adult criminal court and ordered him held without bail. His next court date is February 8, 2027. The charges remain allegations; there has been no conviction.",
+     "zh": "一名 17 岁被告因包括二级谋杀在内的指控出庭应讯。布鲁克林法官决定将此案留在成人刑事法院审理，并裁定他不得保释；下次出庭日期为 2027 年 2 月 8 日。这些仍是指控，尚未定罪。",
+     "src": {
+      "label": "Brooklyn District Attorney",
+      "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+     }
+    },
     {
      "date": "2026-12-10",
      "en": "State Sen. Stephen Chan said on Instagram that prosecutors twice asked a judge to move the 13-year-old into locked detention and the judge denied both requests; he said the boy faces two counts of second-degree murder and one of manslaughter in Family Court, with a maximum initial placement of 18 months. (A politician's account, not a court record; Family Court is confidential.)",
@@ -107,6 +247,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "Brooklyn District Attorney",
+     "kind": "official",
+     "title": "Brooklyn Teenager to be Prosecuted as an Adult for Murder and Other Charges in Fatal Beating of Subway Passenger",
+     "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+     "date": "2026-12-14",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "SCMP",
      "kind": "national",
@@ -1195,9 +1346,9 @@ window.ASIAN_DATA = {
      "American Bazaar",
      "World Journal"
     ],
-    "total": 94
+    "total": 95
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-15",
    "archive": {
     "en": "A news archive indexed roughly 300 stories about this case from U.S. outlets between November 26 and December 11, 2026. This page links to the ones we could open on the web. The archive count is an estimate made from headlines. The archive also holds transcripts of roughly 30 more television and radio programs whose headlines mention the case; most are multi-topic show rundowns, and they are not listed one by one.",
     "zh": "2026 年 11 月 26 日至 12 月 11 日，一个新闻档案库收录了约 300 篇美国媒体关于此案的报道。本页只列出我们能在网上打开的部分。档案库的数字是根据标题估算的。档案库另收录约 30 档电视和广播节目的文字稿，标题提到了此案，多数是多话题节目的目录，这里没有逐条列出。"
@@ -7987,8 +8138,8 @@ window.ASIAN_DATA = {
   }
  ],
  "overall": {
-  "people": 43,
-  "cases": 34,
+  "people": 44,
+  "cases": 35,
   "outlets": [
    {
     "outlet": "NBC News",
@@ -8280,6 +8431,12 @@ window.ASIAN_DATA = {
    },
    {
     "outlet": "KUOW",
+    "kind": "local_news",
+    "cases": 1,
+    "tracked": 1
+   },
+   {
+    "outlet": "Mission Local",
     "kind": "local_news",
     "cases": 1,
     "tracked": 1
@@ -8615,6 +8772,12 @@ window.ASIAN_DATA = {
     "tracked": 0
    },
    {
+    "outlet": "San Francisco Standard",
+    "kind": "local_news",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
     "outlet": "Sixth Tone",
     "kind": "national",
     "cases": 1,
@@ -8688,5 +8851,5 @@ window.ASIAN_DATA = {
    }
   ]
  },
- "generated": "2026-12-11"
+ "generated": "2026-12-15"
 };
