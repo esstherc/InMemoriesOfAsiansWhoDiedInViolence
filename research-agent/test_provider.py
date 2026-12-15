@@ -112,6 +112,7 @@ class ProviderTests(unittest.TestCase):
         self.assertEqual(payload["model"], "claude-sonnet-5-5")
         self.assertEqual(payload["tools"][0]["type"], "web_search_20250305")
         self.assertEqual(payload["tools"][1]["type"], "web_fetch_20250910")
+        self.assertEqual(payload["tools"][1]["max_content_tokens"], 3000)
         response = {"stop_reason": "end_turn", "content": [
             {"type": "server_tool_use", "id": "search-1", "name": "web_search",
              "input": {"query": '"Example Person" court update'}},

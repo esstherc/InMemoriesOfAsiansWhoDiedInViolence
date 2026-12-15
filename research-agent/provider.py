@@ -193,7 +193,9 @@ def build_claude_payload(task, policy, previously_reported, config):
             "previously_reported": previously_reported, "output_schema": RESULT_SCHEMA}, ensure_ascii=False)}],
         "tools": [
             {"type": config["web_search_tool"], "name": "web_search", "max_uses": config["max_tool_calls_per_request"]},
-            {"type": config["web_fetch_tool"], "name": "web_fetch", "max_uses": min(6, config["max_tool_calls_per_request"])}],
+            {"type": config["web_fetch_tool"], "name": "web_fetch",
+             "max_uses": min(6, config["max_tool_calls_per_request"]),
+             "max_content_tokens": config.get("max_fetch_content_tokens", 3000)}],
     }
 
 
