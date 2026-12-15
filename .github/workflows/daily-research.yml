@@ -1,0 +1,118 @@
+name: Daily case research
+
+on:
+  schedule:
+    # 09:17 Asia/Shanghai; avoid the busiest top-of-hour scheduling window.
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'plan = no API calls; smoke = one live case; daily = full research'
+        type: choice
+        options: [plan, smoke, daily]
+        default: plan
+  push:
+    paths:
+      - 'research-agent/**'
+      - '.github/workflows/daily-research.yml'
+  pull_request:
+    paths:
+      - 'research-agent/**'
+      - '.github/workflows/daily-research.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-research-${{ github.event_name == 'pull_request' && github.ref || 'scheduled' }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Test evidence gates and incremental state
+        run: python -m unittest discover -s research-agent -p 'test_*.py' -v
+      - name: Plan daily coverage without network or API credentials
+        run: python research-agent/run.py --dry-run --output .research-output
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: research-plan-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .research-output/plan.json
+          retention-days: 14
+
+  research:
+    needs: validate
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode != 'plan')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Check NewAPI configuration and secret
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+        run: python research-agent/provider.py
+      - name: Restore persistent research state
+        id: restore
+        if: inputs.mode != 'smoke'
+        shell: bash
+        run: |
+          set -euo pipefail
+          set +e
+          git ls-remote --exit-code --heads origin research-state > /dev/null
+          result=$?
+          set -e
+          if [ "$result" -eq 0 ]; then
+            git fetch origin research-state
+            git worktree add --detach .research-state FETCH_HEAD
+            test -f .research-state/state.json
+          elif [ "$result" -eq 2 ]; then
+            git worktree add --detach .research-state HEAD
+            git -C .research-state switch --orphan research-state
+            printf '{"version":1}\n' > .research-state/state.json
+          else
+            echo 'Unable to inspect state branch; refusing to reset research history.' >&2
+            exit "$result"
+          fi
+      - name: Search news, public social posts and all known cases
+        id: search
+        env:
+          MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
+          RESEARCH_MODE: ${{ inputs.mode || 'daily' }}
+        shell: bash
+        run: |
+          if [ "$RESEARCH_MODE" = "smoke" ]; then
+            python research-agent/run.py --smoke --state .research-output/smoke-state.json --output .research-output
+          else
+            python research-agent/run.py --state .research-state/state.json --output .research-output
+          fi
+      - name: Save completed work, including partial runs
+        if: always() && steps.restore.outcome == 'success'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -C .research-state config user.name 'github-actions[bot]'
+          git -C .research-state config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C .research-state add -- state.json
+          if ! git -C .research-state diff --cached --quiet; then
+            git -C .research-state commit -m "Update daily research state ${GITHUB_RUN_ID}"
+            git -C .research-state push origin HEAD:refs/heads/research-state
+          fi
+      - name: Save report and evidence for review
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: research-report-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .research-output/
+          retention-days: 90
+          if-no-files-found: warn

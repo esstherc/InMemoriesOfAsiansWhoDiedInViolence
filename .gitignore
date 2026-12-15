@@ -5,3 +5,8 @@
 # Photos not used on the site
 photos/_old/
 photos/2026-011/
+__pycache__/
+*.pyc
+research-agent/local/
+.research-state/
+.research-output/

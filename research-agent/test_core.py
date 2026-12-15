@@ -1,0 +1,130 @@
+import copy
+import json
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+
+from core import (RESULT_SCHEMA, apply_result, canonical_url, load_registry,
+                  plan_tasks, render_report, validate_result, validate_shape)
+
+
+def finding(**changes):
+    item = {
+        "kind": "update", "case_id": "case-1", "name": "Example Person", "place": "Example, CA",
+        "incident_date": "2026-12-01", "event_date": "2026-12-14", "event_key": "indictment",
+        "summary": "检方公布新进展。", "scope": "in_scope", "scope_reason": "测试资料",
+        "conflicts": [], "sources": [{"url": "https://example.org/story?utm_source=test",
+            "title": "Court update", "outlet": "Example News", "published_date": "2026-12-14",
+            "type": "independent_news", "access": "read", "evidence": "An indictment was announced."}],
+    }
+    item.update(changes)
+    return item
+
+
+class CoreTests(unittest.TestCase):
+    def setUp(self):
+        self.today = date(2026, 12, 15)
+        self.person = {"id": "case-1", "name": "Example Person", "place": "Example, CA"}
+        self.task = {"id": "followup-01", "people": [self.person]}
+        self.result = {"task_complete": True, "checked_case_ids": ["case-1"], "limitations": [], "findings": [finding()]}
+        self.config = {"batch_size": 1, "initial_lookback_days": 7, "overlap_days": 3,
+                       "discovery_tasks": [{"id": "discovery-news", "instruction": "Search"}]}
+
+    def clean(self, result=None, observed=None, read=None):
+        return validate_result(result or copy.deepcopy(self.result), self.task, [self.person],
+            observed if observed is not None else ["https://example.org/story"],
+            read if read is not None else ["https://example.org/story"])
+
+    def test_url_dedupe_preserves_document_id(self):
+        self.assertEqual(canonical_url("https://example.org/story?id=4&utm_source=x#top"), "https://example.org/story?id=4")
+        self.assertNotEqual(canonical_url("https://example.org/?id=4"), canonical_url("https://example.org/?id=5"))
+        for url in ("javascript:alert(1)", "https://user:secret@example.org/"):
+            with self.assertRaises(ValueError): canonical_url(url)
+
+    def test_model_invented_url_cannot_be_published(self):
+        result = self.clean(observed=[])
+        self.assertEqual(result["findings"], [])
+        self.assertFalse(result["task_complete"])
+
+    def test_snippet_is_never_upgraded_to_page_evidence(self):
+        result = self.clean(read=[])
+        self.assertEqual(result["findings"][0]["sources"][0]["access"], "snippet")
+        self.assertEqual(result["findings"][0]["evidence_status"], "lead_only")
+
+    def test_social_page_alone_is_only_a_lead(self):
+        self.result["findings"][0]["sources"][0]["type"] = "social"
+        self.assertEqual(self.clean()["findings"][0]["evidence_status"], "lead_only")
+
+    def test_repeat_does_not_reappear_but_new_event_on_same_url_does(self):
+        state = {}
+        clean = self.clean()
+        self.assertEqual(len(apply_result(state, clean, self.task, self.today)), 1)
+        self.assertEqual(len(apply_result(state, clean, self.task, self.today)), 0)
+        newer = copy.deepcopy(self.result)
+        newer["findings"][0].update(event_key="sentencing", event_date="2026-12-15")
+        self.assertEqual(len(apply_result(state, self.clean(newer), self.task, self.today)), 1)
+
+    def test_new_page_evidence_resurfaces_old_lead(self):
+        state = {}
+        apply_result(state, self.clean(read=[]), self.task, self.today)
+        self.assertEqual(len(apply_result(state, self.clean(), self.task, self.today)), 1)
+
+    def test_incomplete_task_never_advances_watermark(self):
+        self.result["checked_case_ids"] = []
+        result = self.clean()
+        state = {"last_success": {"case-1": "2026-12-01"}}
+        apply_result(state, result, self.task, self.today)
+        self.assertEqual(state["last_success"]["case-1"], "2026-12-01")
+        planned = plan_tasks([self.person], self.config, state, self.today)
+        self.assertEqual(planned[1]["since"], "2026-11-28")
+
+    def test_unknown_checked_id_rejected(self):
+        self.result["checked_case_ids"] = ["invented"]
+        with self.assertRaises(ValueError): self.clean()
+
+    def test_invalid_date_rejected(self):
+        self.result["findings"][0]["event_date"] = "2026-02-30"
+        with self.assertRaises(ValueError): self.clean()
+
+    def test_shape_rejects_string_boolean_and_extra_fields(self):
+        self.result["task_complete"] = "true"
+        with self.assertRaises(ValueError): validate_shape(self.result, RESULT_SCHEMA)
+        self.result["task_complete"] = True
+        self.result["unexpected"] = "value"
+        with self.assertRaises(ValueError): validate_shape(self.result, RESULT_SCHEMA)
+
+    def test_registry_keeps_all_readiness_and_heritage_values(self):
+        with tempfile.TemporaryDirectory() as directory:
+            data = {"people": [{**self.person, "ready": False, "heritage": "Filipino"}]}
+            Path(directory, "data.js").write_text("window.ASIAN_DATA = " + json.dumps(data) + ";")
+            cfg = {"watchlist": [{"id": "olivia", "name": "Olivia Kim Quinn", "place": "San Francisco, CA"}]}
+            people = load_registry(directory, cfg, {})
+            self.assertEqual(len(people), 2)
+            self.assertFalse(people[0]["ready"])
+            self.assertEqual(people[1]["name"], "Olivia Kim Quinn")
+
+    def test_all_people_planned_daily_even_with_old_incident(self):
+        people = [{"id": str(i), "name": f"Person {i}", "place": "US"} for i in range(43)]
+        self.config["batch_size"] = 5
+        tasks = plan_tasks(people, self.config, {}, self.today)
+        self.assertEqual({p["id"] for t in tasks for p in t["people"]}, {p["id"] for p in people})
+
+    def test_monday_discovery_backfill(self):
+        monday = date(2026, 12, 14)
+        tasks = plan_tasks([self.person], self.config, {}, monday)
+        self.assertEqual(tasks[0]["since"], "2026-11-14")
+
+    def test_report_has_separate_objectives_and_no_html_or_mentions(self):
+        f = self.clean()["findings"][0]
+        f["summary"] = "<script>bad</script> @someone [link](javascript:bad)"
+        report = render_report({"date": "2026-12-15", "status": "partial", "completed_tasks": 0,
+            "planned_tasks": 1, "findings": [f], "tasks": [{"id": "test", "status": "partial"}]})
+        self.assertIn("## 新案件线索", report)
+        self.assertIn("## 已有案件新进展", report)
+        self.assertNotIn("<script>", report)
+        self.assertNotIn("@someone", report)
+
+
+if __name__ == "__main__":
+    unittest.main()

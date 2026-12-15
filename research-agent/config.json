@@ -1,0 +1,42 @@
+{
+  "provider": "newapi",
+  "base_url": "https://newapi.gisphere.info/v1",
+  "model": "gpt-5.4",
+  "web_search_tool": "web_search",
+  "reasoning_effort": "low",
+  "request_timeout_seconds": 240,
+  "timezone": "Asia/Shanghai",
+  "overlap_days": 3,
+  "initial_lookback_days": 7,
+  "batch_size": 5,
+  "max_requests": 16,
+  "max_tool_calls_per_request": 16,
+  "max_output_tokens": 10000,
+  "discovery_tasks": [
+    {"id": "discovery-news", "instruction": "Search US local and national reporting for newly reported violent deaths involving East Asian or Uyghur victims. Search Asian American plus Chinese, Korean, Japanese, Taiwanese, Mongolian and Uyghur terms with killed, homicide, shooting, stabbing, assault death. Search unnamed victims by event, place and occupation as well. Do not restrict to hate crimes. Use at least four distinct queries."},
+    {"id": "discovery-community", "instruction": "Search AsAmNews, NextShark, NBC Asian America, World Journal, Korea Daily, Rafu Shimpo and Northwest Asian Weekly for newly reported violent deaths in the US. Use English and Chinese searches plus Korean/Japanese when relevant. Do not require ethnic origin in a headline. Use at least four queries across different outlets. Foreign reporting can generate leads; find US independent reporting for evidence."},
+    {"id": "discovery-social", "instruction": "Search publicly indexed posts on Instagram, X, Facebook, Reddit, Threads and YouTube for new cases and updates to cases supplied in the registry. Use at least four site-restricted queries across platforms, including known names and event terms. Inspect public statements from families, community groups, journalists and officials. Posts and GoFundMe are leads only; trace claims to independent news or official records. Explicitly list platforms that could not be searched/read. Do not claim access to private accounts or all posts."}
+  ],
+  "watchlist": [
+    {
+      "id": "watch-olivia-kim-quinn",
+      "name": "Olivia Kim Quinn",
+      "aliases": ["Olivia Quinn"],
+      "place": "San Francisco, CA",
+      "incident": "",
+      "died": "",
+      "heritage": "",
+      "priority": "user_requested",
+      "scope_note": "User explicitly includes this case. An off-duty federal officer shooting someone in a private dispute is not excluded as an on-duty law-enforcement death. Verify facts and ethnic origin from sources, never infer from name.",
+      "seed_urls": [
+        "https://sanfrancisco.asamnews.com/2026/12/13/olivia-kim-quinn-killed-customs-border-protection-officer/",
+        "https://uesf.org/news/we-demand-justice-for-olivia-kim-quinn/"
+      ]
+    }
+  ],
+  "aliases": {
+    "2026-016": ["Jacky Liang", "Jie Cai Liang", "Liang Jiecai", "梁傑財", "梁杰财"],
+    "2022-B01": ["Michelle Go"],
+    "2022-B03": ["Guiying Ma"]
+  }
+}
