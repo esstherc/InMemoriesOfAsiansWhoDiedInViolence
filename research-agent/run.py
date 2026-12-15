@@ -34,7 +34,7 @@ def main(argv=None, research=None):
         tasks = [{"id": "smoke-live-search", "since": (today.replace(day=1)).isoformat(),
                   "until": today.isoformat(), "people": [person],
                   "instruction": "Search this person's exact name for the latest news; open at least one independent or official source. Return supported facts or clearly marked leads. This tests actual live search, not recall."}]
-        config = {**config, "max_tool_calls_per_request": 6, "max_output_tokens": 5000}
+        config = {**config, "max_tool_calls_per_request": 4, "max_output_tokens": 12000}
     if args.dry_run:
         plan = {"date": today.isoformat(), "people": len(registry), "tasks": tasks,
                 "request_limit": config["max_requests"], "provider": config["provider"],

@@ -25,7 +25,7 @@
 - `push` / PR 只执行测试及无联网计划，不访问 API secrets。
 - 手动运行：Actions → Daily case research → Run workflow。`mode=plan` 只验证计划；`mode=smoke` 对 Olivia 进行一次真实联网验证，不修改日常检查状态；`mode=daily` 执行全量每日检索。
 - 在 Settings → Secrets and variables → Actions → **Repository secrets** 添加 `MODEL_API_KEY`，值为 NewAPI 密钥。无需 Environment secret 或独立搜索密钥。不要把密钥写入代码、报告或聊天。
-- 每次最多 16 个研究任务。当前 43 位网站人物＋Olivia 共 44 位，分 9 组追踪，加 3 个发现任务，共 12 个任务。每任务 1 次 Responses 请求，最多 16 次工具调用，输出上限 10,000 tokens。单案验证上限为 6 次工具调用和 5,000 输出 tokens。这些是请求数量限制，不是金额硬上限；费用以你的 NewAPI 渠道为准。
+- 每次最多 16 个研究任务。当前 43 位网站人物＋Olivia 共 44 位，分 9 组追踪，加 3 个发现任务，共 12 个任务。每任务 1 次 Messages 请求，最多 16 次搜索及 6 次页面抓取，输出上限 10,000 tokens。单案验证最多 4 次搜索及 4 次页面抓取，输出上限 12,000 tokens。这些是请求数量限制，不是金额硬上限；费用以你的 NewAPI 渠道为准。
 - 日报在该次运行的 Summary 与 `research-report-*` artifact，保留 90 天。网页不自动更新，不发送消息、不自动开 Issue。
 - 去重状态和待追踪线索保存在独立的 `research-state` 分支，不修改 `main` 的网站数据。此仓库公开，因此该分支也公开；只存公开来源的简短研究事实，不存密钥、原文、私密信息或模型思考过程。
 - 失败或部分完成会使任务失败并保留已完成进度与报告；不能把失败当成“没有新闻”。仓库长期无活动可能导致 GitHub 暂停计划任务，需检查 Actions 状态。
