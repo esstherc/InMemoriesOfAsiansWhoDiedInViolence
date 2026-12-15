@@ -1,4 +1,5 @@
 import copy
+import io
 import json
 import os
 import unittest
@@ -6,7 +7,8 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 from provider import (NoRedirect, ProviderConfigurationError, ProviderResponseError,
-                      build_payload, configuration, parse_response, request_json)
+                      build_claude_payload, build_payload, configuration,
+                      parse_claude_response, parse_response, request_json)
 from test_core import finding
 
 
@@ -101,6 +103,46 @@ class ProviderTests(unittest.TestCase):
     def test_insecure_url_rejected(self):
         self.config["base_url"] = "http://example.org/v1"
         with self.assertRaises(ProviderConfigurationError): configuration(self.config)
+
+    def test_claude_messages_search_and_fetch_evidence(self):
+        config = {**self.config, "api_style": "anthropic_messages",
+                  "model": "claude-sonnet-5-5", "web_search_tool": "web_search_20250305",
+                  "web_fetch_tool": "web_fetch_20250910"}
+        payload = build_claude_payload(self.task, "policy", [], config)
+        self.assertEqual(payload["model"], "claude-sonnet-5-5")
+        self.assertEqual(payload["tools"][0]["type"], "web_search_20250305")
+        self.assertEqual(payload["tools"][1]["type"], "web_fetch_20250910")
+        response = {"stop_reason": "end_turn", "content": [
+            {"type": "server_tool_use", "id": "search-1", "name": "web_search",
+             "input": {"query": '"Example Person" court update'}},
+            {"type": "web_search_tool_result", "tool_use_id": "search-1", "content": [
+                {"type": "web_search_result", "url": "https://example.org/story"}]},
+            {"type": "server_tool_use", "id": "fetch-1", "name": "web_fetch",
+             "input": {"url": "https://example.org/story"}},
+            {"type": "web_fetch_tool_result", "tool_use_id": "fetch-1", "content": [
+                {"type": "web_fetch_result", "content": "Article text"}]},
+            {"type": "text", "text": json.dumps(self.result)}],
+            "usage": {"input_tokens": 100, "output_tokens": 50,
+                      "server_tool_use": {"web_search_requests": 1}}}
+        parsed = parse_claude_response(response, self.task)
+        self.assertEqual(parsed["read_urls"], ["https://example.org/story"])
+        self.assertEqual(parsed["queries"], ['"Example Person" court update'])
+        response["content"][3]["content"] = {"type": "web_fetch_tool_result_error", "error_code": "blocked"}
+        self.assertEqual(parse_claude_response(response, self.task)["read_urls"], [])
+
+    def test_claude_requires_real_tool_results(self):
+        response = {"stop_reason": "end_turn", "content": [{"type": "text", "text": json.dumps(self.result)}]}
+        with self.assertRaises(ProviderConfigurationError):
+            parse_claude_response(response, self.task)
+
+    def test_html_error_is_distinguished_from_model_permission(self):
+        error = HTTPError("https://example.org/v1/responses", 403, "Forbidden",
+                          {"Content-Type": "text/html"}, io.BytesIO(b"<html>SECRET_VALUE</html>"))
+        with patch.dict(os.environ, {"MODEL_API_KEY": "SECRET_VALUE"}), patch("provider.build_opener") as opener:
+            opener.return_value.open.side_effect = error
+            with self.assertRaisesRegex(ProviderConfigurationError, "HTML error") as caught:
+                request_json(self.config, {})
+            self.assertNotIn("SECRET_VALUE", str(caught.exception))
 
 
 if __name__ == "__main__":

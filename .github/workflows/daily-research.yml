@@ -61,7 +61,7 @@ jobs:
       - name: Check NewAPI configuration and secret
         env:
           MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
-        run: python research-agent/provider.py
+        run: python research-agent/provider.py --diagnose
       - name: Restore persistent research state
         id: restore
         if: inputs.mode != 'smoke'

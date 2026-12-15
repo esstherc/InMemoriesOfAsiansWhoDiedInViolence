@@ -10,6 +10,8 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from core import RESULT_SCHEMA, canonical_url, read_json, validate_shape
 
+USER_AGENT = "MemorialResearchAgent/1.0 (+https://github.com/esstherc/InMemoriesOfAsiansWhoDiedInViolence)"
+
 
 class ProviderConfigurationError(RuntimeError):
     """Only application-authored, credential-free messages belong in this error."""
@@ -32,7 +34,8 @@ def configuration(config):
         raise ProviderConfigurationError("Set provider=newapi and a valid HTTPS base_url in config.json.")
     if not config.get("model", "").strip():
         raise ProviderConfigurationError("Set the NewAPI model ID in config.json.")
-    if config.get("web_search_tool") not in ("web_search", "web_search_preview"):
+    allowed_tools = ("web_search_20250305",) if config.get("api_style") == "anthropic_messages" else ("web_search", "web_search_preview")
+    if config.get("web_search_tool") not in allowed_tools:
         raise ProviderConfigurationError("Select a supported hosted web search tool.")
     key = os.environ.get("MODEL_API_KEY", "").strip()
     if not key:
@@ -42,22 +45,43 @@ def configuration(config):
 
 def request_json(config, payload):
     base, key = configuration(config)
-    request = Request(base + "/responses", data=json.dumps(payload).encode(), method="POST",
-                      headers={"Content-Type": "application/json", "Authorization": "Bearer " + key})
+    native = config.get("api_style") == "anthropic_messages"
+    headers = {"Content-Type": "application/json", "User-Agent": USER_AGENT, "Accept": "application/json"}
+    headers.update({"x-api-key": key, "anthropic-version": "2023-06-01"} if native else {"Authorization": "Bearer " + key})
+    request = Request(base + ("/messages" if native else "/responses"),
+                      data=json.dumps(payload).encode(), method="POST", headers=headers)
     try:
         with build_opener(NoRedirect()).open(request, timeout=config.get("request_timeout_seconds", 240)) as response:
             # No automatic POST retries: a timed-out request may already be billable.
             body = response.read(16 * 1024 * 1024 + 1)
     except HTTPError as exc:
+        content_type = exc.headers.get("Content-Type", "") if exc.headers else ""
+        body = exc.read(8192) if exc.fp is not None else b""
+        hints = []
+        if "text/html" in content_type:
+            hints.append("HTML error page; possible edge/WAF denial rather than a model error")
+        try:
+            error = json.loads(body).get("error", {})
+            message = (error.get("message", "") if isinstance(error, dict) else "").lower()
+            for words, label in ((["ip", "ip地址", "ip 地址"], "IP restriction"),
+                                 (["token", "令牌", "密钥"], "token restriction"),
+                                 (["channel", "渠道"], "channel restriction"),
+                                 (["model", "模型"], "model restriction"),
+                                 (["quota", "余额", "额度"], "quota restriction")):
+                if any(word in message for word in words):
+                    hints.append(label)
+        except (ValueError, AttributeError, UnicodeDecodeError):
+            pass
         messages = {
             400: "NewAPI rejected request parameters. Check Responses, structured output and web_search support for this model/channel.",
             401: "NewAPI rejected MODEL_API_KEY; verify the repository secret.",
-            403: "NewAPI denied this model or tool; check token/channel permissions.",
+            403: "NewAPI returned HTTP 403. Check the diagnostic hints for token, model/channel, IP or edge restrictions.",
             404: "NewAPI Responses endpoint or model was not found; check routing and model ID.",
             429: "NewAPI quota or rate limit reached. Check account balance and limits.",
         }
         if exc.code in messages:
-            raise ProviderConfigurationError(messages[exc.code]) from None
+            suffix = " Hints: " + ", ".join(hints) if hints else ""
+            raise ProviderConfigurationError(messages[exc.code] + suffix) from None
         raise ProviderResponseError(f"NewAPI HTTP {exc.code}; response body omitted.") from None
     except (URLError, TimeoutError, OSError):
         raise ProviderResponseError("NewAPI network error or timeout; request was not retried.") from None
@@ -161,15 +185,123 @@ def parse_response(response, task):
             "queries": list(dict.fromkeys(queries)), "usage": usage}
 
 
+def build_claude_payload(task, policy, previously_reported, config):
+    return {
+        "model": config["model"], "max_tokens": config["max_output_tokens"],
+        "system": policy + "\nUse exact supplied names in queries. Search the live web, fetch important pages, and return only JSON matching the output contract. No markdown fences.",
+        "messages": [{"role": "user", "content": json.dumps({"task": task,
+            "previously_reported": previously_reported, "output_schema": RESULT_SCHEMA}, ensure_ascii=False)}],
+        "tools": [
+            {"type": config["web_search_tool"], "name": "web_search", "max_uses": config["max_tool_calls_per_request"]},
+            {"type": config["web_fetch_tool"], "name": "web_fetch", "max_uses": min(6, config["max_tool_calls_per_request"])}],
+    }
+
+
+def parse_claude_response(response, task):
+    if not isinstance(response, dict) or response.get("stop_reason") != "end_turn":
+        raise ProviderResponseError("NewAPI Claude response was incomplete or did not finish.")
+    queries, observed, opened, text_parts = [], set(), set(), []
+    search_uses, fetch_uses = 0, 0
+    uses = {}
+    for block in response.get("content", []):
+        if block.get("type") == "server_tool_use":
+            uses[block.get("id")] = block
+        elif block.get("type") == "web_search_tool_result":
+            content = block.get("content")
+            if isinstance(content, dict):
+                raise ProviderResponseError("Claude web search returned a tool error.")
+            if not isinstance(content, list):
+                raise ProviderResponseError("Claude web search did not return auditable results.")
+            use = uses.get(block.get("tool_use_id"), {})
+            query = use.get("input", {}).get("query", "")
+            if use.get("name") != "web_search" or not isinstance(query, str) or not query.strip():
+                raise ProviderResponseError("Claude web search query metadata was missing.")
+            search_uses += 1
+            queries.append(query)
+            for source in content:
+                if isinstance(source, dict) and source.get("type") == "web_search_result":
+                    try: observed.add(canonical_url(source.get("url", "")))
+                    except ValueError: pass
+        elif block.get("type") == "web_fetch_tool_result":
+            content = block.get("content")
+            if isinstance(content, dict) and content.get("type", "").endswith("error"):
+                continue
+            use = uses.get(block.get("tool_use_id"), {})
+            url = use.get("input", {}).get("url", "")
+            if use.get("name") == "web_fetch":
+                try:
+                    url = canonical_url(url)
+                    # A successful fetch carries page text; a search result does not.
+                    if content:
+                        observed.add(url)
+                        opened.add(url)
+                        fetch_uses += 1
+                except ValueError:
+                    pass
+        elif block.get("type") == "text":
+            text_parts.append(block.get("text", ""))
+    if not search_uses or not queries:
+        raise ProviderConfigurationError("Claude channel returned no auditable web searches. Check NewAPI's web-search passthrough.")
+    try:
+        result = json.loads("".join(text_parts))
+        validate_shape(result, RESULT_SCHEMA)
+    except (ValueError, TypeError):
+        raise ProviderResponseError("Claude output did not match the research schema.") from None
+    normalized_queries = [normalize(q) for q in queries]
+    audited = {person["id"] for person in task["people"] if any(
+        normalize(name) and f" {normalize(name)} " in f" {query} "
+        for name in [person["name"], *person.get("aliases", [])] for query in normalized_queries)}
+    claimed = set(result["checked_case_ids"])
+    if claimed - audited:
+        result["checked_case_ids"] = sorted(claimed & audited)
+        result["task_complete"] = False
+        result["limitations"].append("部分人物缺少可审计的姓名检索记录，未记为已查。")
+    if not task["people"] and len(set(queries)) < 4:
+        result["task_complete"] = False
+        result["limitations"].append("发现任务实际查询不足四条，保留补查。")
+    usage = response.get("usage") or {}
+    usage = {k: usage[k] for k in ("input_tokens", "output_tokens") if isinstance(usage.get(k), int)}
+    usage.update(web_search_calls=search_uses, web_fetch_calls=fetch_uses, requests=1)
+    return {"result": result, "observed_urls": sorted(observed), "read_urls": sorted(opened),
+            "queries": list(dict.fromkeys(queries)), "usage": usage}
+
+
 def research(*, task, policy, previously_reported, config):
+    if config.get("api_style") == "anthropic_messages":
+        payload = build_claude_payload(task, policy, previously_reported, config)
+        return parse_claude_response(request_json(config, payload), task)
     payload = build_payload(task, policy, previously_reported, config)
     return parse_response(request_json(config, payload), task)
 
 
+def diagnose(config):
+    """Read-only model catalog probe. Never echo API error bodies or credentials."""
+    base, key = configuration(config)
+    req = Request(base + "/models", headers={"Authorization": "Bearer " + key,
+                  "User-Agent": USER_AGENT, "Accept": "application/json"})
+    try:
+        with build_opener(NoRedirect()).open(req, timeout=30) as response:
+            data = json.loads(response.read(2 * 1024 * 1024))
+        models = [m.get("id", "") for m in data.get("data", []) if isinstance(m, dict)]
+        selected = config["model"] in models
+        candidates = [m for m in models if re.fullmatch(r"[A-Za-z0-9_.:/-]{1,120}", m)
+                      and any(s in m.lower() for s in ("gpt", "search", "sonar", "gemini"))][:80]
+        print(json.dumps({"model_catalog_status": 200, "selected_model_listed": selected,
+                          "model_count": len(models), "candidate_model_ids": candidates}, ensure_ascii=False))
+    except HTTPError as exc:
+        print(json.dumps({"model_catalog_status": exc.code,
+                          "html_error": "text/html" in exc.headers.get("Content-Type", "")}))
+    except (URLError, TimeoutError, ValueError, OSError):
+        print("Model catalog request failed; no credential or response body logged.")
+
+
 if __name__ == "__main__":
     try:
-        configuration(read_json(Path(__file__).with_name("config.json")))
+        config = read_json(Path(__file__).with_name("config.json"))
+        configuration(config)
         print("NewAPI configuration and MODEL_API_KEY are present; live capability is not yet verified.")
+        if "--diagnose" in sys.argv:
+            diagnose(config)
     except ProviderConfigurationError as exc:
         print(str(exc), file=sys.stderr)
         sys.exit(1)

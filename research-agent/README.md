@@ -1,6 +1,6 @@
 # 每日案件检索 agent
 
-使用 NewAPI 接口 `https://newapi.gisphere.info/v1`，默认模型 `gpt-5.4`，通过 Responses API 的 `web_search` 工具联网搜索。代码和离线测试已经实现；真实接口能力须通过 Actions 的 `smoke` 模式验证。2026-12-15 无凭证访问 `/v1/models` 返回 HTTP 401，不能据此推断账户可用模型或工具权限。
+使用 NewAPI 接口 `https://newapi.gisphere.info/v1`，用户指定模型 `claude-sonnet-5-5`（其密钥允许的模型之一），通过原生 Messages API 的 `web_search` 和 `web_fetch` 工具联网搜索。代码和离线测试已实现；真实接口能力须通过 Actions 的 `smoke` 模式验证。
 
 ## 每日做什么
 
@@ -61,7 +61,8 @@ usage: API 用量元数据（不要包含密钥或原始请求头）
 
 - 模型列表可用不代表上游渠道提供联网工具。实际响应必须包含成功的 `web_search_call`、真实查询记录和来源元数据；只有模型文字回答会直接失败，不当作检索成功。
 - HTTP 401：检查 Repository secret；403：检查模型／工具权限；400/404：检查 Responses 路由与工具支持；429：检查额度与限流。错误正文不写入日志，防止泄露凭证。
+- 2026-12-15 首次 `smoke` 运行：GitHub 已读取 `MODEL_API_KEY`，但此前误选了密钥不允许的 `gpt-5.4`，NewAPI `/v1/responses` 返回 HTTP 403。已根据用户截图改用允许的 `claude-sonnet-5-5` 和 `/v1/messages`；须部署后重跑 `smoke` 确认真实联网检索。
 - `config.json` 中可改 `model` 和 `web_search_tool`。旧渠道若仅支持 `web_search_preview` 可明确配置，但仍必须返回可审计查询和来源。程序不会自动退回无联网聊天，也不会自动重试可能已计费的 POST 请求。
 - 页面打开成功的工具记录与模型返回的证据片段共同决定页面证据标记；它仍是模型研究草稿，需要人工核验。来源冲突、民族身份和事实边界不能仅靠程序去重来解决。
 
-参考：[GitHub 定时工作流文档](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)、[NewAPI Responses](https://doc.newapi.pro/en/api/openai-responses/)、[GPT-5.4 工具支持](https://developers.openai.com/api/docs/models/gpt-5.4)。
+参考：[GitHub 定时工作流文档](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)、[NewAPI Messages](https://doc.newapi.pro/en/api/anthropic-chat/)、[Claude 网页搜索](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool)、[Claude 网页抓取](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool)。

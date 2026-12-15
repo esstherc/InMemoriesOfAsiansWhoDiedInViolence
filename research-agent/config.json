@@ -1,9 +1,10 @@
 {
   "provider": "newapi",
   "base_url": "https://newapi.gisphere.info/v1",
-  "model": "gpt-5.4",
-  "web_search_tool": "web_search",
-  "reasoning_effort": "low",
+  "model": "claude-sonnet-5-5",
+  "api_style": "anthropic_messages",
+  "web_search_tool": "web_search_20250305",
+  "web_fetch_tool": "web_fetch_20250910",
   "request_timeout_seconds": 240,
   "timezone": "Asia/Shanghai",
   "overlap_days": 3,
