@@ -1,0 +1,12 @@
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -26,6 +26,8 @@
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="Asian Lives Lost to Violence">
+ <meta name="twitter:description" content="Asian people killed in the United States since 2021. What is known about each of them.">
++<link rel="stylesheet" href="feedback/feedback.css">
++<script defer src="feedback/feedback.js"></script>
+ <meta name="twitter:image" content="og-image.png">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

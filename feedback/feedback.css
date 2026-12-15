@@ -1,0 +1,69 @@
+.feedback { margin-top: 4rem; }
+.feedback details { max-width: 42rem; border-block: 1px solid var(--line); }
+.feedback details + details { border-top: 0; }
+.feedback summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  list-style: none;
+  font: 400 clamp(1.3rem, 3vw, 1.75rem)/1.35 var(--serif);
+  cursor: pointer;
+}
+.feedback summary::-webkit-details-marker { display: none; }
+.feedback summary::after { content: "+"; font-family: var(--sans); }
+.feedback details[open] summary::after { content: "−"; }
+.feedback summary::after, .feedback button[type="submit"]::after {
+  color: var(--candle);
+  opacity: .55;
+  transition: opacity .25s var(--ease), text-shadow .25s var(--ease);
+}
+.feedback button[type="submit"]::after { content: " →"; }
+.feedback :is(summary, button[type="submit"]):is(:hover, :focus-visible)::after {
+  opacity: 1;
+  text-shadow: 0 0 .9rem rgba(255, 184, 104, .45);
+}
+.feedback form { display: grid; gap: 1.2rem; padding: .5rem 0 1.5rem; }
+.feedback label { display: grid; gap: .35rem; font-size: .95rem; }
+.feedback :is(input, select, textarea) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: .65rem .85rem;
+  border: 1px solid var(--rim);
+  border-radius: .35rem;
+  color: var(--ink);
+  background: var(--card);
+  font: 400 1rem/1.55 var(--sans);
+}
+.feedback textarea { resize: vertical; }
+.feedback .fb-note, .feedback .fb-status { color: var(--muted); font-size: .92rem; overflow-wrap: anywhere; }
+.feedback form p { margin: 0; }
+.feedback .fb-status:empty, .feedback [hidden] { display: none; }
+.feedback .fb-actions { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.feedback button {
+  cursor: pointer;
+  min-height: 44px;
+  font: inherit;
+  background: transparent;
+  color: var(--ink);
+  padding: 0;
+  border: 0;
+}
+.feedback .fb-copy { color: var(--muted); }
+.feedback :is(summary, button) {
+  text-decoration: underline 1px transparent;
+  text-underline-offset: .25em;
+  transition: text-decoration-color .2s var(--ease), color .25s var(--ease);
+}
+.feedback :is(summary, button):is(:hover, :focus-visible) {
+  color: var(--ink);
+  text-decoration-color: currentColor;
+}
+.feedback :focus-visible { outline: 2px solid var(--candle); outline-offset: 3px; }
+.feedback :is(input, textarea, select):hover { border-color: var(--muted); }
+.feedback button:disabled { opacity: .65; cursor: wait; }
+@media (prefers-reduced-motion: reduce) {
+  .feedback :is(summary, button), .feedback summary::after, .feedback button[type="submit"]::after { transition: none; }
+}

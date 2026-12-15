@@ -1,0 +1,43 @@
+diff --git a/app.js b/app.js
+--- a/app.js
++++ b/app.js
+@@ -274,7 +274,7 @@
+       '<div class="person-head' + ((p.photos || []).length ? " has-gallery" : "") + '">' + gallery(lang, p) + '<div class="ph-text"><h1>' + esc(p.name) + '</h1>' + meta + '</div></div>';
+ 
+     html += '<section class="section" aria-labelledby="s-life"><h2 id="s-life">' + esc(p.sex === 'F' ? t.lifeF : p.sex === 'M' ? t.lifeM : t.life) + '</h2><p>' + esc(p.life[lang]) + '</p></section>';
+-    html += '<section class="section" aria-labelledby="s-what"><h2 id="s-what">' + esc(t.what) + '</h2><p>' + esc(p.what[lang]) + '</p></section>';
++    html += '<section class="section" aria-labelledby="s-what"><h2 id="s-what">' + esc(t.what) + '</h2>' + window.ReadingChoice.what(p, lang, esc) + '</section>';
+ 
+     html += '<section class="section" aria-labelledby="s-upd"><h2 id="s-upd">' + esc(t.updates) + '</h2>' +
+       '<p class="section-note">' + esc(t.checked) + " " + esc(fmtDate(p.last_checked, lang, "long")) + '</p><ol class="updates">';
+@@ -285,7 +285,7 @@
+ 
+     var tl = p.tally, filt = p.media.some(function (m) { return m.type; });
+     function mediaItem(m) {
+-      return '<li' + (filt ? ' data-type="' + esc(m.type || "") + '" data-hl="' + (m.hl ? 1 : 0) + '" data-us="' + (m.us ? 1 : 0) + '" data-lang="' + esc(m.lang || "en") + '" data-date="' + esc(m.date || "") + '"' : "") + '><time' + (m.date ? ' datetime="' + esc(m.date) + '"' : "") + '>' + esc(fmtDate(m.date, lang, "short")) + '</time><div><span class="outlet">' + esc(m.outlet) + '</span>' + ext(m.url, m.title) + (m.neutral ? '<span class="neutral-note">' + esc(t.neutral) + '</span>' : "") + '</div></li>';
++      return '<li' + (filt ? ' data-type="' + esc(m.type || "") + '" data-hl="' + (m.hl ? 1 : 0) + '" data-us="' + (m.us ? 1 : 0) + '" data-lang="' + esc(m.lang || "en") + '" data-date="' + esc(m.date || "") + '"' : "") + '><time' + (m.date ? ' datetime="' + esc(m.date) + '"' : "") + '>' + esc(fmtDate(m.date, lang, "short")) + '</time><div><span class="outlet">' + esc(m.outlet) + '</span>' + window.ReadingChoice.headline(m, lang, ext) + (m.neutral ? '<span class="neutral-note">' + esc(t.neutral) + '</span>' : "") + '</div></li>';
+     }
+     html += '<section class="section" aria-labelledby="s-media"><h2 id="s-media">' + esc(t.media) + '</h2>' +
+       '<p class="section-note">' + esc(joinMeta(lang, [t.stories(tl.total), t.outlets(tl.mainstream)])) + '</p>';
+diff --git a/index.html b/index.html
+--- a/index.html
++++ b/index.html
+@@ -30,7 +30,8 @@
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..600&family=Noto+Serif+SC:wght@300..700&display=swap">
+-<link rel="stylesheet" href="styles.css">
++<link rel="stylesheet" href="styles.css">
++<link rel="stylesheet" href="reading-choice/reading-choice.css">
+ </head>
+ <body>
+ <a class="skip" href="#main" data-skip>Skip to Content</a>
+@@ -55,6 +56,7 @@
+ <noscript><p class="wrap">This site needs JavaScript to show its pages.</p></noscript>
+ <script src="data.js"></script>
+ <script src="map.js"></script>
+-<script src="app.js"></script>
++<script src="reading-choice/reading-choice.js"></script>
++<script src="app.js"></script>
+ </body>
+ </html>

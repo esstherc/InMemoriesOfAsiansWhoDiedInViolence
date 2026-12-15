@@ -19,26 +19,8 @@
       life: "Life", lifeM: "About Him", lifeF: "About Her", what: "What Happened", updates: "Latest Updates", media: "Coverage",
       checked: "Last checked", undated: "—",
       notFound: "We could not find this page.", goHome: "Go to All Victims",
-      cov_intro: ["This page records how the press reported each case: the total number of stories, which general-audience outlets (national outlets, local television and local newspapers) reported it, and which outlets followed the case with two or more stories. Asian American community outlets are listed separately.", "Figures come from searches run through December 11, 2026."],
-      cov_people: "By Person", cov_outlets: "By Outlet", o_loc: "Location",
-      v_label: "Views", v_table: "Table", v_timeline: "Timeline", v_matrix: "Matrix", k_comm: "Community", mx_inc: "Incident",
-      tl_note: "Each row is one incident; people killed in the same incident share a row. Each dot is one story, placed by how long after the incident it was published. The thin line ends at the date of our last search, December 11, 2026, so recent incidents have had less time to be covered. The time axis is not evenly spaced: the first days take up the most room. Duplicate links are counted once, and official statements and aggregators are left out, so counts can differ from the table.",
-      tl_key_g: "General-audience outlet (national, local TV, local news)", tl_key_c: "Community outlet", tl_axis: "Time after the incident",
-      tl_ticks: ["Day 0", "1 day", "1 week", "1 month", "6 months", "1 year", "2 years", "5 years"],
-      tl_stories: function (n) { return n + (n === 1 ? " story" : " stories"); },
-      tl_last: function (s) { return "last story " + s; }, tl_none: "no dated stories",
-      tl_undated: function (n) { return n ? n + (n === 1 ? " story has" : " stories have") + " no exact date and " + (n === 1 ? "is" : "are") + " not shown on the timeline." : ""; },
-      span: function (d) { if (d < 1) return "the same day"; if (d < 14) return d + (d === 1 ? " day" : " days") + " after"; if (d < 60) return Math.round(d / 7) + " weeks after"; if (d < 730) return Math.round(d / 30.4) + " months after"; return (d / 365).toFixed(1).replace(/\.0$/, "") + " years after"; },
-      mx_note: "Each row is one incident. Each cell counts the stories we found from that type of outlet. A ● means at least one outlet of that type ran two or more stories on the incident. Counts reflect how deeply each case was searched, so read across a row rather than comparing rows. Duplicate links are counted once, and official statements and aggregators are left out.",
-      mx_f: " (at least one outlet ran two or more stories)",
-      v_media: "Media", md_all: "All", md_count: function (x, y) { return "Showing " + x + " of " + y + " outlets"; },
-      md_search: "Search outlets", md_loc_all: "All locations", md_loc_none: "No location", md_more: "Show all outlets", md_less: "Only outlets that reported 2+ incidents", md_inc: "Incidents reported", md_fol: "Followed",
-      md_note: function (n) { return "Outlets ranked by how many of the " + n + " incidents they reported. The bar shows incidents reported; the solid part is the incidents where the outlet ran two or more stories. Local outlets cover local events, so a local station reporting one or two incidents is expected; the outlets near the top are the ones that reported across places. Counts come from our searches, so they show where we found reporting, not everything an outlet has run. Duplicate links are counted once."; },
-      c_name: "Name", c_stories: "Stories", c_main: "Mainstream outlets", c_followed: "Followed by", none: "None",
-      o_outlet: "Outlet", o_type: "Type", o_cases: "Cases covered", o_tracked: "Cases followed",
-      national: "National", local_tv: "Local TV", local_news: "Local News",
-      stories: function (n) { return n + (n === 1 ? " story" : " stories"); },
-      outlets: function (n) { return n + (n === 1 ? " mainstream outlet" : " mainstream outlets"); },
+      stories: function (n) { return n + (n === 1 ? " report" : " reports"); },
+      outlets: function (n) { return n + (n === 1 ? " general-audience outlet" : " general-audience outlets"); },
       about_p: [
         "On November 6, 2026, Shao Ling Huang was at work in a massage parlor in Flushing, Queens, when she was stabbed about 77 times and killed.",
         "November 6, Melbourne. Delivery rider Feng Jianming was stabbed to death.",
@@ -72,26 +54,8 @@
       life: "生平与简介", lifeM: "关于他", lifeF: "关于她", what: "如何遇害", updates: "最新进展", media: "新闻报道",
       checked: "最后核实", undated: "—",
       notFound: "找不到这个页面。", goHome: "回到全部受害者",
-      cov_intro: ["本页记录媒体如何报道案件：包括案件被报道总数，哪些大众媒体（全国性媒体、地方电视台、地方报纸）报道过，哪些媒体持续追踪，这其中，亚裔社群媒体单独列出。", "报道数据截至 2026 年 12 月 11 日。"],
-      cov_people: "按人物", cov_outlets: "按媒体", o_loc: "所在地",
-      v_label: "视图", v_table: "表格", v_timeline: "时间线", v_matrix: "矩阵", k_comm: "亚裔社群媒体", mx_inc: "事件",
-      tl_note: "每一行是一起事件，同一事件中遇害的人共用一行。每个圆点是一篇报道，位置表示它在事发后多久发表。细线延伸到我们最后一次搜索的日期（2026 年 12 月 11 日），所以越近的事件，被报道的时间越短。时间轴不是均匀的：事发后最初几天占的空间最大。重复的链接只算一次，官方声明和聚合平台不计入，所以数字可能与表格不同。",
-      tl_key_g: "大众媒体（全国性、地方电视、地方新闻）", tl_key_c: "亚裔社群媒体", tl_axis: "事发后的时间",
-      tl_ticks: ["当天", "1 天", "1 周", "1 个月", "6 个月", "1 年", "2 年", "5 年"],
-      tl_stories: function (n) { return n + " 篇报道"; },
-      tl_last: function (s) { return "最后一篇在" + s; }, tl_none: "没有带日期的报道",
-      tl_undated: function (n) { return n ? n + " 篇报道没有确切日期，未显示在时间线上。" : ""; },
-      span: function (d) { if (d < 1) return "事发当天"; if (d < 14) return d + " 天后"; if (d < 60) return Math.round(d / 7) + " 周后"; if (d < 730) return Math.round(d / 30.4) + " 个月后"; return (d / 365).toFixed(1).replace(/\.0$/, "") + " 年后"; },
-      mx_note: "每一行是一起事件。每个格子是我们找到的、来自该类媒体的报道篇数。● 表示该类媒体中至少有一家对该事件刊发了两篇或以上报道。数字反映的是每案的搜索深度，请在同一行内比较，不要在行与行之间比较。重复链接只算一次，官方声明和聚合平台不计入。",
-      mx_f: "（至少一家媒体刊发了两篇或以上）",
-      v_media: "媒体", md_all: "全部", md_count: function (x, y) { return "显示 " + x + " / " + y + " 家媒体"; },
-      md_search: "搜索媒体", md_loc_all: "所有地点", md_loc_none: "无地点", md_more: "显示全部媒体", md_less: "只看报道过 2 起及以上事件的媒体", md_inc: "报道过的事件", md_fol: "持续追踪",
-      md_note: function (n) { return "按报道过的事件数排序（共 " + n + " 起）。横条表示报道过的事件数，实心部分是该媒体刊发了两篇或以上报道的事件数。地方媒体只报道本地的事，所以地方台只报道一两起是正常的；排在前面的是跨地区报道的媒体。数字来自我们的搜索，只代表我们找到的报道，不是媒体刊发过的全部。重复链接只算一次。"; },
-      c_name: "姓名", c_stories: "报道数", c_main: "主流媒体数", c_followed: "持续跟踪", none: "无",
-      o_outlet: "媒体", o_type: "类型", o_cases: "报道过的案件数", o_tracked: "持续跟踪的案件数",
-      national: "全国性", local_tv: "地方电视", local_news: "地方新闻",
       stories: function (n) { return n + " 篇报道"; },
-      outlets: function (n) { return n + " 家主流媒体"; },
+      outlets: function (n) { return n + " 家大众媒体"; },
       about_p: [
         "2026 年 11 月 6 日，Shao Ling Huang 在皇后区法拉盛一家按摩店里上班，被人连捅约 77 刀，遇害。",
         "11 月 6 日，墨尔本。送餐员 Feng Jianming 被人刺死。",
@@ -250,7 +214,8 @@
   function home(lang) {
     var t = T[lang], years = [], by = {};
     D.people.forEach(function (p) { (by[p.year] = by[p.year] || []).push(p); if (years.indexOf(p.year) < 0) years.push(p.year); });
-    var html = hero(lang) + '<div class="wrap people" id="people" tabindex="-1"><h2 class="section-title reveal">' + esc(t.incomplete) + '</h2>';
+    var html = hero(lang) + '<div class="wrap people" id="people" tabindex="-1">';
+    html += '<h2 class="section-title reveal">' + esc(t.incomplete) + '</h2>';
     years.forEach(function (y) {
       html += '<h3 class="year reveal">' + y + '</h3><ul class="grid">';
       by[y].forEach(function (p) {
@@ -274,7 +239,7 @@
       '<div class="person-head' + ((p.photos || []).length ? " has-gallery" : "") + '">' + gallery(lang, p) + '<div class="ph-text"><h1>' + esc(p.name) + '</h1>' + meta + '</div></div>';
 
     html += '<section class="section" aria-labelledby="s-life"><h2 id="s-life">' + esc(p.sex === 'F' ? t.lifeF : p.sex === 'M' ? t.lifeM : t.life) + '</h2><p>' + esc(p.life[lang]) + '</p></section>';
-    html += '<section class="section" aria-labelledby="s-what"><h2 id="s-what">' + esc(t.what) + '</h2><p>' + esc(p.what[lang]) + '</p></section>';
+    html += '<section class="section" aria-labelledby="s-what"><h2 id="s-what">' + esc(t.what) + '</h2>' + window.ReadingChoice.what(p, lang, esc) + '</section>';
 
     html += '<section class="section" aria-labelledby="s-upd"><h2 id="s-upd">' + esc(t.updates) + '</h2>' +
       '<p class="section-note">' + esc(t.checked) + " " + esc(fmtDate(p.last_checked, lang, "long")) + '</p><ol class="updates">';
@@ -285,7 +250,7 @@
 
     var tl = p.tally, filt = p.media.some(function (m) { return m.type; });
     function mediaItem(m) {
-      return '<li' + (filt ? ' data-type="' + esc(m.type || "") + '" data-hl="' + (m.hl ? 1 : 0) + '" data-us="' + (m.us ? 1 : 0) + '" data-lang="' + esc(m.lang || "en") + '" data-date="' + esc(m.date || "") + '"' : "") + '><time' + (m.date ? ' datetime="' + esc(m.date) + '"' : "") + '>' + esc(fmtDate(m.date, lang, "short")) + '</time><div><span class="outlet">' + esc(m.outlet) + '</span>' + ext(m.url, m.title) + (m.neutral ? '<span class="neutral-note">' + esc(t.neutral) + '</span>' : "") + '</div></li>';
+      return '<li' + (filt ? ' data-type="' + esc(m.type || "") + '" data-hl="' + (m.hl ? 1 : 0) + '" data-us="' + (m.us ? 1 : 0) + '" data-lang="' + esc(m.lang || "en") + '" data-date="' + esc(m.date || "") + '"' : "") + '><time' + (m.date ? ' datetime="' + esc(m.date) + '"' : "") + '>' + esc(fmtDate(m.date, lang, "short")) + '</time><div><span class="outlet">' + esc(m.outlet) + '</span>' + window.ReadingChoice.headline(m, lang, ext) + (m.neutral ? '<span class="neutral-note">' + esc(t.neutral) + '</span>' : "") + '</div></li>';
     }
     html += '<section class="section" aria-labelledby="s-media"><h2 id="s-media">' + esc(t.media) + '</h2>' +
       '<p class="section-note">' + esc(joinMeta(lang, [t.stories(tl.total), t.outlets(tl.mainstream)])) + '</p>';
@@ -314,169 +279,10 @@
   function outletLoc(name) { var o = OUTLET_INFO[name]; return o ? o.l : ""; }
   function outletLabel(name) { var l = outletLoc(name); return outletName(name) + (l ? ", " + l : ""); }
 
-  function covTables(lang) {
-    var t = T[lang], html = "";
-    html += '<div class="table-wrap"><table><caption>' + esc(t.cov_people) + '</caption><thead><tr><th scope="col">' + esc(t.c_name) +
-      '</th><th scope="col" class="num">' + esc(t.c_stories) + '</th><th scope="col" class="num">' + esc(t.c_main) + '</th><th scope="col">' + esc(t.c_followed) + '</th></tr></thead><tbody>';
-    D.people.forEach(function (p) {
-      html += '<tr><td><a href="#/' + lang + '/p/' + p.id + '">' + esc(p.name) + '</a></td><td class="num">' + p.tally.total + '</td><td class="num">' + p.tally.mainstream + '</td><td>' + esc(p.tally.tracked.map(outletLabel).join("; ") || t.none) + '</td></tr>';
-    });
-    html += '</tbody></table></div>';
-    return html;
-  }
-
-  var COV_KINDS = ["national", "local_tv", "local_news", "community"];
-  function dayNum(s) { var p = s.split("-"); return Math.round(Date.UTC(+p[0], +p[1] - 1, +p[2]) / 86400000); }
-  // One group per incident; people killed in the same incident share their stories, counted once by link.
-  function covGroups() {
-    var map = {}, order = [];
-    D.people.forEach(function (p) {
-      var k = p.incident + "|" + p.place, g = map[k];
-      if (!g) { g = map[k] = { incident: p.incident, place: p.place, people: [], seen: {}, stories: [] }; order.push(g); }
-      g.people.push({ id: p.id, name: p.name });
-      (p.media || []).forEach(function (m) {
-        if (COV_KINDS.indexOf(m.kind) < 0 || g.seen[m.url]) return;
-        g.seen[m.url] = 1; g.stories.push(m);
-      });
-    });
-    return order;
-  }
-  function covNames(lang, g) {
-    return g.people.map(function (p) { return '<a href="#/' + lang + '/p/' + p.id + '">' + esc(p.name) + '</a>'; }).join(", ");
-  }
-  function covTabs(lang, view) {
-    var t = T[lang], items = [["table", t.v_table, ""], ["timeline", t.v_timeline, "/timeline"], ["matrix", t.v_matrix, "/matrix"], ["media", t.v_media, "/media"]];
-    return '<nav class="cov-views" aria-label="' + esc(t.v_label) + '">' + items.map(function (i) {
-      return '<a href="#/' + lang + '/coverage' + i[2] + '"' + (i[0] === view ? ' aria-current="page"' : "") + ">" + esc(i[1]) + "</a>";
-    }).join("") + "</nav>";
-  }
-  function covTimeline(lang) {
-    var t = T[lang], gs = covGroups(), asof = dayNum(D.generated), max = 1, undated = 0;
-    gs.forEach(function (g) { g.start = dayNum(g.incident); g.end = Math.max(0, asof - g.start); if (g.end > max) max = g.end; });
-    function pos(d) { return Math.log(d + 1) / Math.log(max + 1) * 100; }
-    var steps = [0, 1, 7, 30, 182, 365, 730, 1825], ticks = "", axis = "";
-    steps.forEach(function (d, i) {
-      if (d > max) return;
-      var x = pos(d);
-      ticks += '<b class="tl-tick" style="left:' + x.toFixed(2) + '%"></b>';
-      axis += '<span class="' + (x < 2 ? "is-first" : x > 92 ? "is-last" : "") + '" style="left:' + x.toFixed(2) + '%">' + esc(t.tl_ticks[i]) + "</span>";
-    });
-    var rows = gs.map(function (g) {
-      var dots = "", last = -1;
-      g.stories.forEach(function (m) {
-        if (!m.date || m.date.length !== 10) { undated++; return; }
-        var d = Math.max(0, dayNum(m.date) - g.start); if (d > last) last = d;
-        dots += '<i class="tl-dot' + (m.kind === "community" ? " c" : "") + '" style="left:' + pos(d).toFixed(2) + '%"></i>';
-      });
-      var stat = t.tl_stories(g.stories.length) + " · " + (last >= 0 ? t.tl_last(t.span(last)) : t.tl_none);
-      return '<li class="tl-row"><div class="tl-label"><span class="tl-names">' + covNames(lang, g) + '</span><span class="meta">' + esc(g.place + " · " + g.incident) + '</span><span class="meta">' + esc(stat) +
-        '</span></div><div class="tl-track" aria-hidden="true">' + ticks + '<i class="tl-line" style="width:' + pos(g.end).toFixed(2) + '%"></i>' + dots + "</div></li>";
-    }).join("");
-    return '<p class="cov-note">' + esc(t.tl_note) + '</p>' +
-      '<p class="cov-key"><span><i class="tl-dot key"></i>' + esc(t.tl_key_g) + '</span><span><i class="tl-dot key c"></i>' + esc(t.tl_key_c) + '</span></p>' +
-      '<div class="tl-wrap"><div class="tl-axis" aria-hidden="true"><div class="tl-axis-pad">' + esc(t.tl_axis) + '</div><div class="tl-axis-track">' + axis + '</div></div><ol class="tl">' + rows + "</ol></div>" +
-      '<p class="cov-note">' + esc(t.tl_undated(undated)) + "</p>";
-  }
-  function covMatrix(lang) {
-    var t = T[lang], gs = covGroups();
-    var head = '<tr><th scope="col">' + esc(t.mx_inc) + "</th>" + COV_KINDS.map(function (k) { return '<th scope="col" class="mx">' + esc(t[k === "community" ? "k_comm" : k]) + "</th>"; }).join("") + "</tr>";
-    var body = gs.map(function (g) {
-      var cells = COV_KINDS.map(function (k) {
-        var by = {}, n = 0, f = false;
-        g.stories.forEach(function (m) { if (m.kind !== k) return; n++; var o = outletName(m.outlet); by[o] = (by[o] || 0) + 1; if (by[o] >= 2) f = true; });
-        var tier = n === 0 ? 0 : n < 3 ? 1 : n < 6 ? 2 : 3;
-        return '<td class="mx m' + tier + '">' + (n ? n + (f ? '<span class="mx-f" aria-hidden="true"> ●</span><span class="sr">' + esc(t.mx_f) + "</span>" : "") : '<span aria-hidden="true">—</span><span class="sr">0</span>') + "</td>";
-      }).join("");
-      return '<tr><th scope="row"><span class="tl-names">' + covNames(lang, g) + '</span><span class="meta">' + esc(g.place + " · " + g.incident) + "</span></th>" + cells + "</tr>";
-    }).join("");
-    return '<p class="cov-note">' + esc(t.mx_note) + '</p><div class="table-wrap"><table class="mx-table"><caption class="sr">' + esc(t.v_matrix) + "</caption><thead>" + head + "</thead><tbody>" + body + "</tbody></table></div>";
-  }
-
-  function covMedia(lang) {
-    var t = T[lang], gs = covGroups(), by = {}, list = [];
-    gs.forEach(function (g) {
-      var inc = {};
-      g.stories.forEach(function (m) {
-        var k = outletName(m.outlet), o = by[k];
-        if (!o) { o = by[k] = { name: k, loc: "", kinds: {}, inc: 0, fol: 0, stories: 0 }; list.push(o); }
-        if (!o.loc) o.loc = outletLoc(m.outlet);
-        o.kinds[m.kind] = (o.kinds[m.kind] || 0) + 1; o.stories++; inc[k] = (inc[k] || 0) + 1;
-      });
-      Object.keys(inc).forEach(function (k) { by[k].inc++; if (inc[k] >= 2) by[k].fol++; });
-    });
-    var states = {};
-    list.forEach(function (o) {
-      var n = 0; Object.keys(o.kinds).forEach(function (k) { if (o.kinds[k] > n) { n = o.kinds[k]; o.kind = k; } });
-      o.st = o.loc ? o.loc.split(", ").pop() : ""; if (o.st) states[o.st] = (states[o.st] || 0) + 1;
-    });
-    list.sort(function (a, b) { return b.inc - a.inc || b.fol - a.fol || b.stories - a.stories || (a.name < b.name ? -1 : 1); });
-    var N = gs.length;
-    var chips = '<button type="button" data-k="all" aria-pressed="true">' + esc(t.md_all) + "</button>" + COV_KINDS.map(function (k) { return '<button type="button" data-k="' + k + '" aria-pressed="false">' + esc(t[k === "community" ? "k_comm" : k]) + "</button>"; }).join("");
-    var opts = '<option value="">' + esc(t.md_loc_all) + "</option>" + Object.keys(states).sort().map(function (s) { return '<option value="' + s + '">' + esc(s) + " (" + states[s] + ")</option>"; }).join("") + '<option value="-">' + esc(t.md_loc_none) + "</option>";
-    function th(key, label, cls, sort) { return '<th scope="col"' + (cls ? ' class="' + cls + '"' : "") + ' data-key="' + key + '"' + (sort ? ' aria-sort="descending"' : "") + '><button type="button" class="th-sort">' + esc(label) + '<span class="th-ind" aria-hidden="true">' + (sort ? "▼" : "") + "</span></button></th>"; }
-    var rows = list.map(function (o) {
-      var type = o.kind === "community" ? t.k_comm : t[o.kind];
-      return '<tr data-n="' + esc(o.name.toLowerCase()) + '" data-kind="' + o.kind + '" data-st="' + esc(o.st) + '" data-loc="' + esc(o.loc) + '" data-type="' + esc(type) + '" data-inc="' + o.inc + '" data-fol="' + o.fol + '" data-stories="' + o.stories + '"><td>' + esc(o.name) + "</td><td>" + esc(type) + "</td><td>" + esc(o.loc || "—") + '</td><td class="md-bar"><span class="bar" aria-hidden="true"><i style="width:' + (o.inc / N * 100).toFixed(1) + '%"></i><i class="f" style="width:' + (o.fol / N * 100).toFixed(1) + '%"></i></span><span class="md-n">' + o.inc + '</span></td><td class="num">' + o.fol + '</td><td class="num">' + o.stories + "</td></tr>";
-    }).join("");
-    return '<p class="cov-note">' + esc(t.md_note(N)) + '</p><div class="md-ctl"><div class="cov-chips" role="group" aria-label="' + esc(t.o_type) + '">' + chips + "</div>" +
-      '<div class="md-fields"><label><span class="sr">' + esc(t.md_search) + '</span><input type="search" class="md-q" placeholder="' + esc(t.md_search) + '" autocomplete="off"></label><label><span class="sr">' + esc(t.o_loc) + '</span><select class="md-loc">' + opts + "</select></label></div>" +
-      '<p class="md-line"><span class="md-count" aria-live="polite"></span><button type="button" class="md-more"></button></p></div>' +
-      '<div class="table-wrap"><table class="md-table"><caption class="sr">' + esc(t.v_media) + "</caption><thead><tr>" + th("n", t.o_outlet) + th("type", t.o_type) + th("loc", t.o_loc) + th("inc", t.md_inc, "", true) + th("fol", t.md_fol, "num") + th("stories", t.c_stories, "num") + "</tr></thead><tbody>" + rows + "</tbody></table></div>";
-  }
-  function initMediaFilter(lang) {
-    var box = main.querySelector(".md-ctl"); if (!box) return;
-    var tbody = main.querySelector(".md-table tbody"), rows = [].slice.call(tbody.children), ths = [].slice.call(main.querySelectorAll(".md-table th[data-key]"));
-    var cnt = box.querySelector(".md-count"), more = box.querySelector(".md-more"), qi = box.querySelector(".md-q"), sel = box.querySelector(".md-loc"), t = T[lang];
-    var kind = "all", all = false, skey = "inc", sdir = -1;
-    var NUM = { inc: 1, fol: 1, stories: 1 };
-    function cmp(a, b) {
-      var r = 0;
-      if (skey === "n") r = a.getAttribute("data-n").localeCompare(b.getAttribute("data-n"));
-      else if (skey === "type") r = a.getAttribute("data-type").localeCompare(b.getAttribute("data-type"));
-      else if (skey === "loc") { var x = a.getAttribute("data-loc"), y = b.getAttribute("data-loc"); if (!x || !y) return (x ? -1 : y ? 1 : 0); r = x.localeCompare(y); }
-      else r = +a.getAttribute("data-" + skey) - +b.getAttribute("data-" + skey);
-      if (r) return r * sdir;
-      return (+b.getAttribute("data-inc") - +a.getAttribute("data-inc")) || (+b.getAttribute("data-fol") - +a.getAttribute("data-fol")) || (+b.getAttribute("data-stories") - +a.getAttribute("data-stories")) || a.getAttribute("data-n").localeCompare(b.getAttribute("data-n"));
-    }
-    function apply() {
-      var q = qi.value.trim().toLowerCase(), st = sel.value, narrowed = !!(q || st), shown = 0;
-      rows.forEach(function (r) {
-        var s = r.getAttribute("data-st");
-        var ok = (kind === "all" || r.getAttribute("data-kind") === kind) && (!q || r.getAttribute("data-n").indexOf(q) >= 0) && (!st || (st === "-" ? !s : s === st)) && (all || narrowed || +r.getAttribute("data-inc") >= 2);
-        r.hidden = !ok; if (ok) shown++;
-      });
-      cnt.textContent = t.md_count(shown, rows.length); more.textContent = all ? t.md_less : t.md_more;
-    }
-    function sortRows() {
-      rows.sort(cmp).forEach(function (r) { tbody.appendChild(r); });
-      ths.forEach(function (h) {
-        var on = h.getAttribute("data-key") === skey;
-        if (on) h.setAttribute("aria-sort", sdir > 0 ? "ascending" : "descending"); else h.removeAttribute("aria-sort");
-        h.querySelector(".th-ind").textContent = on ? (sdir > 0 ? "▲" : "▼") : "";
-      });
-    }
-    box.addEventListener("click", function (e) {
-      var b = e.target.closest && e.target.closest("button"); if (!b) return;
-      if (b.hasAttribute("data-k")) { kind = b.getAttribute("data-k"); [].forEach.call(box.querySelectorAll("[data-k]"), function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); }
-      else all = !all;
-      apply();
-    });
-    qi.addEventListener("input", apply); sel.addEventListener("change", apply);
-    main.querySelector(".md-table thead").addEventListener("click", function (e) {
-      var h = e.target.closest && e.target.closest("th[data-key]"); if (!h) return;
-      var k = h.getAttribute("data-key");
-      if (k === skey) sdir = -sdir; else { skey = k; sdir = NUM[k] ? -1 : 1; }
-      sortRows();
-    });
-    apply();
-  }
-
   function coverage(lang, view) {
-    var t = T[lang];
-    view = view === "timeline" || view === "matrix" || view === "media" ? view : "table";
-    var html = '<div class="prose"><h1>' + esc(t.coverage) + '</h1>' + t.cov_intro.map(function (s) { return '<p>' + esc(s) + '</p>'; }).join('') + '</div>' + covTabs(lang, view);
-    html += view === "timeline" ? covTimeline(lang) : view === "matrix" ? covMatrix(lang) : view === "media" ? covMedia(lang) : covTables(lang);
-    return { title: t.coverage + " — Asian Lives Lost to Violence", html: html, h1: true };
+    return window.Coverage({
+      D, lang, view, esc, fmtDate, ext, outletName, outletLoc, outletLabel, neutral: T[lang].neutral
+    });
   }
 
   function about(lang) {
@@ -530,6 +336,8 @@
   window.addEventListener("scroll", syncScrolled, { passive: true });
 
   var first = true, homeY = null, wasHome = false, backToList = false;
+  var stopMemorial = null;
+  var stopCoverage = null;
   function render() {
     if (wasHome) homeY = window.scrollY;
     var h = location.hash || "";
@@ -546,13 +354,20 @@
 
     var t = T[lang];
     document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+    if (stopMemorial) { stopMemorial(); stopMemorial = null; }
+    var currentView = main.querySelector(".cov-views [aria-current]");
+    var switchingCoverage = seg[0] === "coverage" && currentView && currentView.hash.startsWith("#/" + lang + "/") && currentView.hash !== location.hash;
+    if (stopCoverage) { stopCoverage(); stopCoverage = null; }
     main.innerHTML = page.html;
     main.className = page.home ? "" : "wrap pad";
     document.body.classList.toggle("is-home", !!page.home);
+    if (page.home && window.OnThisMonth) {
+      stopMemorial = window.OnThisMonth(document.getElementById("people"), D.people, lang, fmtDate);
+    }
     syncScrolled();
     observeReveals();
     initCoverageFilter(lang);
-    initMediaFilter(lang);
+    if (page.mount) stopCoverage = page.mount(main.querySelector(".coverage"));
     initGalleries(lang);
     document.title = page.title;
     if (window.gtag) gtag("event", "page_view", { page_title: page.title, page_location: location.href, page_path: "/" + rest, page_language: lang });
@@ -576,9 +391,14 @@
     var dd = document.querySelector("[data-lang]"); if (dd) dd.removeAttribute("open");
     if (!first) {
       var restore = page.home && backToList && homeY !== null;
-      window.scrollTo(0, restore ? homeY : 0);
-      var target = restore ? main : (main.querySelector("h1") || main);
-      target.setAttribute("tabindex", "-1"); target.focus({ preventScroll: true });
+      if (switchingCoverage) {
+        main.querySelector(".cov-views").scrollIntoView();
+        main.querySelector(".cov-views [aria-current]").focus({ preventScroll: true });
+      } else {
+        window.scrollTo(0, restore ? homeY : 0);
+        var target = restore ? main : (main.querySelector("h1") || main);
+        target.setAttribute("tabindex", "-1"); target.focus({ preventScroll: true });
+      }
     }
     backToList = false; wasHome = !!page.home;
     first = false;
