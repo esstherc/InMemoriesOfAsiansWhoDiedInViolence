@@ -10,7 +10,7 @@
     const t = (cn, en) => zh ? cn : en;
     const person = main.querySelector(".person-head h1");
     const context = person ? person.textContent.trim() : "";
-    const online = /^[a-zA-Z0-9]+$/.test(formId);
+    const online = !document.body.hasAttribute("data-preview") && /^[a-zA-Z0-9]+$/.test(formId);
     const kinds = [
       t("补充资料", "Add information"),
       t("更正信息", "Request a correction"),
@@ -18,6 +18,8 @@
       t("隐私或移除请求", "Privacy or removal request"),
       t("网站建议", "Website suggestion")
     ];
+    const memory = t("分享一段回忆", "Share a Memory");
+    if (person) kinds.push(memory);
     const block = document.createElement("aside");
     block.className = "feedback" + (main.classList.contains("wrap") ? "" : " wrap");
     block.innerHTML = `
@@ -48,6 +50,25 @@
     const manual = block.querySelector(".fb-manual");
     kinds.forEach(kind => fields.category.add(new Option(kind, kind)));
     fields.reference.value = context;
+    const help = main.querySelector(".profile-help");
+    if (help) {
+      const note = document.createElement("p");
+      note.className = "fb-note";
+      note.textContent = t("请注明哪些回忆可以公开，以及是否希望匿名。未经许可，我们不会公开您的回忆。", "Please tell us what we may publish and whether you prefer anonymity. We will not publish your memory without permission.");
+      fields.category.closest("label").after(note);
+      fields.category.onchange = () => { note.hidden = fields.category.value !== memory; };
+      fields.category.onchange();
+      form.addEventListener("reset", () => { note.hidden = true; });
+      const open = kind => {
+        block.querySelector("details").open = true;
+        if (!fields.message.value.trim()) fields.category.value = kind;
+        fields.category.onchange();
+        fields.message.focus({preventScroll:true});
+        block.scrollIntoView({block:"start"});
+      };
+      help.querySelector("[data-memory]").onclick = () => open(memory);
+      help.querySelector("[data-info]").onclick = () => open(kinds[0]);
+    }
     const submit = form.querySelector('[type="submit"]');
 
     function body() {

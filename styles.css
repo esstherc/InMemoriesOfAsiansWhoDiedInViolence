@@ -419,3 +419,27 @@ html[lang="zh-Hans"] .hero-title { max-width: 6.5em; letter-spacing: 0; }
 .th-sort { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-align: inherit; text-decoration: underline dotted; text-underline-offset: 0.3em; }
 .th-sort:hover { color: var(--ink); }
 .th-ind { display: inline-block; min-width: 1em; margin-left: 0.3rem; font-size: 0.7rem; }
+
+/* Profile resources */
+.profile-help { max-width:42rem; margin-bottom:3.5rem; min-width:0; }
+.profile-help details { border-block:1px solid var(--line); }
+.profile-help summary { display:flex; align-items:center; justify-content:space-between; gap:.6rem; list-style:none; cursor:pointer; padding:1rem 0; font:400 1.32rem/1.4 var(--serif); }
+.profile-help summary::-webkit-details-marker { display:none; }
+.profile-help summary::after { content:"+"; font:400 1.3rem var(--sans); color:var(--candle); }
+.profile-help details[open] summary::after { content:"−"; }
+.profile-help h3 { margin:0 0 .28rem; font:500 1rem/1.5 var(--sans); }
+.help-resource { margin:.4rem 0 1rem; }
+.profile-help small, .profile-help p { display:block; color:var(--muted); margin:.4rem 0 .9rem; font:.86rem/1.55 var(--sans); }
+.profile-help small:empty { display:none; }
+.help-actions { display:grid; justify-items:start; padding:.55rem 0 .9rem; }
+.help-resource + .help-actions, .profile-help p + .help-actions { border-top:1px solid var(--line); }
+.profile-help button { padding:.45rem 0; font:inherit; border:0; background:none; text-align:left; cursor:pointer; }
+.profile-help a, .profile-help button { color:var(--candle); font-size:.96rem; line-height:1.55; overflow-wrap:anywhere; }
+.profile-help :is(summary,button,a):is(:hover,:focus-visible) { color:#fff1db; text-shadow:0 0 .8rem rgba(255,184,104,.55); }
+.profile-body + .feedback { scroll-margin-top:calc(var(--head) + 1rem); }
+@media (min-width:62rem) {
+  .profile-body { display:grid; grid-template-columns:minmax(0,42rem) minmax(16rem,1fr); column-gap:clamp(2rem,5vw,5rem); grid-template-rows:auto 1fr; }
+  .profile-rest { grid-column:1; min-width:0; }
+  .profile-help { grid-column:2; grid-row:1 / 3; }
+  .profile-help details { position:sticky; top:calc(var(--head) + 1.5rem); max-height:calc(100vh - var(--head) - 3rem); overflow:auto; }
+}

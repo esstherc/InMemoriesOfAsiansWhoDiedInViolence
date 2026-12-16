@@ -136,6 +136,22 @@ class EditorTests(unittest.TestCase):
         editor.commit(raw, changes)
         self.assertEqual(editor.snapshot()[3]['people'][0]['updates'][0], u)
 
+    def test_support(self):
+        form = self.form(self.state['people'][0])
+        item = dict(type='fundraiser', zh='筹款', en='Fundraiser', checked='',
+                    url='https://example.com/support', active=False)
+        form['person']['support'] = [item]
+        editor.prepare(form)
+        item['active'] = True
+        with self.assertRaises(ValueError):
+            editor.prepare(form)
+        item['checked'] = '2025-01-01'
+        raw, changes, _ = editor.prepare(form)
+        self.assertEqual(list(changes), [editor.DATA])
+        item['url'] = 'javascript:void(0)'
+        with self.assertRaises(ValueError):
+            editor.prepare(form)
+
     def test_rejected(self):
         for values in [dict(original=None), dict(parts={'zh':['missing!!!'], 'en':[]}), dict(point=[-1,10])]:
             form = self.form(self.state['people'][0])

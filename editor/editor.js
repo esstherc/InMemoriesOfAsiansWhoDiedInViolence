@@ -106,7 +106,7 @@ function actions(i,n){
   return '<div class="row wide">'+(i?btn("up","↑",i):"")+(i<n-1?btn("down","↓",i):"")+btn("remove",t("移除","Remove"),i)+'</div>';
 }
 const kinds = () => [["local_news",t("其他地方媒体","Other local news")],["local_tv",t("地方电视台","Local TV")],["national",t("全国性媒体","National")],["community",t("亚裔社群媒体","Asian community media")],["official",t("官方","Official")],["aggregator",t("聚合平台","Aggregator")],["other",t("其他","Other")]];
-const collection=(index=tab)=>["","","updates","media","photos"][index];
+const collection=(index=tab)=>["","","updates","media","photos","","support"][index];
 function caseOptions(key, empty){
   return [["",empty],...Object.entries(window.CaseLabels[key]).map(([code,labels])=>[code,t(...labels)])];
 }
@@ -186,11 +186,27 @@ function title(){
   $("#name").textContent=form.person.name||t("新增人物","New profile");
   $("#identity").textContent=form.person.id+"  /  "+form.person.place;
 }
+function supportPanel(){
+  const types=[
+    ["fundraiser",t("支持家属","Support the Family")],["memorial",t("纪念基金","Memorial Fund")],
+    ["event",t("纪念活动","Memorial Event")],["appeal",t("家属呼吁","Family Appeal")],
+    ["tips",t("提供线索","Share Information")],["other",t("其他支持方式","Other Ways to Help")]
+  ];
+  return btn("insert",t("＋ 添加援助信息","＋ Add resource"))+
+    hint(t("核实发起人、受益人及链接状态后再公开。说明中请写明平台和用途。活动结束或筹款暂停时取消公开。","Verify the organizer, recipient and link before publishing. Name the platform and purpose. Hide expired events and paused fundraisers."))+
+    (form.person.support||[]).map((item,i)=>{
+      const f=(key,...args)=>field("person.support."+i+"."+key,...args);
+      return "<article>"+grid(f("type",t("类别","Category"),types)+f("checked",t("最近核实日期","Last checked"),"date")+
+        f("zh",t("中文说明","Chinese description"))+f("en",t("英文说明","English description"))+
+        f("url",t("公开链接","Public URL"),"url",true,'placeholder="https://"')+
+        f("active",t("已核实，公开显示","Verified, show publicly"),"checkbox",true)+actions(i,form.person.support.length))+"</article>";
+    }).join("");
+}
 function panel(open=-1){
   title();
-  const labels=lang==="zh"?["基本资料","生平与案件","进展","报道","照片","地图"]:["Profile","Life & incident","Updates","Reports","Photos","Map"];
-  $("#tabs").innerHTML=labels.map((s,i)=>'<button class="'+(tab===i?"active":"")+'" data-tab="'+i+'">'+s+(collection(i)?" · "+form.person[collection(i)].length:"")+'</button>').join("");
-  $("#panel").innerHTML=[basics,story,records,records,photos,locationPanel][tab]();
+  const labels=lang==="zh"?["基本资料","生平与案件","进展","报道","照片","地图","支持与纪念"]:["Profile","Life & incident","Updates","Reports","Photos","Map","Support & Remembrance"];
+  $("#tabs").innerHTML=labels.map((s,i)=>'<button class="'+(tab===i?"active":"")+'" data-tab="'+i+'">'+s+(collection(i)?" · "+(form.person[collection(i)]||[]).length:"")+'</button>').join("");
+  $("#panel").innerHTML=[basics,story,records,records,photos,locationPanel,supportPanel][tab]();
   $("#panel").scrollTop=0;
   const target=$("#panel").querySelectorAll("details")[open];
   if(target){target.open=true;target.scrollIntoView({block:"nearest"})}
@@ -254,6 +270,7 @@ $("#panel").onclick=e=>{
   }
   const a=e.target.dataset.act,s=e.target.dataset.i;
   if(!a)return;
+  if(tab===6&&a==="insert")form.person.support??=[];
   const items=form.person[collection()],i=Number(s);
   let open=-1;
   if(a==="delete"){reviewDeletion();return}
@@ -263,11 +280,12 @@ $("#panel").onclick=e=>{
       return (a==="newest"?-1:1)*a1.date.localeCompare(b1.date);
     });
   }else if(a==="insert"){
-    items.unshift(tab===2?{date:"",...pair(),src:{label:"",url:""}}:{outlet:"",kind:"local_news",title:"",url:"",date:null});
+    items.unshift(tab===6?{type:"fundraiser",...pair(),url:"",checked:"",active:false}:tab===2?{date:"",...pair(),src:{label:"",url:""}}:{outlet:"",kind:"local_news",title:"",url:"",date:null});
     open=0;
   }else if(a==="remove"){
     if(!confirm(t("从本条资料中移除？","Remove from this profile?")))return;
     items.splice(i,1);
+    if(tab===6&&!items.length)delete form.person.support;
   }else if(a==="up"||a==="down"){
     open=i+(a==="up"?-1:1);
     items.splice(open,0,items.splice(i,1)[0]);

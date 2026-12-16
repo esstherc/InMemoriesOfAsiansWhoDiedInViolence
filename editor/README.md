@@ -32,3 +32,9 @@ Run `python3 -B editor/editor.py` from the repository root with Python 3.10+ or 
 6. If local files change, export the draft, reload, and reimport. Manually reconcile edits to the same profile. Coordinate IDs before working offline. Git-ignored backups are in `editor/local/`. Restore individual files to their original paths only after checking for newer changes. New photos have no previous copy. Avoid sharing backups.
 7. Updates and reports keep manual order with additions at the top. Use Newest first or Oldest first for a one-time sort, then fine-tune with arrows. Undated entries come last.
 8. To delete a saved profile, scroll to the bottom of Profile, select Delete profile, review files, enter the ID and choose Back up and delete. This writes immediately. Only currently referenced exclusive photos are removed. Shared resources, drafts, backups, Git history and research history remain.
+
+## 支持与纪念 / Support & Remembrance
+
+在人物的「支持与纪念」标签页添加公开 HTTPS 链接。选择类别，填写中英文说明，注明平台、发起人及用途。确认人物身份、家属关系、受益人和页面是否仍有效，再填核实日期并勾选「已核实，公开显示」。活动结束或筹款暂停后取消勾选。多人共用的链接要逐人维护。网站不会自动检测链接状态。
+
+未勾选的条目只在页面上隐藏，保存并推送后仍可在公开的 data.js 中读到。不要存入私人信息。预览不发送反馈，公开站点的回忆投稿须先确认公开许可和署名方式。

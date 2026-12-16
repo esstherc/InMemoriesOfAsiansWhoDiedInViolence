@@ -31,7 +31,13 @@
         "This list records only those who have died. On social media, so many others tell of being cursed at, harassed, followed, beaten. They were only luckier than those on this list. They survived.",
         "If a case is missing, please contact me at yanbing.chen@wisc.edu. If you are a family member or friend and you see an error, or have any concern, please tell me directly.",
         "May they rest in peace. May this society be free of violence.",
-        "— Yanbing Chen 陈彦冰"
+        "— Yanbing Chen 陈彦冰",
+        "As I gather material for this project, I often feel a sense of helplessness.",
+        "Sometimes I read [a news story](#/en/p/2022-B03) from years ago. A family is still speaking hopefully about their plans for the future, and I already know how the story ends. Sometimes I [look up an old case](#/en/p/2021-A01) and find that years have gone and the family is still waiting for a trial. Other times, we know in great detail how [a person](#/en/p/2024-002) died, but very little about how they lived.",
+        "It may take years for a court to reach a verdict, and the price a family pays may extend into the next generation. Who will care for those who were hurt? And who will care for the people who once depended on them? How much do a person's social status and the resources they had shape whether society remembers them or cares about the case?",
+        "I have no answers. This list relies on publicly available information and inevitably reflects those same biases. It also cannot show how many people, after experiencing violence or harassment, can no longer walk down the street without fear. However, here, we hope the concern for someone can last a little longer than a news story.",
+        "May they rest in peace. May this society be free of violence.",
+        "— Wukai Jiang 江雾开"
       ],
       neutral: "Headline replaced with a description; see the link for the original.", f_label: "Filter coverage", f_hl: "Highlights", f_all: "All coverage", f_time: "Dates", f_time_all: "All dates", f_time_before: "Until his death", f_time_after: "After his death", f_type: "Type", f_type_all: "All types",
       f_more: "More filters", f_us: "U.S. outlets only", f_zh: "Chinese-language only", f_show: function (n, m) { return "Showing " + n + " of " + m + " linked reports"; },
@@ -66,7 +72,13 @@
         "这份名单只记录了往生的人。社交媒体上，还有太多人讲述自己被辱骂、被骚扰、被尾随、被殴打的经历。他们只是比逝者幸运，活了下来。",
         "如果有案件没有被收录，欢迎联系我：yanbing.chen@wisc.edu。如果你是某位逝者的家属或朋友，发现了错误，或有任何顾虑，也请直接联系我。",
         "愿逝者安息。愿这个社会不再有暴力。",
-        "—— 陈彦冰 Yanbing Chen"
+        "—— 陈彦冰 Yanbing Chen",
+        "整理资料的过程中，我时常感到无力。",
+        "有时读到几年前的[一篇报道](#/zh/p/2022-B03)，家属还在满怀希望地谈论日后的计划，而我已经知道了结局。有时是[查找旧案后续](#/zh/p/2021-A01)，发现数年过去，家属仍在等待审判。还有些时候，我们已经清楚[一个人](#/zh/p/2024-002)是如何死去的，却对他曾经如何生活知之甚少。",
+        "一起案件或许会在数年后迎来判决，而一个家庭为此付出的代价，可能延续到下一代。谁来照顾受伤的人？谁又来照顾那些原本由他们照顾的人？一个人生前的身份和所拥有的资源，会在多大程度上影响他离去之后，能否被这个社会看见和记住？",
+        "我没有答案。这份依赖公开资料的名单，也难免受限于此。这份名单也无法呈现，有多少人因遭受暴力或骚扰，从此无法安心地走在街上。但在这里，我们希望对一个人的关心，可以比一桩新闻的寿命更长一点。",
+        "愿逝者安息。愿这个社会不再有暴力。",
+        "—— 江雾开 Wukai Jiang"
       ],
       neutral: "标题已替换为说明文字，原标题见链接。", f_label: "筛选报道", f_hl: "精选", f_all: "全部报道", f_time: "日期", f_time_all: "全部日期", f_time_before: "他去世前", f_time_after: "他去世后", f_type: "类型", f_type_all: "全部类型",
       f_more: "更多筛选", f_us: "仅美国媒体", f_zh: "仅中文报道", f_show: function (n, m) { return "显示 " + m + " 篇可打开报道中的 " + n + " 篇"; },
@@ -290,6 +302,50 @@
     return summary + '<ol class="updates case-line">' + rows.join("") + '</ol>';
   }
 
+  function helpPanel(p, lang) {
+    const t = (zh, en) => lang === "zh" ? zh : en;
+    const titles = {
+      fundraiser: t("支持家属", "Support the Family"),
+      memorial: t("纪念基金", "Memorial Fund"),
+      event: t("纪念活动", "Memorial Event"),
+      appeal: t("家属呼吁", "Family Appeal"),
+      tips: t("提供线索", "Share Information"),
+      other: t("其他支持方式", "Other Ways to Help")
+    };
+    const links = (p.support || []).filter(item => item.active === true && /^https:\/\//i.test(item.url));
+    const resources = links.map(item => '<div class="help-resource"><h3>' + esc(titles[item.type]) +
+      '</h3>' + ext(item.url, item[lang]) + '<small>' + t("上次核对 · ", "Last checked · ") +
+      esc(fmtDate(item.checked, lang, "long")) + '</small></div>').join("");
+    const note = links.some(item => item.type === "fundraiser" || item.type === "memorial")
+      ? '<p>' + t("本站不经手捐款。捐款前请自行核实收款人和用途。", "We do not handle donations. Please verify the recipient and use of funds before donating.") + '</p>' : "";
+    return '<aside class="profile-help"><details' + (matchMedia("(min-width: 62rem)").matches ? " open" : "") +
+      '><summary>' + t("我们能做什么", "How You Can Help") + '</summary>' + resources + note +
+      '<div class="help-actions"><button type="button" data-memory>' + t("分享一段回忆", "Share a Memory") + '</button>' +
+      '<button type="button" data-info>' + t("补充或更正资料", "Add or Correct Information") + '</button>' +
+      '<button type="button" data-copy>' + t("复制人物页链接", "Copy Profile Link") + '</button>' +
+      '<small role="status"></small></div></details></aside>';
+  }
+
+  function initHelp(lang) {
+    const box = main.querySelector(".profile-help");
+    if (!box) return;
+    const zh = lang === "zh";
+    const status = box.querySelector('[role="status"]');
+    box.querySelector("[data-copy]").onclick = async () => {
+      const link = location.href;
+      if (location.protocol === "file:" || /\/preview\//.test(location.pathname) || ["localhost","127.0.0.1"].includes(location.hostname)) {
+        status.textContent = zh ? "本地预览链接仅此设备可用，请从正式网站分享。" : "This preview is local. Share from the public site.";
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(link);
+        status.textContent = zh ? "链接已复制" : "Link copied";
+      } catch {
+        window.prompt(zh ? "请复制以下链接" : "Copy this link", link);
+      }
+    };
+  }
+
   function person(lang, id) {
     var t = T[lang], p = D.people.filter(function (x) { return x.id === id; })[0];
     if (!p) return { title: "In Memory", html: '<h1>' + esc(t.notFound) + '</h1><p><a href="#/' + lang + '/">' + esc(t.goHome) + '</a></p>', h1: true };
@@ -298,8 +354,8 @@
     var html = '<a class="back" href="#/' + lang + '/"><span aria-hidden="true">← </span>' + esc(t.all) + '</a>' +
       '<div class="person-head' + ((p.photos || []).length ? " has-gallery" : "") + '">' + gallery(lang, p) + '<div class="ph-text"><h1>' + esc(p.name) + '</h1>' + meta + '</div></div>';
 
-    html += '<section class="section" aria-labelledby="s-life"><h2 id="s-life">' + esc(p.sex === 'F' ? t.lifeF : p.sex === 'M' ? t.lifeM : t.life) + '</h2><p>' + esc(p.life[lang]) + '</p></section>';
-    html += '<section class="section" aria-labelledby="s-what"><h2 id="s-what">' + esc(t.what) + '</h2>' + window.ReadingChoice.what(p, lang, esc) + '</section>';
+    html += '<div class="profile-body"><section class="section" aria-labelledby="s-life"><h2 id="s-life">' + esc(p.sex === 'F' ? t.lifeF : p.sex === 'M' ? t.lifeM : t.life) + '</h2><p>' + esc(p.life[lang]) + '</p></section>';
+    html += helpPanel(p, lang) + '<div class="profile-rest"><section class="section" aria-labelledby="s-what"><h2 id="s-what">' + esc(t.what) + '</h2>' + window.ReadingChoice.what(p, lang, esc) + '</section>';
 
     html += '<section class="section" aria-labelledby="s-upd"><h2 id="s-upd">' + esc(t.updates) + '</h2>' +
       '<p class="section-note">' + esc(t.checked) + " " + esc(fmtDate(p.last_checked, lang, "long")) + '</p>' +
@@ -327,7 +383,7 @@
     html += '<ul class="links"' + (filt ? ' id="cov-list"' : "") + '>';
     p.media.forEach(function (m) { html += mediaItem(m); });
     html += '</ul>' + (filt ? '<p class="empty" id="cov-empty" hidden>' + esc(t.f_empty) + '</p><p class="section-note" id="cov-undated" hidden>' + esc(t.f_undated) + '</p>' : "") + "</section>";
-    return { title: p.name + " — Asian Lives Lost to Violence", html: html, h1: true };
+    return { title: p.name + " — Asian Lives Lost to Violence", html: html + "</div></div>", h1: true };
   }
 
   var OUTLET_INFO = {"NBC Los Angeles": {"n": "NBC Los Angeles (KNBC)", "l": "Los Angeles, CA"}, "ABC7 NY": {"n": "ABC7 New York (WABC-TV)", "l": "New York, NY"}, "CBS New York": {"n": "CBS New York (WCBS-TV)", "l": "New York, NY"}, "Fox LA": {"n": "FOX 11 Los Angeles (KTTV)", "l": "Los Angeles, CA"}, "FOX 5 New York": {"n": "FOX 5 New York (WNYW)", "l": "New York, NY"}, "KTVU": {"n": "KTVU FOX 2", "l": "Oakland, CA"}, "ABC7 Los Angeles": {"n": "ABC7 Los Angeles (KABC-TV)", "l": "Los Angeles, CA"}, "ABC7": {"n": "ABC7 Los Angeles (KABC-TV)", "l": "Los Angeles, CA"}, "ABC7 San Francisco": {"n": "ABC7 San Francisco (KGO-TV)", "l": "San Francisco, CA"}, "CBS Los Angeles": {"n": "CBS Los Angeles (KCBS-TV)", "l": "Los Angeles, CA"}, "NBC New York": {"n": "NBC New York (WNBC)", "l": "New York, NY"}, "Atlanta News First": {"n": "Atlanta News First (WANF)", "l": "Atlanta, GA"}, "ABC7 Chicago": {"n": "ABC7 Chicago (WLS-TV)", "l": "Chicago, IL"}, "CBS News Bay Area": {"n": "CBS News Bay Area (KPIX-TV)", "l": "San Francisco, CA"}, "CBS Bay Area": {"n": "CBS News Bay Area (KPIX-TV)", "l": "San Francisco, CA"}, "CBS San Francisco": {"n": "CBS News Bay Area (KPIX-TV)", "l": "San Francisco, CA"}, "FOX 5 Atlanta": {"n": "FOX 5 Atlanta (WAGA-TV)", "l": "Atlanta, GA"}, "ABC11": {"n": "ABC11 (WTVD)", "l": "Raleigh-Durham, NC"}, "ABC30": {"n": "ABC30 (KFSN-TV)", "l": "Fresno, CA"}, "ABC4": {"n": "ABC4 (KTVX)", "l": "Salt Lake City, UT"}, "CBS Chicago": {"n": "CBS Chicago (WBBM-TV)", "l": "Chicago, IL"}, "CBS Sacramento": {"n": "CBS Sacramento (KOVR)", "l": "Sacramento, CA"}, "FOX 13 Salt Lake City": {"n": "FOX 13 Salt Lake City (KSTU)", "l": "Salt Lake City, UT"}, "KSAT": {"n": "KSAT 12", "l": "San Antonio, TX"}, "WAVY": {"n": "WAVY-TV (NBC 10)", "l": "Portsmouth, VA"}, "WAVY (WNCN)": {"n": "WAVY-TV (NBC 10), story from WNCN", "l": "Portsmouth, VA"}, "WGNO": {"n": "WGNO (ABC 26)", "l": "New Orleans, LA"}, "WTKR": {"n": "WTKR (News 3)", "l": "Norfolk, VA"}, "6abc": {"n": "6abc (WPVI-TV)", "l": "Philadelphia, PA"}, "ABC10": {"n": "ABC10 (KXTV)", "l": "Sacramento, CA"}, "FOX 26 Houston": {"n": "FOX 26 Houston (KRIV)", "l": "Houston, TX"}, "FOX 5 DC": {"n": "FOX 5 DC (WTTG)", "l": "Washington, DC"}, "FOX26 Fresno": {"n": "FOX26 Fresno (KMPH-TV)", "l": "Fresno, CA"}, "FOX40": {"n": "FOX40 (KTXL)", "l": "Sacramento, CA"}, "Fox 32 Chicago": {"n": "FOX 32 Chicago (WFLD)", "l": "Chicago, IL"}, "KCRA": {"n": "KCRA 3", "l": "Sacramento, CA"}, "KRON4": {"n": "KRON4", "l": "San Francisco, CA"}, "KTLA": {"n": "KTLA 5", "l": "Los Angeles, CA"}, "NBC Bay Area": {"n": "NBC Bay Area (KNTV)", "l": "San Jose, CA"}, "NBC Chicago": {"n": "NBC 5 Chicago (WMAQ-TV)", "l": "Chicago, IL"}, "NY1": {"n": "NY1 (Spectrum News)", "l": "New York, NY"}, "PIX11": {"n": "PIX11 (WPIX)", "l": "New York, NY"}, "TMJ4": {"n": "TMJ4 (WTMJ-TV)", "l": "Milwaukee, WI"}, "WRDW": {"n": "WRDW (News 12)", "l": "Augusta, GA"}, "amNY": {"n": "amNewYork (amNY)", "l": "New York, NY"}, "Atlanta Journal-Constitution": {"n": "Atlanta Journal-Constitution", "l": "Atlanta, GA"}, "New York Post": {"n": "New York Post", "l": "New York, NY"}, "QNS": {"n": "QNS.com", "l": "Queens, NY"}, "Stocktonia": {"n": "Stocktonia", "l": "Stockton, CA"}, "New York Daily News": {"n": "New York Daily News", "l": "New York, NY"}, "WABE": {"n": "WABE (public radio)", "l": "Atlanta, GA"}, "1010 WINS (Audacy)": {"n": "1010 WINS radio (Audacy)", "l": "New York, NY"}, "Astoria Post": {"n": "Astoria Post", "l": "Astoria, NY"}, "Berkeley Scanner": {"n": "Berkeley Scanner", "l": "Berkeley, CA"}, "City News Service (KFI)": {"n": "City News Service, via KFI AM 640", "l": "Los Angeles, CA"}, "Dallas Morning News": {"n": "The Dallas Morning News", "l": "Dallas, TX"}, "Deseret News": {"n": "Deseret News", "l": "Salt Lake City, UT"}, "Easy Reader": {"n": "Easy Reader", "l": "Hermosa Beach, CA"}, "Elk Grove Citizen": {"n": "Elk Grove Citizen", "l": "Elk Grove, CA"}, "GV Wire": {"n": "GV Wire", "l": "Fresno, CA"}, "Honolulu Star-Advertiser": {"n": "Honolulu Star-Advertiser", "l": "Honolulu, HI"}, "KERA News": {"n": "KERA News (public radio)", "l": "Dallas, TX"}, "KERA News (via HPPR)": {"n": "KERA News, via High Plains Public Radio", "l": "Dallas, TX"}, "Axios Dallas": {"n": "Axios Dallas", "l": "Dallas, TX"}, "KNX News": {"n": "KNX News (radio)", "l": "Los Angeles, CA"}, "KSL": {"n": "KSL News", "l": "Salt Lake City, UT"}, "KSL NewsRadio": {"n": "KSL NewsRadio", "l": "Salt Lake City, UT"}, "KUOW": {"n": "KUOW (public radio)", "l": "Seattle, WA"}, "LA Magazine": {"n": "Los Angeles Magazine", "l": "Los Angeles, CA"}, "Los Angeles Times (via AOL)": {"n": "Los Angeles Times (via AOL)", "l": "Los Angeles, CA"}, "MB News": {"n": "MB News", "l": "Manhattan Beach, CA"}, "MyNewsLA": {"n": "MyNewsLA.com", "l": "Los Angeles, CA"}, "Our Town Downtown": {"n": "Our Town Downtown", "l": "New York, NY"}, "Patch": {"n": "Patch (East Harlem)", "l": "New York, NY"}, "SFist": {"n": "SFist", "l": "San Francisco, CA"}, "San Francisco Chronicle": {"n": "San Francisco Chronicle", "l": "San Francisco, CA"}, "Salt Lake Tribune": {"n": "The Salt Lake Tribune", "l": "Salt Lake City, UT"}, "South Florida Sun-Sentinel": {"n": "South Florida Sun-Sentinel", "l": "Fort Lauderdale, FL"}, "The Fayetteville Observer (via Yahoo)": {"n": "The Fayetteville Observer (via Yahoo)", "l": "Fayetteville, NC"}, "WWL (Audacy)": {"n": "WWL radio (Audacy)", "l": "New Orleans, LA"}, "WXRT (Audacy)": {"n": "WXRT 93.1 FM (Audacy)", "l": "Chicago, IL"}, "Westside Spirit": {"n": "Westside Spirit", "l": "New York, NY"}};
@@ -344,7 +400,7 @@
 
   function about(lang) {
     var t = T[lang];
-    return { title: t.about + " — Asian Lives Lost to Violence", html: '<div class="prose"><h1>' + esc(t.about) + '</h1>' + t.about_p.map(function (s) { return "<p>" + esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1<span aria-hidden="true"> ↗</span></a>').replace(/([A-Za-z0-9._-]+@[A-Za-z0-9.-]+\.[a-z]{2,})/, '<a href="mailto:$1">$1</a>') + "</p>"; }).join("") + "</div>", h1: true };
+    return { title: t.about + " — Asian Lives Lost to Violence", html: '<div class="prose"><h1>' + esc(t.about) + '</h1>' + t.about_p.map(function (s) { return "<p>" + esc(s).replace(/\[([^\]]+)\]\((#\/(?:zh|en)\/p\/[\w-]+)\)/g, '<a href="$2">$1</a>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1<span aria-hidden="true"> ↗</span></a>').replace(/([A-Za-z0-9._-]+@[A-Za-z0-9.-]+\.[a-z]{2,})/, '<a href="mailto:$1">$1</a>') + "</p>"; }).join("") + "</div>", h1: true };
   }
 
   function initCoverageFilter(lang) {
@@ -427,6 +483,7 @@
     initCoverageFilter(lang);
     if (page.mount) stopCoverage = page.mount(main.querySelector(".coverage"));
     initGalleries(lang);
+    initHelp(lang);
     document.title = page.title;
     if (window.gtag) gtag("event", "page_view", { page_title: page.title, page_location: location.href, page_path: "/" + rest, page_language: lang });
     document.querySelector('[data-home]').setAttribute("href", "#/" + lang + "/");

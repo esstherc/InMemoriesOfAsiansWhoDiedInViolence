@@ -127,6 +127,22 @@ def validate(form, state):
                 t('检查报道的标题、媒体、分类、链接和日期 #', 'Check title, outlet, kind, URL and date for report #') + str(i))
         require(m['url'] not in seen, t('本人物的报道链接重复 #', 'Duplicate report URL #') + str(i))
         seen.add(m['url'])
+    support = p.get('support', [])
+    require(isinstance(support, list), t('援助信息格式无效', 'Invalid support list'))
+    links = set()
+    for i, item in enumerate(support, 1):
+        link = item.get('url', '') if isinstance(item, dict) else ''
+        require(isinstance(link, str) and link.startswith('https://') and url(link)
+                and not urlsplit(link).username and link not in links
+                and item.get('type') in ('fundraiser','memorial','event','appeal','tips','other')
+                and all(isinstance(item.get(k), str) and item[k].strip() for k in ('zh','en'))
+                and isinstance(item.get('active'), bool),
+                t('请检查援助类别、中英文说明及不重复的 HTTPS 链接 #', 'Check category, bilingual text and unique HTTPS URL #') + str(i))
+        links.add(link)
+        checked = item.get('checked')
+        if item['active'] or checked:
+            require(valid(checked) and checked <= date.today().isoformat(),
+                    t('请核实援助信息并填写核实日期 #', 'Verify the resource and enter its review date #') + str(i))
     require(p.setdefault('caseStatus', 'active') in ('active', 'non-active'),
             t('案件追踪状态无效', 'Invalid case tracking status'))
     summary = p.setdefault('caseSummary', {'zh':'', 'en':''})
@@ -386,8 +402,9 @@ class Handler(BaseHTTPRequestHandler):
                     html = re.sub(r'<script\b[^>]*>.*?</script>', lambda m:
                                   m[0] if re.match(r'<script src="[a-z/-]+\.js">', m[0]) else '', html, flags=re.S)
                     html = re.sub(r'<link[^>]*href="https?://[^>]*>', '', html)
+                    html = html.replace('<body', '<body data-preview', 1).replace('</body>', '<script src="feedback/feedback.js"></script></body>')
                     return self.reply(html.encode(), 'text/html; charset=utf-8')
-                require(name in FILES[:3] or name in (LABELS, 'app.js', 'styles.css', 'favicon.svg', 'icon-180.png')
+                require(name in FILES[:3] or name in ('feedback/feedback.js', 'feedback/feedback.css', LABELS, 'app.js', 'styles.css', 'favicon.svg', 'icon-180.png')
                         or re.fullmatch(r'(coverage|reading-choice|on-this-month)/[\w-]+\.(css|js)', name)
                         or re.fullmatch(r'helvetica-neue-5/[\w.-]+\.otf', name)
                         or name.startswith('photos/'), 'Asset')

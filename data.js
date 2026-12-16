@@ -1941,7 +1941,17 @@ window.ASIAN_DATA = {
    "caseSummary": {
     "zh": "大陪审团已起诉",
     "en": "Indictment returned"
-   }
+   },
+   "support": [
+    {
+     "type": "fundraiser",
+     "zh": "GoFundMe · Jinhua Yu 的儿子为家人筹款",
+     "en": "GoFundMe · Family support organized by Jinhua Yu’s son",
+     "url": "https://www.gofundme.com/f/justice-for-my-mother-pxe2t",
+     "checked": "2026-12-15",
+     "active": true
+    }
+   ]
   },
   {
    "id": "2026-017",
@@ -2170,7 +2180,17 @@ window.ASIAN_DATA = {
    "caseSummary": {
     "zh": "已提审",
     "en": "Arraigned"
-   }
+   },
+   "support": [
+    {
+     "type": "fundraiser",
+     "zh": "GoFundMe · Red Canary Song 为她的儿子和家人筹款",
+     "en": "GoFundMe · Red Canary Song’s fundraiser for her son and family",
+     "url": "https://www.gofundme.com/f/in-memory-of-shaoling-huang",
+     "checked": "2026-12-15",
+     "active": true
+    }
+   ]
   },
   {
    "id": "2026-011",
@@ -4125,7 +4145,17 @@ window.ASIAN_DATA = {
    "caseSummary": {
     "zh": "已量刑",
     "en": "Sentenced"
-   }
+   },
+   "support": [
+    {
+     "type": "fundraiser",
+     "zh": "GoFundMe · 家人为 Christine 和 Janvi 的兄弟姐妹筹款",
+     "en": "GoFundMe · Family fundraiser for Christine and Janvi’s siblings",
+     "url": "https://www.gofundme.com/f/in-memory-of-christine-and-janvi",
+     "checked": "2026-12-15",
+     "active": true
+    }
+   ]
   },
   {
    "id": "2024-012",
@@ -4304,7 +4334,17 @@ window.ASIAN_DATA = {
    "caseSummary": {
     "zh": "已量刑",
     "en": "Sentenced"
-   }
+   },
+   "support": [
+    {
+     "type": "fundraiser",
+     "zh": "GoFundMe · 家人为 Christine 和 Janvi 的兄弟姐妹筹款",
+     "en": "GoFundMe · Family fundraiser for Christine and Janvi’s siblings",
+     "url": "https://www.gofundme.com/f/in-memory-of-christine-and-janvi",
+     "checked": "2026-12-15",
+     "active": true
+    }
+   ]
   },
   {
    "id": "2024-011",
@@ -4530,7 +4570,17 @@ window.ASIAN_DATA = {
    "caseSummary": {
     "zh": "两名被告已首次出庭",
     "en": "Both defendants made their first court appearance"
-   }
+   },
+   "support": [
+    {
+     "type": "fundraiser",
+     "zh": "GoFundMe · 子女为父亲的丧葬及家庭开支筹款",
+     "en": "GoFundMe · His children’s fundraiser for funeral and family expenses",
+     "url": "https://www.gofundme.com/f/support-rolandos-funeral-and-family-needs",
+     "checked": "2026-12-15",
+     "active": true
+    }
+   ]
   },
   {
    "id": "2024-009",
@@ -6935,6 +6985,15 @@ window.ASIAN_DATA = {
      "date": "2022-02-28"
     },
     {
+     "outlet": "ABC7 NY",
+     "kind": "local_tv",
+     "title": "Woman wakes up months after being struck in head with rock in Queens",
+     "url": "http://abc7ny.com/post/queens-elmhurst-hospital-woman-attacked-61-year-old/11547559/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729%2Cotv_web_content_rec-539*variant_c_trending-2268%2Cotv_web_topic-580*variant_b_topic_redesign-2509%2Cfollow_abcnews_otv_on_google-654*variant_b_share_drop_down-3495%2Cotv_search_page_design_unification-546*variant_b_search_redesign-2300%2Cfollow_otv_on_google-683*variant_c_share_plus_google_button-3662%2Cotv_web_live-581*variant_b_live_redesign-2511%2Cotv_web_content_rec_v2-703*control-3787%2Cotvlink_abcnnav-576*variant_c_localnews-3316%2Cabcn_verts_article_entry-747*variant_a_control-3997%2Cabcn_verts_temporal_ctx-749*variant_b_temporal-4005%2Cabcn_verts_carousel_pos-746*variant_a_control-3994%2Cabcn_verts_duration_badge-748*variant_b_no_badge-4002",
+     "date": "2022-02-08",
+     "lang": "en",
+     "us": true
+    },
+    {
      "outlet": "South Florida Sun-Sentinel",
      "kind": "local_news",
      "title": "Attack shatters a dream",
@@ -8729,7 +8788,17 @@ window.ASIAN_DATA = {
    "caseSummary": {
     "zh": "Fulton 县案件仍在审前阶段",
     "en": "Fulton County case in pretrial proceedings"
-   }
+   },
+   "support": [
+    {
+     "type": "fundraiser",
+     "zh": "GoFundMe · 儿子 Randy 为兄弟二人的生活开支筹款",
+     "en": "GoFundMe · Her son Randy’s fundraiser for living expenses for himself and his brother",
+     "url": "https://www.gofundme.com/f/in-memory-of-hyunjungkim-to-support-my-brother-i",
+     "checked": "2026-12-15",
+     "active": true
+    }
+   ]
   },
   {
    "id": "2021-A01",
@@ -9105,7 +9174,17 @@ window.ASIAN_DATA = {
    "caseSummary": {
     "zh": "Fulton 县案件仍在审前阶段",
     "en": "Fulton County case in pretrial proceedings"
-   }
+   },
+   "support": [
+    {
+     "type": "fundraiser",
+     "zh": "GoFundMe · 丈夫 Gwangho Lee 为生活开支筹款",
+     "en": "GoFundMe · Her husband Gwangho Lee’s fundraiser for living expenses",
+     "url": "https://www.gofundme.com/f/for-husband-of-soon-c-park-victim-of-spa-shooting",
+     "checked": "2026-12-15",
+     "active": true
+    }
+   ]
   },
   {
    "id": "2021-B01",
