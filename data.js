@@ -28,6 +28,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-14",
      "en": "San Francisco police said they were reviewing witness statements, the shooter’s statement and dash-camera footage that captured the incident. No arrest had been made as of December 14; police said they were working with the district attorney.",
      "zh": "旧金山警方称，正在审查目击者陈述、开枪者陈述，以及拍下事件的行车记录仪影像。截至 12 月 14 日，警方尚未逮捕任何人，并表示正与地区检察官办公室合作调查。",
+     "stage": "investigation",
      "src": {
       "label": "San Francisco Police Department",
       "url": "https://www.sanfranciscopolice.org/news/update-investigation-taraval-shooting-26-154b"
@@ -37,6 +38,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-12",
      "en": "More than 100 people attended a candlelight vigil at the intersection where she was killed.",
      "zh": "逾百人在她遇害的路口参加烛光守夜，悼念她。",
+     "stage": "memorial",
      "src": {
       "label": "Mission Local",
       "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/"
@@ -129,7 +131,12 @@ window.ASIAN_DATA = {
     "total": 6
    },
    "last_checked": "2026-12-15",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "警方正在调查",
+    "en": "Under investigation"
+   }
   },
   {
    "id": "2026-016",
@@ -159,15 +166,20 @@ window.ASIAN_DATA = {
      "date": "2026-12-14",
      "en": "A 17-year-old defendant was arraigned on an indictment including second-degree murder. A Brooklyn judge kept the case in adult criminal court and ordered him held without bail. His next court date is February 8, 2027. The charges remain allegations; there has been no conviction.",
      "zh": "一名 17 岁被告因包括二级谋杀在内的指控出庭应讯。布鲁克林法官决定将此案留在成人刑事法院审理，并裁定他不得保释；下次出庭日期为 2027 年 2 月 8 日。这些仍是指控，尚未定罪。",
+     "stage": "arraignment",
+     "scheduled": "2027-02-08",
      "src": {
       "label": "Brooklyn District Attorney",
       "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
-     }
+     },
+     "court": "New York Supreme Court, Kings County",
+     "level": "state_trial"
     },
     {
      "date": "2026-12-10",
      "en": "State Sen. Stephen Chan said on Instagram that prosecutors twice asked a judge to move the 13-year-old into locked detention and the judge denied both requests; he said the boy faces two counts of second-degree murder and one of manslaughter in Family Court, with a maximum initial placement of 18 months. (A politician's account, not a court record; Family Court is confidential.)",
      "zh": "州参议员 Stephen Chan 在 Instagram 上说，检方两次请求法官将那名 13 岁少年转入封闭式羁押，均被法官驳回；他说该少年在家事法庭面临两项二级谋杀和一项过失杀人指控，初始安置最长 18 个月。（出自政界人士账号，非法庭记录；家事法庭不公开。）",
+     "stage": "reported",
      "src": {
       "label": "Instagram @senstevechan (Sen. Stephen Chan)",
       "url": "https://www.instagram.com/senstevechan/"
@@ -177,6 +189,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-09",
      "en": "Sen. Chan said on Instagram that charges against a 15-year-old were reduced to misdemeanors and that a judge denied release to the teen's mother. (Politician's account; not independently confirmed here.)",
      "zh": "Stephen Chan 参议员在 Instagram 上说，一名 15 岁少年的指控被降为轻罪，法官拒绝将其释放给母亲监护。（政界人士转述，此处未独立核实。）",
+     "stage": "reported",
      "src": {
       "label": "Instagram @senstevechan (Sen. Stephen Chan)",
       "url": "https://www.instagram.com/senstevechan/"
@@ -186,6 +199,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-08",
      "en": "Sen. Chan said on Instagram that the 17-year-old was indicted on second-degree murder, first-degree manslaughter, second-degree attempted murder and first-degree assault, facing 25 years to life.",
      "zh": "Stephen Chan 参议员在 Instagram 上说，那名 17 岁少年被控二级谋杀、一级过失杀人、二级谋杀未遂和一级伤害，面临 25 年到终身监禁。",
+     "stage": "reported",
      "src": {
       "label": "Instagram @senstevechan (Sen. Stephen Chan)",
       "url": "https://www.instagram.com/senstevechan/"
@@ -195,6 +209,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-07",
      "en": "Sen. Chan said on Instagram that the city's Law Department upgraded the case against the youngest suspect from attempted murder to murder in Family Court.",
      "zh": "Stephen Chan 参议员在 Instagram 上说，纽约市法务局把针对年龄最小嫌疑人的指控由谋杀未遂升级为谋杀（家事法庭）。",
+     "stage": "reported",
      "src": {
       "label": "Instagram @senstevechan (Sen. Stephen Chan)",
       "url": "https://www.instagram.com/senstevechan/"
@@ -204,6 +219,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-07",
      "en": "The New York Times reported that the killing has renewed fear among subway riders.",
      "zh": "《纽约时报》报道，此案让地铁乘客再度感到不安。",
+     "stage": "community",
      "src": {
       "label": "The New York Times (via DNYUZ)",
       "url": "https://dnyuz.com/?p=354810"
@@ -213,6 +229,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-07",
      "en": "A Brooklyn grand jury indicted the 17-year-old on second-degree murder; the district attorney said he faces 25 years to life if convicted. Charges against a 13-year-old were raised in Family Court.",
      "zh": "布鲁克林大陪审团以二级谋杀罪起诉了那名 17 岁少年；地区检察官说，若罪名成立，他将面临 25 年到终身监禁。针对一名 13 岁少年的指控在家庭法院被上调。",
+     "stage": "indictment",
      "src": {
       "label": "AP",
       "url": "https://www.wtoc.com/2026/12/07/17-year-old-indicted-murder-charges-chefs-nyc-subway-beating-death/"
@@ -222,6 +239,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-06",
      "en": "Thousands marched across the Brooklyn Bridge for him on December 5.",
      "zh": "12 月 5 日，数千人走过布鲁克林大桥悼念他。",
+     "stage": "memorial",
      "src": {
       "label": "Al Jazeera/AP",
       "url": "https://aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack"
@@ -231,6 +249,7 @@ window.ASIAN_DATA = {
      "date": "2026-12-04",
      "en": "He died nine days after the attack. Several teenagers, all minors, face charges.",
      "zh": "袭击九天后，他不治身亡。数名少年（均为未成年人）被起诉。",
+     "stage": "charges",
      "src": {
       "label": "PBS NewsHour",
       "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged"
@@ -240,6 +259,7 @@ window.ASIAN_DATA = {
      "date": "2026-12",
      "en": "The Brooklyn district attorney said he was not ruling out a hate crime, but that there was not yet enough evidence that bias motivated the attack.",
      "zh": "布鲁克林地区检察官说，不排除仇恨犯罪，但目前尚无足够证据表明袭击出于偏见。",
+     "stage": "statement",
      "src": {
       "label": "ABC News",
       "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
@@ -1362,6 +1382,11 @@ window.ASIAN_DATA = {
    "archive": {
     "en": "A news archive indexed roughly 300 stories about this case from U.S. outlets between November 26 and December 11, 2026. This page links to the ones we could open on the web. The archive count is an estimate made from headlines. The archive also holds transcripts of roughly 30 more television and radio programs whose headlines mention the case; most are multi-topic show rundowns, and they are not listed one by one.",
     "zh": "2026 年 11 月 26 日至 12 月 11 日，一个新闻档案库收录了约 300 篇美国媒体关于此案的报道。本页只列出我们能在网上打开的部分。档案库的数字是根据标题估算的。档案库另收录约 30 档电视和广播节目的文字稿，标题提到了此案，多数是多话题节目的目录，这里没有逐条列出。"
+   },
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "一名被告已提审",
+    "en": "One defendant arraigned"
    }
   },
   {
@@ -1392,15 +1417,20 @@ window.ASIAN_DATA = {
      "date": "2026-12-02",
      "en": "The district attorney said nine children were among the victims in what prosecutors allege was a gang-related shooting; both men charged are held without bail.",
      "zh": "地区检察官说，受害者中有九名儿童，检方指控这是一起与帮派有关的枪击；被起诉的两人均被羁押不得保释。",
+     "stage": "bail",
      "src": {
       "label": "Stocktonia",
       "url": "https://stocktonia.org/news/crime-2/2026/12/02/da-nine-children-were-victims-in-gang-related-stockton-shooting-that-killed-6-year-old-girl/"
-     }
+     },
+     "court": "Superior Court of California, County of San Joaquin",
+     "level": "state_trial",
+     "scheduled": "2027-01-04"
     },
     {
      "date": "2026-11-25",
      "en": "The Stockton school district said it was mourning a 6-year-old student and that counselors would be available.",
      "zh": "斯托克顿学区说，他们在哀悼一名六岁的学生，并将提供心理辅导。",
+     "stage": "memorial",
      "src": {
       "label": "ABC10",
       "url": "https://www.yahoo.com/news/articles/stockton-unified-mourns-6-old-181332089.html"
@@ -1470,8 +1500,13 @@ window.ASIAN_DATA = {
     ],
     "total": 6
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出指控",
+    "en": "Charges filed"
+   }
   },
   {
    "id": "P-2026-01",
@@ -1498,27 +1533,32 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-12-09",
+     "en": "The Manhattan District Attorney announced that a grand jury had indicted the 25-year-old defendant on charges including first-degree murder.",
+     "zh": "曼哈顿检方公布，大陪审团已起诉这名 25 岁的被告，罪名包括一级谋杀。",
+     "stage": "indictment",
+     "src": {
+      "label": "Manhattan District Attorney",
+      "url": "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/"
+     },
+     "court": "New York Supreme Court, New York County",
+     "level": "state_trial"
+    },
+    {
      "date": "2026-12-03",
      "en": "About 200 Chinatown residents marched to the building where she lived and laid flowers, in a rally led by City Council Member Christopher Marte. They asked for more street lighting and more officers in the 5th Precinct.",
      "zh": "约 200 名唐人街居民在市议员 Christopher Marte 带领下游行到她居住的大楼前献花，要求增加街道照明，并在第五分局增派警力。",
+     "stage": "community",
      "src": {
       "label": "amNY",
       "url": "https://www.amny.com/new-york/manhattan/nyc-neighborhoods/chinatown/chinatown-more-cops-following-shocking-murder/"
      }
     },
     {
-     "date": "2026-12",
-     "en": "A Manhattan grand jury indicted the 25-year-old suspect on a first-degree murder charge.",
-     "zh": "曼哈顿大陪审团以一级谋杀罪起诉了 25 岁的嫌疑人。",
-     "src": {
-      "label": "VINnews",
-      "url": "https://vinnews.com/2026/12/09/manhattan-da-says-he-takes-killing-of-chinese-grandmother-very-seriously/"
-     }
-    },
-    {
      "date": "2026-11-22",
      "en": "Police named her, and the suspect was ordered held without bail.",
      "zh": "警方公布了她的身份，嫌疑人被裁定不得保释。",
+     "stage": "bail",
      "src": {
       "label": "FOX 5 New York",
       "url": "https://www.fox5ny.com/news/chinatown-murder-suspect-held-without-bail-62-year-old-victim-identified"
@@ -1528,6 +1568,7 @@ window.ASIAN_DATA = {
      "date": "2026-11-21",
      "en": "Police announced the arrest of a 25-year-old man the day after she was killed.",
      "zh": "她遇害的第二天，警方宣布逮捕了一名 25 岁的男子。",
+     "stage": "arrest",
      "src": {
       "label": "PIX11",
       "url": "https://pix11.com/news/local-news/woman-found-dead-in-chinatown-apartment-identified-nypd/"
@@ -1891,10 +1932,15 @@ window.ASIAN_DATA = {
     ],
     "total": 28
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-15",
    "archive": {
     "en": "This page links to the reports about this case that we could open on the web. It is a partial list; local and Chinese-language outlets may have covered it further.",
     "zh": "本页列出我们能在网上打开的、与此案相关的报道。这只是部分清单，本地媒体和中文媒体可能还有更多报道。"
+   },
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "大陪审团已起诉",
+    "en": "Indictment returned"
    }
   },
   {
@@ -1923,17 +1969,22 @@ window.ASIAN_DATA = {
    "updates": [
     {
      "date": "2026-12-04",
-     "en": "A Queens grand jury indicted the 54-year-old suspect on murder, sex abuse, robbery and burglary charges. He is due back in court on January 15, 2027.",
-     "zh": "皇后区大陪审团起诉 54 岁的嫌疑人，罪名包括谋杀、性虐待、抢劫和入室盗窃。他将于 2027 年 1 月 15 日再次出庭。",
+     "en": "The 54-year-old defendant was arraigned on a Queens grand jury indictment including murder, sexual abuse, robbery and burglary charges.",
+     "zh": "皇后区大陪审团起诉了这名 54 岁的被告。他已就谋杀、性虐待、抢劫和入室盗窃等指控接受提审。",
+     "stage": "arraignment",
+     "scheduled": "2027-01-15",
      "src": {
-      "label": "QNS",
-      "url": "https://qns.com/2026/12/homeless-man-faces-up-to-life-in-prison-without-parole-for-the-brutal-murder-of-a-flushing-massage-parlor-worker-in-november-da/"
-     }
+      "label": "Queens District Attorney",
+      "url": "https://queensda.org/defendant-indicted-on-first-degree-murder-charges-for-stabbing-death-of-woman-in-massage-parlor/"
+     },
+     "court": "New York Supreme Court, Queens County",
+     "level": "state_trial"
     },
     {
      "date": "2026-12",
      "en": "Red Canary Song, a group that advocates for Asian massage workers, launched a GoFundMe for her son and dependents that had raised more than $270,000.",
      "zh": "维护亚裔按摩工权益的组织 Red Canary Song 为她的儿子和家人发起筹款，已筹得超过 27 万美元。",
+     "stage": "fundraising",
      "src": {
       "label": "The Standard (Hong Kong)",
       "url": "https://www.thestandard.com.hk/world/article/350917/Slain-Chinese-massage-worker-in-New-York-mourned-as-devoted-mother"
@@ -1943,6 +1994,7 @@ window.ASIAN_DATA = {
      "date": "2026-11-09",
      "en": "Police arrested the suspect three days after the killing.",
      "zh": "案发三天后，警方逮捕了嫌疑人。",
+     "stage": "arrest",
      "src": {
       "label": "QNS",
       "url": "https://qns.com/2026/11/homeless-man-prison-stabbing-massage-worker-death-flushing/"
@@ -2109,10 +2161,15 @@ window.ASIAN_DATA = {
     ],
     "total": 11
    },
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-15",
    "archive": {
     "en": "This page links to the reports about this case that we could open on the web. It is a partial list; local and Chinese-language outlets may have covered it further.",
     "zh": "本页列出我们能在网上打开的、与此案相关的报道。这只是部分清单，本地媒体和中文媒体可能还有更多报道。"
+   },
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提审",
+    "en": "Arraigned"
    }
   },
   {
@@ -2143,15 +2200,19 @@ window.ASIAN_DATA = {
      "date": "2026-08-04",
      "en": "The surviving suspect pleaded not guilty to murder at his first court appearance.",
      "zh": "幸存的嫌疑人首次出庭，对谋杀指控作无罪抗辩。",
+     "stage": "appearance",
      "src": {
       "label": "ABC7 Los Angeles",
       "url": "https://abc7.com/post/chino-hills-kidnapping-killing-case-suspect-jianquan-bo-pleads-not-guilty-murder-court-apperance/19625216/"
-     }
+     },
+     "court": "Superior Court of California, County of San Bernardino",
+     "level": "state_trial"
     },
     {
      "date": "2026-08-03",
      "en": "The district attorney charged the surviving suspect, a 66-year-old man, with murder under the felony-murder rule. The other suspect was killed by deputies.",
      "zh": "地区检察官依重罪谋杀规则，以谋杀罪起诉幸存的 66 岁嫌疑人。另一名嫌疑人已被副警长击毙。",
+     "stage": "charges",
      "src": {
       "label": "San Bernardino County District Attorney",
       "url": "https://da.sbcounty.gov/2026/08/03/da-anderson-announces-charges-filed-in-chino-hills-kidnapping-and-murder-of-chino-hills-resident/"
@@ -2271,8 +2332,13 @@ window.ASIAN_DATA = {
     "community": [],
     "total": 13
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "首次出庭，作无罪抗辩",
+    "en": "Not guilty plea at first appearance"
+   }
   },
   {
    "id": "2026-C01",
@@ -2300,8 +2366,13 @@ window.ASIAN_DATA = {
    "updates": [
     {
      "date": "2026-12-03",
-     "en": "The employee, a minor, pleaded no contest to involuntary manslaughter; the judge is withholding a finding of guilt pending a social-history report.",
-     "zh": "这名员工是未成年人，对过失杀人罪不抗辩；法官在拿到社会背景报告前暂不做出有罪认定。",
+     "en": "The juvenile employee entered a plea to a manslaughter charge. The judge deferred a finding of guilt pending a social history report.",
+     "zh": "未成年雇员就过失杀人指控作出答辩。法官暂缓作出有罪认定，等候社会背景报告。",
+     "stage": {
+      "zh": "答辩听证",
+      "en": "Plea hearing",
+      "kind": "case"
+     },
      "src": {
       "label": "WTKR",
       "url": "https://www.wtkr.com/investigations/norfolk-walmart-death-update-dec-3-2026"
@@ -2311,6 +2382,7 @@ window.ASIAN_DATA = {
      "date": "2026-06-12",
      "en": "The medical examiner ruled his death a homicide caused by blunt head trauma.",
      "zh": "法医裁定他的死亡为他杀，死因是头部钝力创伤。",
+     "stage": "forensic",
      "src": {
       "label": "WAVY",
       "url": "https://www.wavy.com/news/local-news/cause-manner-of-death-revealed-for-77-year-old-man-assaulted-in-norfolk-walmart/amp/"
@@ -2395,8 +2467,13 @@ window.ASIAN_DATA = {
     ],
     "total": 8
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "法官暂缓作出有罪认定",
+    "en": "Judge deferred a finding of guilt"
+   }
   },
   {
    "id": "2026-007",
@@ -2426,6 +2503,7 @@ window.ASIAN_DATA = {
      "date": "2026-05-15",
      "en": "Police said a person of interest was released without charges. The investigation continues. Cho’s funeral was held the same day.",
      "zh": "警方说，一名相关人员已被释放，未被起诉，调查仍在继续。同日举行了 Cho 的葬礼。",
+     "stage": "investigation",
      "src": {
       "label": "ABC7 Chicago",
       "url": "https://abc7chicago.com/post/uber-driver-killed-chicago-shooting-kills-jassen-cho-passenger-damarion-johnson-person-interest-released-charges/19105439/"
@@ -2435,6 +2513,7 @@ window.ASIAN_DATA = {
      "date": "2026-05-11",
      "en": "A $10,000 reward was offered for information leading to an arrest.",
      "zh": "警方悬赏一万美元征集可导致逮捕的线索。",
+     "stage": "investigation",
      "src": {
       "label": "WXRT (Audacy)",
       "url": "https://www.audacy.com/wxrt/news/local/west-side-murder"
@@ -2541,7 +2620,12 @@ window.ASIAN_DATA = {
     "total": 11
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "警方正在调查",
+    "en": "Under investigation"
+   }
   },
   {
    "id": "2026-006",
@@ -2571,6 +2655,7 @@ window.ASIAN_DATA = {
      "date": "2026-04-23",
      "en": "Prosecutors charged a 40-year-old man with murder. Bail was set at $2.05 million and arraignment at May 21.",
      "zh": "检方以谋杀罪起诉一名 40 岁男子，保释金定为 205 万美元，5 月 21 日提审。",
+     "stage": "charges",
      "src": {
       "label": "Los Angeles County District Attorney",
       "url": "https://da.lacounty.gov/sites/default/files/pdf/042326-Wilder-Korean-Translation.pdf"
@@ -2680,7 +2765,12 @@ window.ASIAN_DATA = {
     "total": 11
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出指控",
+    "en": "Charges filed"
+   }
   },
   {
    "id": "2026-004",
@@ -2710,6 +2800,7 @@ window.ASIAN_DATA = {
      "date": "2026-02-20",
      "en": "Police arrested a man and a woman and charged both with capital murder.",
      "zh": "警方逮捕一男一女，两人均被控一级谋杀（capital murder）。",
+     "stage": "charges",
      "src": {
       "label": "KSAT",
       "url": "https://www.ksat.com/news/local/2026/02/20/2-accused-of-murder-in-connection-with-nw-side-hookah-bar-shooting-sapd-says"
@@ -2771,7 +2862,12 @@ window.ASIAN_DATA = {
     "total": 5
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出指控",
+    "en": "Charges filed"
+   }
   },
   {
    "id": "2026-002",
@@ -2801,6 +2897,7 @@ window.ASIAN_DATA = {
      "date": "2026-01-21",
      "en": "ABC11 reported that the person who fired is an active-duty soldier.",
      "zh": "ABC11 报道，开枪者是一名现役军人。",
+     "stage": "background",
      "src": {
       "label": "ABC11",
       "url": "https://abc11.com/post/macs-speed-shop-shooting-police-shooter-fayetteville-restaurant-killings-is-active-duty-soldier/18439638/"
@@ -2810,6 +2907,7 @@ window.ASIAN_DATA = {
      "date": "2026-01-18",
      "en": "Police said the person who fired acted in lawful self-defense, that the force used was justified under North Carolina law, and that no charges would be filed.",
      "zh": "警方表示，开枪者属于合法自卫，所用武力符合北卡罗来纳州法律，不会提出指控。",
+     "stage": "no_charges",
      "src": {
       "label": "Fayetteville Police Department",
       "url": "https://www.fayettevillenc.gov/City-Departments/Police-Department/FPD-Media-Releases/Update-to-Homicide-Investigation-Macs-Speed-Shop"
@@ -2915,7 +3013,12 @@ window.ASIAN_DATA = {
     "total": 11
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "警方表示不会提出指控",
+    "en": "Police said no charges would be filed"
+   }
   },
   {
    "id": "2026-001",
@@ -2945,6 +3048,7 @@ window.ASIAN_DATA = {
      "date": "2026-01-21",
      "en": "ABC11 reported that the person who fired is an active-duty soldier.",
      "zh": "ABC11 报道，开枪者是一名现役军人。",
+     "stage": "background",
      "src": {
       "label": "ABC11",
       "url": "https://abc11.com/post/macs-speed-shop-shooting-police-shooter-fayetteville-restaurant-killings-is-active-duty-soldier/18439638/"
@@ -2954,6 +3058,7 @@ window.ASIAN_DATA = {
      "date": "2026-01-18",
      "en": "Police said the person who fired acted in lawful self-defense, that the force used was justified under North Carolina law, and that no charges would be filed.",
      "zh": "警方表示，开枪者属于合法自卫，所用武力符合北卡罗来纳州法律，不会提出指控。",
+     "stage": "no_charges",
      "src": {
       "label": "Fayetteville Police Department",
       "url": "https://www.fayettevillenc.gov/City-Departments/Police-Department/FPD-Media-Releases/Update-to-Homicide-Investigation-Macs-Speed-Shop"
@@ -3059,7 +3164,12 @@ window.ASIAN_DATA = {
     "total": 11
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "警方表示不会提出指控",
+    "en": "Police said no charges would be filed"
+   }
   },
   {
    "id": "2025-004",
@@ -3086,9 +3196,20 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-12-01",
+     "stage": "investigation",
+     "zh": "警长表示调查材料已提交检方，案件尚未侦破。",
+     "en": "The sheriff said investigators had submitted materials to prosecutors and the case remained unsolved.",
+     "src": {
+      "label": "Stocktonia",
+      "url": "https://stocktonia.org/news/public-safety/2026/12/01/stockton-mass-shooting-case-solid/"
+     }
+    },
+    {
      "date": "2025-12-09",
      "en": "The sheriff said at least five firearms and more than 50 rounds were fired. No arrests had been announced in the reports we found.",
      "zh": "警长说，现场至少使用了五支枪，开火超过五十发。我们找到的报道中尚无逮捕消息。",
+     "stage": "police",
      "src": {
       "label": "NBC News",
       "url": "https://www.nbcnews.com/news/us-news/shooters-clad-black-fired-50-bullets-deadly-california-birthday-party-rcna248240"
@@ -3098,6 +3219,7 @@ window.ASIAN_DATA = {
      "date": "2025-12-03",
      "en": "Her school district and family identified her. Local reporting profiled the four victims.",
      "zh": "学区和家人确认了她的身份。本地媒体报道了四名遇难者的生平。",
+     "stage": "identity",
      "src": {
       "label": "KTVU",
       "url": "https://ktvu.com/news/stockton-mass-shooting-victims-identified"
@@ -3197,8 +3319,13 @@ window.ASIAN_DATA = {
     ],
     "total": 10
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "调查材料已提交检方",
+    "en": "Investigative materials submitted to prosecutors"
+   }
   },
   {
    "id": "2025-003",
@@ -3225,9 +3352,24 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-08-04",
+     "stage": {
+      "zh": "引渡",
+      "en": "Extradition",
+      "kind": "case"
+     },
+     "zh": "警方次日通报，嫌疑人被引渡回加州，依涉及两项杀人指控的逮捕令被收押在萨克拉门托县监狱。",
+     "en": "Police announced the following day that the suspect had been extradited to California and booked into Sacramento County Main Jail on a warrant including two homicide counts.",
+     "src": {
+      "label": "Elk Grove Police Department",
+      "url": "https://elkgrove.gov/news/suspect-z-town-gastro-pub-double-homicide-extradited-back-california"
+     }
+    },
+    {
      "date": "2026-01-12",
      "en": "Police said the suspect, a 43-year-old man, was held in Texas on federal charges of giving false information. He is expected to face two homicide counts in Sacramento County.",
      "zh": "警方说，43 岁的嫌疑人因提供虚假信息的联邦指控被关押在德州，预计将在萨克拉门托县面对两项杀人指控。",
+     "stage": "custody",
      "src": {
       "label": "CBS Sacramento",
       "url": "https://www.cbsnews.com/sacramento/news/suspect-elk-grove-bar-shooting-in-custody-police-say"
@@ -3237,6 +3379,7 @@ window.ASIAN_DATA = {
      "date": "2025-11-05",
      "en": "Police confirmed that an argument led to the shooting. A 25-year-old woman was arrested as an accessory.",
      "zh": "警方确认枪击由争执引发，一名 25 岁女性因涉嫌协助被捕。",
+     "stage": "arrest",
      "src": {
       "label": "City of Elk Grove",
       "url": "https://elkgrove.gov/news/new-arrest-z-town-shooting-investigation"
@@ -3246,6 +3389,7 @@ window.ASIAN_DATA = {
      "date": "2025-11-03",
      "en": "Police identified a suspect and said he was armed and dangerous.",
      "zh": "警方认定一名嫌疑人，并称其持有武器、十分危险。",
+     "stage": "investigation",
      "src": {
       "label": "City of Elk Grove",
       "url": "https://elkgrove.gov/news/gastro-pub-shooting-investigation-update"
@@ -3358,8 +3502,13 @@ window.ASIAN_DATA = {
     ],
     "total": 12
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "嫌疑人已引渡回加州并收押",
+    "en": "Suspect extradited to California and taken into custody"
+   }
   },
   {
    "id": "2025-002",
@@ -3386,9 +3535,24 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-08-04",
+     "stage": {
+      "zh": "引渡",
+      "en": "Extradition",
+      "kind": "case"
+     },
+     "zh": "警方次日通报，嫌疑人被引渡回加州，依涉及两项杀人指控的逮捕令被收押在萨克拉门托县监狱。",
+     "en": "Police announced the following day that the suspect had been extradited to California and booked into Sacramento County Main Jail on a warrant including two homicide counts.",
+     "src": {
+      "label": "Elk Grove Police Department",
+      "url": "https://elkgrove.gov/news/suspect-z-town-gastro-pub-double-homicide-extradited-back-california"
+     }
+    },
+    {
      "date": "2026-01-12",
      "en": "Police said the suspect, a 43-year-old man, was held in Texas on federal charges of giving false information. He is expected to face two homicide counts in Sacramento County.",
      "zh": "警方说，43 岁的嫌疑人因提供虚假信息的联邦指控被关押在德州，预计将在萨克拉门托县面对两项杀人指控。",
+     "stage": "custody",
      "src": {
       "label": "CBS Sacramento",
       "url": "https://www.cbsnews.com/sacramento/news/suspect-elk-grove-bar-shooting-in-custody-police-say"
@@ -3398,6 +3562,7 @@ window.ASIAN_DATA = {
      "date": "2025-11-05",
      "en": "Police confirmed that an argument led to the shooting. A 25-year-old woman was arrested as an accessory.",
      "zh": "警方确认枪击由争执引发，一名 25 岁女性因涉嫌协助被捕。",
+     "stage": "arrest",
      "src": {
       "label": "City of Elk Grove",
       "url": "https://elkgrove.gov/news/new-arrest-z-town-shooting-investigation"
@@ -3407,6 +3572,7 @@ window.ASIAN_DATA = {
      "date": "2025-11-03",
      "en": "Police identified a suspect and said he was armed and dangerous.",
      "zh": "警方认定一名嫌疑人，并称其持有武器、十分危险。",
+     "stage": "investigation",
      "src": {
       "label": "City of Elk Grove",
       "url": "https://elkgrove.gov/news/gastro-pub-shooting-investigation-update"
@@ -3519,8 +3685,13 @@ window.ASIAN_DATA = {
     ],
     "total": 12
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "嫌疑人已引渡回加州并收押",
+    "en": "Suspect extradited to California and taken into custody"
+   }
   },
   {
    "id": "2025-001",
@@ -3550,6 +3721,7 @@ window.ASIAN_DATA = {
      "date": "2025-01-13",
      "en": "Police arrested a third suspect, a 25-year-old woman, on a second-degree murder charge. Two men had been arrested earlier.",
      "zh": "警方逮捕第三名嫌疑人（25 岁女性），指控二级谋杀。此前已有两名男子被捕。",
+     "stage": "charges",
      "src": {
       "label": "NOPD",
       "url": "https://nopdnews.com/post/january-2025/nopd-arrests-third-suspect-in-seventh-district-hom/"
@@ -3559,6 +3731,7 @@ window.ASIAN_DATA = {
      "date": "2025-01-10",
      "en": "About 100 neighbors, employees and city officials held a vigil outside the store.",
      "zh": "约一百名邻居、员工和市政官员在店外守夜悼念。",
+     "stage": "memorial",
      "src": {
       "label": "AsAmNews",
       "url": "https://asamnews.com/2025/01/10/store-owner-murdered-touched-new-orleans-east"
@@ -3627,7 +3800,12 @@ window.ASIAN_DATA = {
     "total": 6
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出指控",
+    "en": "Charges filed"
+   }
   },
   {
    "id": "2024-014",
@@ -3657,15 +3835,29 @@ window.ASIAN_DATA = {
      "date": "2025-11-18",
      "en": "Korea Daily reported that the man arrested was charged with second-degree murder and third-degree assault.",
      "zh": "《韩国日报》报道，被捕男子被控二级谋杀和三级伤害。",
+     "stage": "background",
      "src": {
       "label": "Korea Daily",
       "url": "https://en.koreadaily.com/?p=55136"
      }
     },
     {
+     "date": "2025-01-06",
+     "stage": "arraignment",
+     "zh": "据 KOMO 报道，被告已在金县高等法院作无罪抗辩。",
+     "en": "KOMO reported that the defendant had pleaded not guilty in King County Superior Court.",
+     "src": {
+      "label": "KOMO News",
+      "url": "https://komonews.com/news/local/public-memorial-planned-seattle-bus-driver-killed-on-job-university-district-neighborhood-shawn-yim-king-county-fatal-deadly-stabbing-richard-sitzlack-king-county-metro"
+     },
+     "court": "King County Superior Court, Washington",
+     "level": "state_trial"
+    },
+    {
      "date": "2024-12-23",
      "en": "Fellow drivers and union leaders remembered him; his death was the first on-duty killing of a Metro driver in 26 years.",
      "zh": "同事和工会领导追忆了他；这是 26 年来 Metro 司机首次在执勤时被杀。",
+     "stage": "memorial",
      "src": {
       "label": "KUOW",
       "url": "https://kuow.org/stories/veteran-metro-driver-it-s-not-that-busses-are-unsafe-seattle-is-unsafe"
@@ -3748,8 +3940,13 @@ window.ASIAN_DATA = {
     ],
     "total": 8
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "被告作无罪抗辩",
+    "en": "Defendant pleaded not guilty"
+   }
   },
   {
    "id": "2024-013",
@@ -3779,24 +3976,31 @@ window.ASIAN_DATA = {
      "date": "2026-11-17",
      "en": "The man was sentenced to four consecutive life terms without the possibility of parole.",
      "zh": "该男子被判四个连续的无假释终身监禁。",
+     "stage": "sentence",
      "src": {
       "label": "Fox LA",
       "url": "https://foxla.com/news/spurned-boyfriend-pleads-guilty-lancaster-quadruple-murder-arson"
-     }
+     },
+     "court": "Superior Court of California, County of Los Angeles",
+     "level": "state_trial"
     },
     {
      "date": "2026-08-13",
      "en": "He pleaded guilty to four counts of first-degree murder with special circumstances.",
      "zh": "他对四项一级谋杀（含特殊情节）认罪。",
+     "stage": "guilty",
      "src": {
       "label": "Fox LA",
       "url": "https://foxla.com/news/spurned-boyfriend-pleads-guilty-lancaster-quadruple-murder-arson"
-     }
+     },
+     "court": "Superior Court of California, County of Los Angeles",
+     "level": "state_trial"
     },
     {
      "date": "2024-11-26",
      "en": "The district attorney charged a man who was 19 at the time with four counts of murder, burglary and arson.",
      "zh": "地区检察官起诉了一名案发时 19 岁的男子，罪名为四项谋杀、入室盗窃和纵火。",
+     "stage": "charges",
      "src": {
       "label": "Los Angeles County District Attorney",
       "url": "https://www.lacounty.gov/?p=12795"
@@ -3806,6 +4010,7 @@ window.ASIAN_DATA = {
      "date": "2024-11-22",
      "en": "NextShark reported that investigators had not determined a motive.",
      "zh": "NextShark 报道，调查人员尚未确定动机。",
+     "stage": "investigation",
      "src": {
       "label": "NextShark",
       "url": "https://nextshark.com/filipino-american-siblings-shot-fire-california"
@@ -3914,8 +4119,13 @@ window.ASIAN_DATA = {
     ],
     "total": 10
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "已量刑",
+    "en": "Sentenced"
+   }
   },
   {
    "id": "2024-012",
@@ -3945,24 +4155,31 @@ window.ASIAN_DATA = {
      "date": "2026-11-17",
      "en": "The man was sentenced to four consecutive life terms without the possibility of parole.",
      "zh": "该男子被判四个连续的无假释终身监禁。",
+     "stage": "sentence",
      "src": {
       "label": "Fox LA",
       "url": "https://foxla.com/news/spurned-boyfriend-pleads-guilty-lancaster-quadruple-murder-arson"
-     }
+     },
+     "court": "Superior Court of California, County of Los Angeles",
+     "level": "state_trial"
     },
     {
      "date": "2026-08-13",
      "en": "He pleaded guilty to four counts of first-degree murder with special circumstances.",
      "zh": "他对四项一级谋杀（含特殊情节）认罪。",
+     "stage": "guilty",
      "src": {
       "label": "Fox LA",
       "url": "https://foxla.com/news/spurned-boyfriend-pleads-guilty-lancaster-quadruple-murder-arson"
-     }
+     },
+     "court": "Superior Court of California, County of Los Angeles",
+     "level": "state_trial"
     },
     {
      "date": "2024-11-26",
      "en": "The district attorney charged a man who was 19 at the time with four counts of murder, burglary and arson.",
      "zh": "地区检察官起诉了一名案发时 19 岁的男子，罪名为四项谋杀、入室盗窃和纵火。",
+     "stage": "charges",
      "src": {
       "label": "Los Angeles County District Attorney",
       "url": "https://www.lacounty.gov/?p=12795"
@@ -3972,6 +4189,7 @@ window.ASIAN_DATA = {
      "date": "2024-11-22",
      "en": "NextShark reported that investigators had not determined a motive.",
      "zh": "NextShark 报道，调查人员尚未确定动机。",
+     "stage": "investigation",
      "src": {
       "label": "NextShark",
       "url": "https://nextshark.com/filipino-american-siblings-shot-fire-california"
@@ -4080,8 +4298,13 @@ window.ASIAN_DATA = {
     ],
     "total": 10
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "已量刑",
+    "en": "Sentenced"
+   }
   },
   {
    "id": "2024-011",
@@ -4108,9 +4331,20 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2024-12-11",
+     "stage": "charges",
+     "zh": "据 NBC News 报道，警方最初以伤害罪逮捕嫌疑人。逝者离世后，警方再次逮捕嫌疑人并提出过失杀人指控。",
+     "en": "NBC News reported that police initially arrested the suspect for assault. After Hashimura died, police arrested the suspect again on a manslaughter charge.",
+     "src": {
+      "label": "NBC News via Yahoo",
+      "url": "https://www.yahoo.com/news/fatal-attack-japanese-american-photographer-201449428.html"
+     }
+    },
+    {
      "date": "2024-12-05",
      "en": "AsAmNews remembered him as a commercial photographer who helped many Japanese immigrants.",
      "zh": "AsAmNews 追忆他是一位帮助过许多日本移民的商业摄影师。",
+     "stage": "memorial",
      "src": {
       "label": "AsAmNews",
       "url": "https://asamnews.com/2024/12/05/commercial-photographer-japanese-immigrant-killed/"
@@ -4120,6 +4354,7 @@ window.ASIAN_DATA = {
      "date": "2024-12-02",
      "en": "NextShark reported that he had died from the attack.",
      "zh": "NextShark 报道他因这次袭击去世。",
+     "stage": "background",
      "src": {
       "label": "NextShark",
       "url": "https://nextshark.com/photographer-yasuomi-hashimura-dies-nyc-attack"
@@ -4164,8 +4399,13 @@ window.ASIAN_DATA = {
     ],
     "total": 3
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "警方已提出过失杀人指控",
+    "en": "Police filed a manslaughter charge"
+   }
   },
   {
    "id": "2024-010",
@@ -4195,6 +4435,7 @@ window.ASIAN_DATA = {
      "date": "2024-10-09",
      "en": "NextShark reported that a custodian was fatally shot in a fight at a Daly City gym.",
      "zh": "NextShark 报道，一名清洁工在 Daly City 一家健身房的冲突中被枪杀。",
+     "stage": "background",
      "src": {
       "label": "NextShark",
       "url": "https://nextshark.com/daly-city-custodian-fatally-shot-gym-fight"
@@ -4204,9 +4445,20 @@ window.ASIAN_DATA = {
      "date": "2024-10-05",
      "en": "Prosecutors called the killing an execution murder over a gym dispute.",
      "zh": "检方称这起杀害是因健身房争执而起的处决式谋杀。",
+     "stage": "statement",
      "src": {
       "label": "Inquirer.net US Bureau",
       "url": "https://usa.inquirer.net/157991/fil-am-killed-in-alleged-execution-murder-over-gym-dispute"
+     }
+    },
+    {
+     "date": "2024-10-02",
+     "stage": "appearance",
+     "zh": "据检方介绍，被告母子二人首次出庭。",
+     "en": "The mother and son made their first court appearance, according to prosecutors.",
+     "src": {
+      "label": "ABC7",
+      "url": "https://abc7news.com/post/exclusive-murder-beloved-60-year-old-daly-city-man-started-gym-dispute-da-says-mother-son-appear-court/15386225/"
      }
     }
    ],
@@ -4272,8 +4524,13 @@ window.ASIAN_DATA = {
     ],
     "total": 5
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "两名被告已首次出庭",
+    "en": "Both defendants made their first court appearance"
+   }
   },
   {
    "id": "2024-009",
@@ -4303,6 +4560,9 @@ window.ASIAN_DATA = {
      "date": "2026-10-02",
      "en": "Kim’s two daughters filed a civil suit in Fulton County State Court against the security guard who was acquitted, alleging she killed him; the suit also names the Housing Authority of the City of Atlanta, the building’s property management company and its security company, saying they failed to keep him safe. The daughters note that civil cases use a lower standard of proof than criminal ones.",
      "zh": "Kim 先生的两个女儿在富尔顿县州法院对被判无罪的保安提起民事诉讼，称她杀害了父亲；诉状还把亚特兰大市住房管理局、这栋楼的物业管理公司及其安保公司列为被告，称它们没有保障他的安全。女儿们指出，民事案件的证明标准低于刑事案件。",
+     "stage": "civil",
+     "court": "Fulton County State Court",
+     "level": "state_trial",
      "src": {
       "label": "Atlanta Journal-Constitution",
       "url": "https://www.ajc.com/news/2026/10/family-sues-buckhead-senior-murder/"
@@ -4312,6 +4572,7 @@ window.ASIAN_DATA = {
      "date": "2026-02-28",
      "en": "A 65-year-old security guard charged with murder was found not guilty on all counts, the Atlanta Journal-Constitution reported.",
      "zh": "《亚特兰大宪法报》报道，被控谋杀的 65 岁保安被判所有罪名不成立。",
+     "stage": "acquittal",
      "src": {
       "label": "Atlanta Journal-Constitution",
       "url": "https://www.ajc.com/news/2026/02/security-guard-found-not-guilty-in-deadly-buckhead-stabbing-of-90-year-old-man"
@@ -4321,6 +4582,7 @@ window.ASIAN_DATA = {
      "date": "2024-10-15",
      "en": "Police arrested a 65-year-old security guard at the building and charged her with murder.",
      "zh": "警方逮捕了这栋楼的一名 65 岁保安，指控她谋杀。",
+     "stage": "charges",
      "src": {
       "label": "Atlanta Journal-Constitution",
       "url": "https://ajc.com/news/crime/security-guard-stabbed-90-year-old-over-50-times-at-buckhead-complex-warrant-says/XJCL27324VHMPESGQPHVSVHZ5Y"
@@ -4396,7 +4658,12 @@ window.ASIAN_DATA = {
     "total": 7
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "家属已提起民事诉讼",
+    "en": "Family filed a civil suit"
+   }
   },
   {
    "id": "2024-008",
@@ -4426,15 +4693,27 @@ window.ASIAN_DATA = {
      "date": "2025-08-01",
      "en": "One man pleaded no contest to assault with a firearm and received 7 years 4 months; murder counts against him were dismissed, while two others still faced murder charges.",
      "zh": "其中一名男子对持枪伤害罪不抗辩，被判 7 年 4 个月，对他的谋杀指控被撤销；另外两人仍面临谋杀指控。",
+     "stage": "partial",
      "src": {
       "label": "ABC30",
       "url": "https://abc30.com/post/fresno-man-takes-deal-2024-shooting-alleged-defendants-continue-fighting/17381723/"
      }
     },
     {
+     "date": "2025-07-21",
+     "stage": "hearing",
+     "zh": "法庭举行初步听证，听取案件证据。",
+     "en": "The court heard evidence at a preliminary hearing.",
+     "src": {
+      "label": "ABC30",
+      "url": "https://abc30.com/amp/post/suspects-face-judge-evidence-deadly-central-fresno-shooting/17233225/"
+     }
+    },
+    {
      "date": "2024-10-30",
      "en": "Fresno police announced arrests in the shooting; investigators said they believed it was gang-related.",
      "zh": "Fresno 警方宣布就这起枪击实施逮捕；调查人员说他们认为这与帮派有关。",
+     "stage": "arrest",
      "src": {
       "label": "GV Wire",
       "url": "https://gvwire.com/2024/10/30/fresno-police-arrest-three-gang-members-in-connection-with-two-homicides"
@@ -4518,8 +4797,13 @@ window.ASIAN_DATA = {
     ],
     "total": 8
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "",
+    "en": ""
+   }
   },
   {
    "id": "2024-007",
@@ -4549,15 +4833,29 @@ window.ASIAN_DATA = {
      "date": "2025-03-21",
      "en": "Police charged a 19-year-old adult who had been found in South Carolina; amNewYork called him the final suspect.",
      "zh": "警方起诉了在南卡罗来纳州找到的一名 19 岁成年人；amNewYork 称他是最后一名嫌疑人。",
+     "stage": "charges",
      "src": {
       "label": "amNY",
       "url": "https://amny.com/police-fire/chinatown-murder-second-suspect-arrested-03212025"
      }
     },
     {
+     "date": "2024-10-09",
+     "stage": "arraignment",
+     "zh": "其中一名未成年被告在曼哈顿接受提审，作无罪抗辩。",
+     "en": "One teenage defendant was arraigned in Manhattan and pleaded not guilty.",
+     "src": {
+      "label": "New York Post via Yahoo",
+      "url": "https://www.yahoo.com/news/teen-tried-adult-allegedly-gunning-205056931.html"
+     },
+     "court": "New York Supreme Court, New York County",
+     "level": "state_trial"
+    },
+    {
      "date": "2024-09-20",
      "en": "Police arrested a 16-year-old and charged him with second-degree murder, robbery and burglary.",
      "zh": "警方逮捕了一名 16 岁少年，以二级谋杀、抢劫和入室盗窃罪起诉。",
+     "stage": "charges",
      "src": {
       "label": "CBS New York",
       "url": "https://www.cbsnews.com/newyork/news/chinatown-shooting-ying-zhu-liu-teen-arrest"
@@ -4643,8 +4941,13 @@ window.ASIAN_DATA = {
     ],
     "total": 8
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出指控",
+    "en": "Charges filed"
+   }
   },
   {
    "id": "2024-006",
@@ -4674,6 +4977,7 @@ window.ASIAN_DATA = {
      "date": "2024-08-16",
      "en": "AsAmNews reported that the police homicide unit was investigating his death; the medical examiner’s cause of death was still pending.",
      "zh": "AsAmNews 报道，警方凶案组正在调查他的死亡；法医的死因结论尚未出来。",
+     "stage": "investigation",
      "src": {
       "label": "AsAmNews",
       "url": "https://asamnews.com/2024/08/16/korea-town-attack-joon-hee-han-death-homicide-investigation/"
@@ -4683,6 +4987,7 @@ window.ASIAN_DATA = {
      "date": "2024-08-15",
      "en": "The Korea Times reported that an autopsy tied his brain damage to the assault.",
      "zh": "《韩国时报》报道，尸检将他的脑损伤与这次袭击联系起来。",
+     "stage": "forensic",
      "src": {
       "label": "Korea Times US edition",
       "url": "http://www.koreatimes.com/article/1526214"
@@ -4775,7 +5080,12 @@ window.ASIAN_DATA = {
     "total": 9
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "警方正在调查",
+    "en": "Under investigation"
+   }
   },
   {
    "id": "2024-005",
@@ -4802,9 +5112,34 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2025-01-21",
+     "stage": "civil",
+     "zh": "逝者一方另行提起民事诉讼，案号为 CGC-25-621614。",
+     "en": "A separate civil complaint was filed on Dandan’s behalf under case number CGC-25-621614.",
+     "src": {
+      "label": "Civil complaint · CGC-25-621614",
+      "url": "https://www.cpmlegal.com/media/news/15198_Complaint_DANDAN_BART_FILED_ENDORSED.pdf#page=4"
+     },
+     "court": "Superior Court of California, County of San Francisco",
+     "level": "state_trial"
+    },
+    {
+     "date": "2024-07-08",
+     "stage": "delay",
+     "zh": "法官推迟了被告的提审。",
+     "en": "The judge postponed the arraignment.",
+     "src": {
+      "label": "San Francisco Chronicle",
+      "url": "https://www.sfchronicle.com/crime/article/bart-woman-shoved-powell-arraignment-delay-19556161.php"
+     },
+     "court": "Superior Court of California, County of San Francisco",
+     "level": "state_trial"
+    },
+    {
      "date": "2024-07-05",
      "en": "Her family spoke about her after she was killed on the platform.",
      "zh": "她在站台遇害后，家人谈起了她。",
+     "stage": "family",
      "src": {
       "label": "ABC7 San Francisco",
       "url": "https://abc7news.com/post/woman-killed-after-being-pushed-san-francisco-bart-family/15030306/"
@@ -4812,8 +5147,19 @@ window.ASIAN_DATA = {
     },
     {
      "date": "2024-07-03",
+     "stage": "charges",
+     "zh": "旧金山检方宣布已提出谋杀指控。",
+     "en": "San Francisco prosecutors announced a murder charge.",
+     "src": {
+      "label": "San Francisco District Attorney",
+      "url": "https://sfdistrictattorney.org/man-charged-in-fatal-pushing-incident-at-powell-street-bart-station/"
+     }
+    },
+    {
+     "date": "2024-07-03",
      "en": "San Francisco police opened an investigation into the train shoving.",
      "zh": "旧金山警方对这起推人上轨案展开调查。",
+     "stage": "investigation",
      "src": {
       "label": "AsAmNews",
       "url": "https://asamnews.com/2024/07/03/train-shoving-in-san-francisco-pushes-police-to-investigate/"
@@ -4912,8 +5258,13 @@ window.ASIAN_DATA = {
     ],
     "total": 10
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "另有民事诉讼提起",
+    "en": "Separate civil suit filed"
+   }
   },
   {
    "id": "2024-004",
@@ -4943,6 +5294,7 @@ window.ASIAN_DATA = {
      "date": "2024-05-22",
      "en": "Prosecutors released details of the charge against the accused, who was his co-worker and childhood friend.",
      "zh": "检方公布了对被控男子的指控细节，他是 De Leon 的同事兼儿时好友。",
+     "stage": "charges",
      "src": {
       "label": "ABS-CBN News",
       "url": "https://www.abs-cbn.com/news/2024/5/22/prosecutors-release-chilling-details-in-fil-am-delivery-driver-s-death-829"
@@ -4952,6 +5304,7 @@ window.ASIAN_DATA = {
      "date": "2024-05-21",
      "en": "ABC7 reported that the UPS driver was killed in Irvine.",
      "zh": "ABC7 报道，这名 UPS 司机在尔湾遇害。",
+     "stage": "background",
      "src": {
       "label": "ABC7 Los Angeles",
       "url": "https://abc7.com/post/ups-driver-killed-irvine-public-viewing-set-expedito/14863031/"
@@ -5036,7 +5389,12 @@ window.ASIAN_DATA = {
     "total": 8
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出指控",
+    "en": "Charges filed"
+   }
   },
   {
    "id": "2024-003",
@@ -5066,15 +5424,19 @@ window.ASIAN_DATA = {
      "date": "2024-01-30",
      "en": "A 39-year-old California man was charged with first-degree felony murder and was awaiting extradition.",
      "zh": "一名 39 岁的加州男子被控一级重罪谋杀，正等待引渡。",
+     "stage": "charges",
      "src": {
       "label": "Salt Lake Tribune",
       "url": "https://sltrib.com/news/2024/01/30/man-charged-midvale-massage-parlor"
-     }
+     },
+     "court": "Utah Third District Court",
+     "level": "state_trial"
     },
     {
      "date": "2024-01-11",
      "en": "Police said she had been stabbed multiple times and urged people in similar work to take precautions.",
      "zh": "警方说她被多次刺伤，并提醒从事类似工作的人注意防范。",
+     "stage": "police",
      "src": {
       "label": "FOX 13 Salt Lake City",
       "url": "https://fox13now.com/news/crime/california-man-accused-of-brutally-murdering-utah-massage-parlor-worker"
@@ -5174,8 +5536,13 @@ window.ASIAN_DATA = {
     "community": [],
     "total": 10
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出指控",
+    "en": "Charges filed"
+   }
   },
   {
    "id": "2024-002",
@@ -5205,6 +5572,7 @@ window.ASIAN_DATA = {
      "date": "2024-03-26",
      "en": "Police charged a 35-year-old man with manslaughter, criminal possession of a weapon and tampering with physical evidence.",
      "zh": "警方以过失杀人、非法持有武器和篡改物证罪起诉了一名 35 岁男子。",
+     "stage": "charges",
      "src": {
       "label": "QNS",
       "url": "https://qns.com/2024/03/manhattan-bouncer-charged-new-years-day-fatal-stabbing-east-elmhurst-nypd/"
@@ -5214,6 +5582,7 @@ window.ASIAN_DATA = {
      "date": "2024-01-09",
      "en": "Tibetan news outlet Phayul reported that his family and community were seeking answers and justice.",
      "zh": "藏人新闻网站 Phayul 报道，他的家人和社区正在寻求真相和公道。",
+     "stage": "community",
      "src": {
       "label": "Phayul",
       "url": "https://phayul.com/arrest-made-in-fatal-stabbing-of-tsering-wangdu-in-new-york-city/"
@@ -5267,7 +5636,12 @@ window.ASIAN_DATA = {
     "total": 4
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出指控",
+    "en": "Charges filed"
+   }
   },
   {
    "id": "2024-001",
@@ -5297,6 +5671,7 @@ window.ASIAN_DATA = {
      "date": "2024-01-10",
      "en": "Reports said no suspect had been announced and that police did not believe the shooting was random.",
      "zh": "报道称尚未公布嫌疑人，警方认为这起枪击并非随机。",
+     "stage": "police",
      "src": {
       "label": "NextShark",
       "url": "https://nextshark.com/filipino-shot-dead-new-years-day-california"
@@ -5306,6 +5681,7 @@ window.ASIAN_DATA = {
      "date": "2024-01-09",
      "en": "His family appealed for help with funeral costs.",
      "zh": "家人为丧葬费用向公众求助。",
+     "stage": "fundraising",
      "src": {
       "label": "Inquirer.net US Bureau",
       "url": "https://usa.inquirer.net/142583/fil-am-shot-dead-on-new-years-day-family-appeals-for-help"
@@ -5375,7 +5751,12 @@ window.ASIAN_DATA = {
     "total": 6
    },
    "last_checked": "2026-12-11",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "",
+    "en": ""
+   }
   },
   {
    "id": "2023-C03",
@@ -5405,15 +5786,27 @@ window.ASIAN_DATA = {
      "date": "2023-06-29",
      "en": "Police released video of an officer killing the gunman; reports said police had not announced a motive.",
      "zh": "警方公布了警察击毙枪手的视频；报道称警方尚未公布动机。",
+     "stage": "police",
      "src": {
       "label": "AP via PBS NewsHour",
       "url": "https://www.pbs.org/newshour/nation/police-release-video-of-officer-killing-a-neo-nazi-gunman-at-allen-tx-mall-mass-shooting"
      }
     },
     {
+     "date": "2023-06-27",
+     "stage": "related",
+     "zh": "科林县大陪审团决定不起诉在现场使用武力的警员。该决定仅涉及警员的行为。",
+     "en": "A Collin County grand jury declined to indict the responding officer over the use of force. This decision concerned only the officer’s actions.",
+     "src": {
+      "label": "KERA",
+      "url": "https://www.keranews.org/news/2023-06-28/allen-police-release-body-cam-footage-from-outlet-mall-shooting"
+     }
+    },
+    {
      "date": "2023-05-12",
      "en": "The Dallas Morning News remembered Kyu and Cindy Cho: a family of four, one child surviving.",
      "zh": "《达拉斯晨报》追忆 Kyu 与 Cindy Cho：一家四口，一个孩子幸存。",
+     "stage": "memorial",
      "src": {
       "label": "Dallas Morning News",
       "url": "https://www.dallasnews.com/news/2023/05/12/remembering-allen-shooting-victims-cindy-cho-kyu-cho-and-james-cho/"
@@ -5423,6 +5816,7 @@ window.ASIAN_DATA = {
      "date": "2023-05-09",
      "en": "A fundraiser for the family’s funeral costs and for William raised nearly $1.5 million in less than a day.",
      "zh": "为这家人的丧葬费用和 William 筹款的募捐，不到一天就筹到近 150 万美元。",
+     "stage": "fundraising",
      "src": {
       "label": "Korea Daily",
       "url": "https://en.koreadaily.com/condolences-and-donations-pour-in-for-the-cho-family/"
@@ -5556,8 +5950,13 @@ window.ASIAN_DATA = {
     ],
     "total": 14
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "",
+    "en": ""
+   }
   },
   {
    "id": "2023-C02",
@@ -5587,15 +5986,27 @@ window.ASIAN_DATA = {
      "date": "2023-06-29",
      "en": "Police released video of an officer killing the gunman; reports said police had not announced a motive.",
      "zh": "警方公布了警察击毙枪手的视频；报道称警方尚未公布动机。",
+     "stage": "police",
      "src": {
       "label": "AP via PBS NewsHour",
       "url": "https://www.pbs.org/newshour/nation/police-release-video-of-officer-killing-a-neo-nazi-gunman-at-allen-tx-mall-mass-shooting"
      }
     },
     {
+     "date": "2023-06-27",
+     "stage": "related",
+     "zh": "科林县大陪审团决定不起诉在现场使用武力的警员。该决定仅涉及警员的行为。",
+     "en": "A Collin County grand jury declined to indict the responding officer over the use of force. This decision concerned only the officer’s actions.",
+     "src": {
+      "label": "KERA",
+      "url": "https://www.keranews.org/news/2023-06-28/allen-police-release-body-cam-footage-from-outlet-mall-shooting"
+     }
+    },
+    {
      "date": "2023-05-12",
      "en": "The Dallas Morning News remembered Kyu and Cindy Cho: a family of four, one child surviving.",
      "zh": "《达拉斯晨报》追忆 Kyu 与 Cindy Cho：一家四口，一个孩子幸存。",
+     "stage": "memorial",
      "src": {
       "label": "Dallas Morning News",
       "url": "https://www.dallasnews.com/news/2023/05/12/remembering-allen-shooting-victims-cindy-cho-kyu-cho-and-james-cho/"
@@ -5605,6 +6016,7 @@ window.ASIAN_DATA = {
      "date": "2023-05-09",
      "en": "A fundraiser for the family’s funeral costs and for William raised nearly $1.5 million in less than a day.",
      "zh": "为这家人的丧葬费用和 William 筹款的募捐，不到一天就筹到近 150 万美元。",
+     "stage": "fundraising",
      "src": {
       "label": "Korea Daily",
       "url": "https://en.koreadaily.com/condolences-and-donations-pour-in-for-the-cho-family/"
@@ -5738,8 +6150,13 @@ window.ASIAN_DATA = {
     ],
     "total": 14
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "",
+    "en": ""
+   }
   },
   {
    "id": "2023-C01",
@@ -5769,15 +6186,27 @@ window.ASIAN_DATA = {
      "date": "2023-06-29",
      "en": "Police released video of an officer killing the gunman; reports said police had not announced a motive.",
      "zh": "警方公布了警察击毙枪手的视频；报道称警方尚未公布动机。",
+     "stage": "police",
      "src": {
       "label": "AP via PBS NewsHour",
       "url": "https://www.pbs.org/newshour/nation/police-release-video-of-officer-killing-a-neo-nazi-gunman-at-allen-tx-mall-mass-shooting"
      }
     },
     {
+     "date": "2023-06-27",
+     "stage": "related",
+     "zh": "科林县大陪审团决定不起诉在现场使用武力的警员。该决定仅涉及警员的行为。",
+     "en": "A Collin County grand jury declined to indict the responding officer over the use of force. This decision concerned only the officer’s actions.",
+     "src": {
+      "label": "KERA",
+      "url": "https://www.keranews.org/news/2023-06-28/allen-police-release-body-cam-footage-from-outlet-mall-shooting"
+     }
+    },
+    {
      "date": "2023-05-12",
      "en": "The Dallas Morning News remembered Kyu and Cindy Cho: a family of four, one child surviving.",
      "zh": "《达拉斯晨报》追忆 Kyu 与 Cindy Cho：一家四口，一个孩子幸存。",
+     "stage": "memorial",
      "src": {
       "label": "Dallas Morning News",
       "url": "https://www.dallasnews.com/news/2023/05/12/remembering-allen-shooting-victims-cindy-cho-kyu-cho-and-james-cho/"
@@ -5787,6 +6216,7 @@ window.ASIAN_DATA = {
      "date": "2023-05-09",
      "en": "A fundraiser for the family’s funeral costs and for William raised nearly $1.5 million in less than a day.",
      "zh": "为这家人的丧葬费用和 William 筹款的募捐，不到一天就筹到近 150 万美元。",
+     "stage": "fundraising",
      "src": {
       "label": "Korea Daily",
       "url": "https://en.koreadaily.com/condolences-and-donations-pour-in-for-the-cho-family/"
@@ -5928,8 +6358,13 @@ window.ASIAN_DATA = {
     ],
     "total": 15
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "",
+    "en": ""
+   }
   },
   {
    "id": "2022-B02",
@@ -5959,24 +6394,31 @@ window.ASIAN_DATA = {
      "date": "2024-07-30",
      "en": "The man was sentenced to 30 years to life: 25 years for murder and five for burglary.",
      "zh": "该男子被判处 30 年至终身监禁：谋杀罪 25 年，入室盗窃罪 5 年。",
+     "stage": "sentence",
      "src": {
       "label": "CBS New York",
       "url": "https://www.cbsnews.com/newyork/news/christina-yuna-lee-chinatown-stabbing-assamad-nash-sentenced"
-     }
+     },
+     "court": "New York Supreme Court, New York County",
+     "level": "state_trial"
     },
     {
      "date": "2024-06-18",
      "en": "He pleaded guilty to murder and to burglary as a sexually motivated felony.",
      "zh": "他对谋杀罪，以及作为性侵动机重罪的入室盗窃罪认罪。",
+     "stage": "guilty",
      "src": {
       "label": "NBC News",
       "url": "https://www.nbcnews.com/news/asian-america/man-stabbed-woman-death-chinatown-apartment-pleads-guilty-murder-rcna158094"
-     }
+     },
+     "court": "New York Supreme Court, New York County",
+     "level": "state_trial"
     },
     {
      "date": "2022-02-18",
      "en": "More than 300 people, many from the Korean American community, attended her funeral in Palisades Park, New Jersey.",
      "zh": "三百多人出席了她在新泽西 Palisades Park 的葬礼，其中许多来自韩裔社区。",
+     "stage": "memorial",
      "src": {
       "label": "AsAmNews",
       "url": "https://asamnews.com/2022/02/19/fatal-stabbing-violent-crime-manhattan-chinatown-crimes-against-asians/"
@@ -6115,8 +6557,13 @@ window.ASIAN_DATA = {
     ],
     "total": 15
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "已量刑",
+    "en": "Sentenced"
+   }
   },
   {
    "id": "2022-B01",
@@ -6143,9 +6590,26 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2024-04-30",
+     "stage": {
+      "zh": "受审能力评估",
+      "en": "Competency evaluation",
+      "kind": "case"
+     },
+     "zh": "检方称新评估认为被告具备受审能力。辩方提出异议，法官要求辩方另行评估。",
+     "en": "Prosecutors said a new evaluation found the defendant fit to stand trial. The defense disputed the finding and the judge ordered a defense evaluation.",
+     "src": {
+      "label": "New York Post via Yahoo",
+      "url": "https://www.yahoo.com/news/homeless-man-fatally-shoved-michelle-195012710.html"
+     },
+     "court": "New York Supreme Court, New York County",
+     "level": "state_trial"
+    },
+    {
      "date": "2022-04-20",
      "en": "The man accused was found unfit to stand trial and remanded to the city’s Department of Mental Health and Hygiene.",
      "zh": "被指控的男子被认定无法出庭受审，并被移交纽约市心理健康与卫生局看管。",
+     "stage": "competency",
      "src": {
       "label": "ABC7 NY",
       "url": "https://abc7ny.com/woman-pushed-in-front-of-subway-times-square-murder-michelle-go-simon-martial/11770725/"
@@ -6155,6 +6619,7 @@ window.ASIAN_DATA = {
      "date": "2022-01-18",
      "en": "Hundreds gathered for a candlelight vigil at the Red Steps in Times Square; a twin vigil was held in San Francisco the same night.",
      "zh": "数百人在时报广场的 Red Steps 参加烛光悼念；同一晚旧金山也举行了同步悼念。",
+     "stage": "memorial",
      "src": {
       "label": "NBC News",
       "url": "https://www.nbcnews.com/news/asian-america/friends-officials-gather-honor-square-subway-victim-michelle-go-rcna12733"
@@ -6164,6 +6629,7 @@ window.ASIAN_DATA = {
      "date": "2022-01-15",
      "en": "Police charged a 61-year-old man with second-degree murder.",
      "zh": "警方以二级谋杀罪起诉了一名 61 岁的男子。",
+     "stage": "charges",
      "src": {
       "label": "CBS New York",
       "url": "https://www.cbsnews.com/newyork/news/woman-pushed-into-subway-tracks"
@@ -6309,8 +6775,13 @@ window.ASIAN_DATA = {
     ],
     "total": 15
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "",
+    "en": ""
+   }
   },
   {
    "id": "2022-B03",
@@ -6340,24 +6811,31 @@ window.ASIAN_DATA = {
      "date": "2023-01-10",
      "en": "The man was sentenced to 20 years in prison plus five years of post-release supervision.",
      "zh": "该男子被判处 20 年监禁，外加五年刑满后监管。",
+     "stage": "sentence",
      "src": {
       "label": "CBS New York",
       "url": "https://www.cbsnews.com/newyork/news/elisaul-perez-sentenced-to-20-years-for-rock-throwing-attack-that-killed-guiying-ma-in-queens/"
-     }
+     },
+     "court": "New York Supreme Court, Queens County",
+     "level": "state_trial"
     },
     {
      "date": "2022-12-08",
      "en": "He pleaded guilty to first-degree manslaughter.",
      "zh": "他对一级过失杀人罪认罪。",
+     "stage": "guilty",
      "src": {
       "label": "QNS",
       "url": "https://qns.com/2022/12/brooklyn-man-pleads-guilty-to-manslaughter-in-rock-attack-on-woman-in-corona/"
-     }
+     },
+     "court": "New York Supreme Court, Queens County",
+     "level": "state_trial"
     },
     {
      "date": "2022-03-01",
      "en": "Her husband spoke at a news conference with the family’s lawyers and Rep. Grace Meng; the case was being reinvestigated as a possible hate crime.",
      "zh": "她的丈夫与家属律师及联邦众议员孟昭文一起出席了新闻发布会；此案正作为可能的仇恨犯罪重新调查。",
+     "stage": "investigation",
      "src": {
       "label": "ABC7 NY",
       "url": "https://abc7ny.com/post/guiying-ma-hate-crime-investigation-queens/11611372/"
@@ -6505,8 +6983,13 @@ window.ASIAN_DATA = {
     ],
     "total": 16
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "已量刑",
+    "en": "Sentenced"
+   }
   },
   {
    "id": "2021-B02",
@@ -6536,24 +7019,31 @@ window.ASIAN_DATA = {
      "date": "2023-03-31",
      "en": "The man was sentenced to 22 years in prison, followed by five years of post-release supervision.",
      "zh": "该男子被判处 22 年监禁，刑满后接受五年社区监管。",
+     "stage": "sentence",
      "src": {
       "label": "CBS New York",
       "url": "https://www.cbsnews.com/newyork/news/jarrod-powell-sentenced-anti-asian-attack-yao-pan-ma"
-     }
+     },
+     "court": "New York Supreme Court, New York County",
+     "level": "state_trial"
     },
     {
      "date": "2023-01-12",
      "en": "He pleaded guilty to first-degree manslaughter as a hate crime.",
      "zh": "他以仇恨犯罪的名义对一级过失杀人罪认罪。",
+     "stage": "guilty",
      "src": {
       "label": "NBC News",
       "url": "https://www.nbcnews.com/news/rcna65653"
-     }
+     },
+     "court": "New York Supreme Court, New York County",
+     "level": "state_trial"
     },
     {
      "date": "2022-01-08",
      "en": "Police announced that Ma had died on December 31 and that the case was now a homicide.",
      "zh": "警方宣布 Ma 先生已于 12 月 31 日去世，案件转为他杀案。",
+     "stage": "police",
      "src": {
       "label": "AP, via WJLA",
       "url": "https://wjla.com/news/nation-world/chinese-immigrant-attacked-in-nyc-dies-months-later"
@@ -6686,8 +7176,13 @@ window.ASIAN_DATA = {
     ],
     "total": 14
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "已量刑",
+    "en": "Sentenced"
+   }
   },
   {
    "id": "2021-A06",
@@ -6717,6 +7212,7 @@ window.ASIAN_DATA = {
      "date": "2026-10-06",
      "en": "In the separate Fulton County case, the judge granted the defense another three months to prepare and set the next status hearing for January 5, 2027. The Cherokee County convictions are unchanged.",
      "zh": "在另行审理的 Fulton 县案件中，法官又给辩方约三个月准备时间，下一次状态听证定于 2027 年 1 月 5 日。Cherokee 县已有的定罪不受影响。",
+     "stage": "related",
      "src": {
       "label": "11Alive",
       "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
@@ -6726,6 +7222,7 @@ window.ASIAN_DATA = {
      "date": "2026-06-29",
      "en": "In the separate Fulton County case, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026.",
      "zh": "在 Fulton 县的另一宗案件中，法官没有给辩方额外的准备时间，并把下一次听证定在 2026 年 10 月 6 日。",
+     "stage": "related",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
@@ -6735,10 +7232,13 @@ window.ASIAN_DATA = {
      "date": "2021-07-27",
      "en": "The gunman pleaded guilty and was sentenced to four life terms without parole plus 35 years.",
      "zh": "枪手认罪，被判四个无假释终身监禁外加 35 年。",
+     "stage": "sentence",
      "src": {
       "label": "FOX 5 Atlanta",
       "url": "https://www.fox5atlanta.com/news/atlanta-area-spa-shooting-suspect-pleads-guilty-cherokee-county"
-     }
+     },
+     "court": "Superior Court of Cherokee County, Georgia",
+     "level": "state_trial"
     }
    ],
    "media": [
@@ -6890,7 +7390,12 @@ window.ASIAN_DATA = {
     "total": 17
    },
    "last_checked": "2026-12-16",
-   "archive": null
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "Cherokee 县案件已量刑",
+    "en": "Sentenced in the Cherokee County case"
+   }
   },
   {
    "id": "2021-A05",
@@ -6920,6 +7425,7 @@ window.ASIAN_DATA = {
      "date": "2026-10-06",
      "en": "In the separate Fulton County case, the judge granted the defense another three months to prepare and set the next status hearing for January 5, 2027. The Cherokee County convictions are unchanged.",
      "zh": "在另行审理的 Fulton 县案件中，法官又给辩方约三个月准备时间，下一次状态听证定于 2027 年 1 月 5 日。Cherokee 县已有的定罪不受影响。",
+     "stage": "related",
      "src": {
       "label": "11Alive",
       "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
@@ -6929,6 +7435,7 @@ window.ASIAN_DATA = {
      "date": "2026-06-29",
      "en": "In the separate Fulton County case, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026.",
      "zh": "在 Fulton 县的另一宗案件中，法官没有给辩方额外的准备时间，并把下一次听证定在 2026 年 10 月 6 日。",
+     "stage": "related",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
@@ -6938,10 +7445,13 @@ window.ASIAN_DATA = {
      "date": "2021-07-27",
      "en": "The gunman pleaded guilty and was sentenced to four life terms without parole plus 35 years.",
      "zh": "枪手认罪，被判四个无假释终身监禁外加 35 年。",
+     "stage": "sentence",
      "src": {
       "label": "FOX 5 Atlanta",
       "url": "https://www.fox5atlanta.com/news/atlanta-area-spa-shooting-suspect-pleads-guilty-cherokee-county"
-     }
+     },
+     "court": "Superior Court of Cherokee County, Georgia",
+     "level": "state_trial"
     }
    ],
    "media": [
@@ -7087,7 +7597,12 @@ window.ASIAN_DATA = {
     "total": 16
    },
    "last_checked": "2026-12-16",
-   "archive": null
+   "archive": null,
+   "caseStatus": "non-active",
+   "caseSummary": {
+    "zh": "Cherokee 县案件已量刑",
+    "en": "Sentenced in the Cherokee County case"
+   }
   },
   {
    "id": "2021-A04",
@@ -7117,78 +7632,104 @@ window.ASIAN_DATA = {
      "date": "2026-10-06",
      "en": "At the October 6 Fulton County status hearing, the judge granted the defense another three months to prepare. The next status hearing was set for January 5, 2027, at 10 a.m.; no trial date was announced.",
      "zh": "在 10 月 6 日的 Fulton 县状态听证会上，法官又给辩方约三个月准备时间。下一次状态听证定于 2027 年 1 月 5 日上午 10 点；尚未公布审判日期。",
+     "stage": "hearing",
+     "scheduled": "2027-01-05",
      "src": {
       "label": "11Alive",
       "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2026-06-29",
      "en": "At a status hearing in Fulton County, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026. No trial date is set.",
      "zh": "在 Fulton 县的状态听证会上，法官没有给辩方额外的准备时间，并把下一次听证定在 2026 年 10 月 6 日。尚未定下开庭日期。",
+     "stage": "hearing",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2026-05-28",
      "en": "A Fulton County judge halted further hearings because the defense had only one of the two death-penalty-qualified lawyers required for this case.",
      "zh": "Fulton 县法官暂停后续听证，因为辩方当时只有一名具备死刑案件资格的律师，未达到此案需要的两名律师。",
+     "stage": "delay",
      "src": {
       "label": "WSB-TV",
       "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2025-03-10",
      "en": "The judge ruled that statements made after the arrest and during the Cherokee County guilty plea could be used at the Fulton County trial, while leaving room for objections to specific passages.",
      "zh": "法官裁定，枪手被捕后的陈述及在 Cherokee 县认罪时的陈述可以用于 Fulton 县审判，但仍可对其中具体段落提出异议。",
+     "stage": "ruling",
      "src": {
       "label": "AP",
       "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2024-08-01",
      "en": "The defense filed a motion to exclude statements made to investigators after the arrest.",
      "zh": "辩方提交动议，请求排除枪手被捕后向调查人员作出的陈述。",
+     "stage": "motion",
      "src": {
       "label": "Fulton County Superior Court filing (via Courthouse News)",
       "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2024-03-16",
      "en": "Three years after the killings, WABE reported no trial date. It attributed delays in part to the pandemic court backlog and the judge's work on another long-running case.",
      "zh": "案发三年后，WABE 报道此案仍未定审判日期；部分拖延与疫情造成的法院积压，以及法官同时负责另一宗长期审判有关。",
+     "stage": "pretrial",
      "src": {
       "label": "WABE",
       "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2023-08-21",
      "en": "A Fulton County motions hearing addressed prosecutors' request to use statements made after the arrest as evidence.",
      "zh": "Fulton 县举行了动议听证，讨论检方要求将枪手被捕后所作陈述作为证据的请求。",
+     "stage": "hearing",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2022-10-06",
      "en": "The judge granted prosecutors' request to postpone a trial planned for October 17, 2022, moving its anticipated start to January 2023.",
      "zh": "法官同意检方请求，推迟原定于 2022 年 10 月 17 日开始的审判，当时预计改到 2023 年 1 月。",
+     "stage": "delay",
      "src": {
       "label": "WABE",
       "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2021-08-30",
      "en": "The Fulton County district attorney filed notice that she would seek hate-crime sentencing enhancements.",
      "zh": "Fulton 县地区检察官提交通知，表示将寻求仇恨犯罪量刑加重。",
+     "stage": "notice",
      "src": {
       "label": "CBS News",
       "url": "https://www.cbsnews.com/news/atlanta-area-spa-shootings-hate-crime-enhancements-fulton-county/"
@@ -7198,6 +7739,7 @@ window.ASIAN_DATA = {
      "date": "2021-07-27",
      "en": "The gunman pleaded guilty in Cherokee County to four other killings.",
      "zh": "枪手在 Cherokee 县就另外四起杀人案认罪。",
+     "stage": "related",
      "src": {
       "label": "FOX 5 Atlanta",
       "url": "https://www.fox5atlanta.com/news/atlanta-area-spa-shooting-suspect-pleads-guilty-cherokee-county"
@@ -7423,7 +7965,12 @@ window.ASIAN_DATA = {
     "total": 26
    },
    "last_checked": "2026-12-16",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "Fulton 县案件仍在审前阶段",
+    "en": "Fulton County case in pretrial proceedings"
+   }
   },
   {
    "id": "2021-A03",
@@ -7453,78 +8000,104 @@ window.ASIAN_DATA = {
      "date": "2026-10-06",
      "en": "At the October 6 Fulton County status hearing, the judge granted the defense another three months to prepare. The next status hearing was set for January 5, 2027, at 10 a.m.; no trial date was announced.",
      "zh": "在 10 月 6 日的 Fulton 县状态听证会上，法官又给辩方约三个月准备时间。下一次状态听证定于 2027 年 1 月 5 日上午 10 点；尚未公布审判日期。",
+     "stage": "hearing",
+     "scheduled": "2027-01-05",
      "src": {
       "label": "11Alive",
       "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2026-06-29",
      "en": "At a status hearing in Fulton County, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026. No trial date is set.",
      "zh": "在 Fulton 县的状态听证会上，法官没有给辩方额外的准备时间，并把下一次听证定在 2026 年 10 月 6 日。尚未定下开庭日期。",
+     "stage": "hearing",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2026-05-28",
      "en": "A Fulton County judge halted further hearings because the defense had only one of the two death-penalty-qualified lawyers required for this case.",
      "zh": "Fulton 县法官暂停后续听证，因为辩方当时只有一名具备死刑案件资格的律师，未达到此案需要的两名律师。",
+     "stage": "delay",
      "src": {
       "label": "WSB-TV",
       "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2025-03-10",
      "en": "The judge ruled that statements made after the arrest and during the Cherokee County guilty plea could be used at the Fulton County trial, while leaving room for objections to specific passages.",
      "zh": "法官裁定，枪手被捕后的陈述及在 Cherokee 县认罪时的陈述可以用于 Fulton 县审判，但仍可对其中具体段落提出异议。",
+     "stage": "ruling",
      "src": {
       "label": "AP",
       "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2024-08-01",
      "en": "The defense filed a motion to exclude statements made to investigators after the arrest.",
      "zh": "辩方提交动议，请求排除枪手被捕后向调查人员作出的陈述。",
+     "stage": "motion",
      "src": {
       "label": "Fulton County Superior Court filing (via Courthouse News)",
       "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2024-03-16",
      "en": "Three years after the killings, WABE reported no trial date. It attributed delays in part to the pandemic court backlog and the judge's work on another long-running case.",
      "zh": "案发三年后，WABE 报道此案仍未定审判日期；部分拖延与疫情造成的法院积压，以及法官同时负责另一宗长期审判有关。",
+     "stage": "pretrial",
      "src": {
       "label": "WABE",
       "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2023-08-21",
      "en": "A Fulton County motions hearing addressed prosecutors' request to use statements made after the arrest as evidence.",
      "zh": "Fulton 县举行了动议听证，讨论检方要求将枪手被捕后所作陈述作为证据的请求。",
+     "stage": "hearing",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2022-10-06",
      "en": "The judge granted prosecutors' request to postpone a trial planned for October 17, 2022, moving its anticipated start to January 2023.",
      "zh": "法官同意检方请求，推迟原定于 2022 年 10 月 17 日开始的审判，当时预计改到 2023 年 1 月。",
+     "stage": "delay",
      "src": {
       "label": "WABE",
       "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2021-08-30",
      "en": "The Fulton County district attorney filed notice that she would seek hate-crime sentencing enhancements.",
      "zh": "Fulton 县地区检察官提交通知，表示将寻求仇恨犯罪量刑加重。",
+     "stage": "notice",
      "src": {
       "label": "CBS News",
       "url": "https://www.cbsnews.com/news/atlanta-area-spa-shootings-hate-crime-enhancements-fulton-county/"
@@ -7534,6 +8107,7 @@ window.ASIAN_DATA = {
      "date": "2021-07-27",
      "en": "The gunman pleaded guilty in Cherokee County to four other killings.",
      "zh": "枪手在 Cherokee 县就另外四起杀人案认罪。",
+     "stage": "related",
      "src": {
       "label": "FOX 5 Atlanta",
       "url": "https://www.fox5atlanta.com/news/atlanta-area-spa-shooting-suspect-pleads-guilty-cherokee-county"
@@ -7774,7 +8348,12 @@ window.ASIAN_DATA = {
     "total": 26
    },
    "last_checked": "2026-12-16",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "Fulton 县案件仍在审前阶段",
+    "en": "Fulton County case in pretrial proceedings"
+   }
   },
   {
    "id": "2021-A02",
@@ -7804,78 +8383,104 @@ window.ASIAN_DATA = {
      "date": "2026-10-06",
      "en": "At the October 6 Fulton County status hearing, the judge granted the defense another three months to prepare. The next status hearing was set for January 5, 2027, at 10 a.m.; no trial date was announced.",
      "zh": "在 10 月 6 日的 Fulton 县状态听证会上，法官又给辩方约三个月准备时间。下一次状态听证定于 2027 年 1 月 5 日上午 10 点；尚未公布审判日期。",
+     "stage": "hearing",
+     "scheduled": "2027-01-05",
      "src": {
       "label": "11Alive",
       "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2026-06-29",
      "en": "At a status hearing in Fulton County, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026. No trial date is set.",
      "zh": "在 Fulton 县的状态听证会上，法官没有给辩方额外的准备时间，并把下一次听证定在 2026 年 10 月 6 日。尚未定下开庭日期。",
+     "stage": "hearing",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2026-05-28",
      "en": "A Fulton County judge halted further hearings because the defense had only one of the two death-penalty-qualified lawyers required for this case.",
      "zh": "Fulton 县法官暂停后续听证，因为辩方当时只有一名具备死刑案件资格的律师，未达到此案需要的两名律师。",
+     "stage": "delay",
      "src": {
       "label": "WSB-TV",
       "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2025-03-10",
      "en": "The judge ruled that statements made after the arrest and during the Cherokee County guilty plea could be used at the Fulton County trial, while leaving room for objections to specific passages.",
      "zh": "法官裁定，枪手被捕后的陈述及在 Cherokee 县认罪时的陈述可以用于 Fulton 县审判，但仍可对其中具体段落提出异议。",
+     "stage": "ruling",
      "src": {
       "label": "AP",
       "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2024-08-01",
      "en": "The defense filed a motion to exclude statements made to investigators after the arrest.",
      "zh": "辩方提交动议，请求排除枪手被捕后向调查人员作出的陈述。",
+     "stage": "motion",
      "src": {
       "label": "Fulton County Superior Court filing (via Courthouse News)",
       "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2024-03-16",
      "en": "Three years after the killings, WABE reported no trial date. It attributed delays in part to the pandemic court backlog and the judge's work on another long-running case.",
      "zh": "案发三年后，WABE 报道此案仍未定审判日期；部分拖延与疫情造成的法院积压，以及法官同时负责另一宗长期审判有关。",
+     "stage": "pretrial",
      "src": {
       "label": "WABE",
       "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2023-08-21",
      "en": "A Fulton County motions hearing addressed prosecutors' request to use statements made after the arrest as evidence.",
      "zh": "Fulton 县举行了动议听证，讨论检方要求将枪手被捕后所作陈述作为证据的请求。",
+     "stage": "hearing",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2022-10-06",
      "en": "The judge granted prosecutors' request to postpone a trial planned for October 17, 2022, moving its anticipated start to January 2023.",
      "zh": "法官同意检方请求，推迟原定于 2022 年 10 月 17 日开始的审判，当时预计改到 2023 年 1 月。",
+     "stage": "delay",
      "src": {
       "label": "WABE",
       "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2021-08-30",
      "en": "The Fulton County district attorney filed notice that she would seek hate-crime sentencing enhancements.",
      "zh": "Fulton 县地区检察官提交通知，表示将寻求仇恨犯罪量刑加重。",
+     "stage": "notice",
      "src": {
       "label": "CBS News",
       "url": "https://www.cbsnews.com/news/atlanta-area-spa-shootings-hate-crime-enhancements-fulton-county/"
@@ -7885,6 +8490,7 @@ window.ASIAN_DATA = {
      "date": "2021-07-27",
      "en": "The gunman pleaded guilty in Cherokee County to four other killings.",
      "zh": "枪手在 Cherokee 县就另外四起杀人案认罪。",
+     "stage": "related",
      "src": {
       "label": "FOX 5 Atlanta",
       "url": "https://www.fox5atlanta.com/news/atlanta-area-spa-shooting-suspect-pleads-guilty-cherokee-county"
@@ -8118,7 +8724,12 @@ window.ASIAN_DATA = {
     "total": 26
    },
    "last_checked": "2026-12-16",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "Fulton 县案件仍在审前阶段",
+    "en": "Fulton County case in pretrial proceedings"
+   }
   },
   {
    "id": "2021-A01",
@@ -8148,78 +8759,104 @@ window.ASIAN_DATA = {
      "date": "2026-10-06",
      "en": "At the October 6 Fulton County status hearing, the judge granted the defense another three months to prepare. The next status hearing was set for January 5, 2027, at 10 a.m.; no trial date was announced.",
      "zh": "在 10 月 6 日的 Fulton 县状态听证会上，法官又给辩方约三个月准备时间。下一次状态听证定于 2027 年 1 月 5 日上午 10 点；尚未公布审判日期。",
+     "stage": "hearing",
+     "scheduled": "2027-01-05",
      "src": {
       "label": "11Alive",
       "url": "https://www.11alive.com/article/news/crime/trials/atlanta-spa-shooter-death-penalty-case-status-hearing-update/85-90a1aa89-ee5f-474c-bb47-8c95c40318d8"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2026-06-29",
      "en": "At a status hearing in Fulton County, the judge declined to give the defense extra preparation time and set the next hearing for October 6, 2026. No trial date is set.",
      "zh": "在 Fulton 县的状态听证会上，法官没有给辩方额外的准备时间，并把下一次听证定在 2026 年 10 月 6 日。尚未定下开庭日期。",
+     "stage": "hearing",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2026/06/29/judge-get-update-atlanta-spa-shooting-case-fulton-da-seeks-death-penalty/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2026-05-28",
      "en": "A Fulton County judge halted further hearings because the defense had only one of the two death-penalty-qualified lawyers required for this case.",
      "zh": "Fulton 县法官暂停后续听证，因为辩方当时只有一名具备死刑案件资格的律师，未达到此案需要的两名律师。",
+     "stage": "delay",
      "src": {
       "label": "WSB-TV",
       "url": "https://www.wsbtv.com/news/local/judge-halts-proceedings-atlanta-spa-shooting-trial/65ENF33WFRHKPPZ2GA4LCI7ARI/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2025-03-10",
      "en": "The judge ruled that statements made after the arrest and during the Cherokee County guilty plea could be used at the Fulton County trial, while leaving room for objections to specific passages.",
      "zh": "法官裁定，枪手被捕后的陈述及在 Cherokee 县认罪时的陈述可以用于 Fulton 县审判，但仍可对其中具体段落提出异议。",
+     "stage": "ruling",
      "src": {
       "label": "AP",
       "url": "https://apnews.com/article/georgia-spa-shootings-robert-aaron-long-4d1f760a93617d5c92d78ddb812310cd"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2024-08-01",
      "en": "The defense filed a motion to exclude statements made to investigators after the arrest.",
      "zh": "辩方提交动议，请求排除枪手被捕后向调查人员作出的陈述。",
+     "stage": "motion",
      "src": {
       "label": "Fulton County Superior Court filing (via Courthouse News)",
       "url": "https://www.courthousenews.com/wp-content/uploads/2025/03/georgia-v-long-motion-supress-admissions-fulton-superior.pdf"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2024-03-16",
      "en": "Three years after the killings, WABE reported no trial date. It attributed delays in part to the pandemic court backlog and the judge's work on another long-running case.",
      "zh": "案发三年后，WABE 报道此案仍未定审判日期；部分拖延与疫情造成的法院积压，以及法官同时负责另一宗长期审判有关。",
+     "stage": "pretrial",
      "src": {
       "label": "WABE",
       "url": "https://www.wabe.org/death-penalty-trial-for-accused-atlanta-spa-shooter-in-limbo/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2023-08-21",
      "en": "A Fulton County motions hearing addressed prosecutors' request to use statements made after the arrest as evidence.",
      "zh": "Fulton 县举行了动议听证，讨论检方要求将枪手被捕后所作陈述作为证据的请求。",
+     "stage": "hearing",
      "src": {
       "label": "Atlanta News First",
       "url": "https://www.atlantanewsfirst.com/2023/08/21/prosecutors-seek-admit-atlanta-spa-shooters-alleged-confession/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2022-10-06",
      "en": "The judge granted prosecutors' request to postpone a trial planned for October 17, 2022, moving its anticipated start to January 2023.",
      "zh": "法官同意检方请求，推迟原定于 2022 年 10 月 17 日开始的审判，当时预计改到 2023 年 1 月。",
+     "stage": "delay",
      "src": {
       "label": "WABE",
       "url": "https://www.wabe.org/fulton-county-trial-for-atlanta-spa-shootings-delayed/"
-     }
+     },
+     "court": "Superior Court of Fulton County, Georgia",
+     "level": "state_trial"
     },
     {
      "date": "2021-08-30",
      "en": "The Fulton County district attorney filed notice that she would seek hate-crime sentencing enhancements.",
      "zh": "Fulton 县地区检察官提交通知，表示将寻求仇恨犯罪量刑加重。",
+     "stage": "notice",
      "src": {
       "label": "CBS News",
       "url": "https://www.cbsnews.com/news/atlanta-area-spa-shootings-hate-crime-enhancements-fulton-county/"
@@ -8229,6 +8866,7 @@ window.ASIAN_DATA = {
      "date": "2021-07-27",
      "en": "The gunman pleaded guilty in Cherokee County to four other killings.",
      "zh": "枪手在 Cherokee 县就另外四起杀人案认罪。",
+     "stage": "related",
      "src": {
       "label": "FOX 5 Atlanta",
       "url": "https://www.fox5atlanta.com/news/atlanta-area-spa-shooting-suspect-pleads-guilty-cherokee-county"
@@ -8462,7 +9100,12 @@ window.ASIAN_DATA = {
     "total": 26
    },
    "last_checked": "2026-12-16",
-   "archive": null
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "Fulton 县案件仍在审前阶段",
+    "en": "Fulton County case in pretrial proceedings"
+   }
   },
   {
    "id": "2021-B01",
@@ -8489,27 +9132,58 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2025-02-26",
+     "stage": "appeal",
+     "zh": "加州最高法院拒绝复审申请。",
+     "en": "The Supreme Court of California denied the petition for review.",
+     "src": {
+      "label": "Supreme Court of California · S288912",
+      "url": "https://supreme.courts.ca.gov/sites/default/files/supremecourt/default/documents/cr022625.pdf#page=2"
+     },
+     "court": "Supreme Court of California",
+     "level": "state_highest"
+    },
+    {
+     "date": "2024-12-10",
+     "stage": "appeal",
+     "zh": "上诉法院维持谋杀罪的定罪，将部分量刑和文书问题发回初审法院处理。",
+     "en": "The appellate court upheld the murder conviction and remanded the case to address sentencing issues and corrections to the record.",
+     "src": {
+      "label": "California Court of Appeal · A168887",
+      "url": "https://hallapproved.com/ca/cases/appeals/2024/10291324/"
+     },
+     "court": "California Court of Appeal, First District, Division Five",
+     "level": "state_appeals"
+    },
+    {
      "date": "2023-11-20",
      "en": "His daughters spoke at a hearing reported as the sentencing; one said she extended her forgiveness to the man convicted.",
      "zh": "据报道在量刑听证会上，他的女儿发言，其中一位说她原谅了被定罪的男子。",
+     "stage": "sentencing_hearing",
      "src": {
       "label": "The Daily Beast",
       "url": "https://www.thedailybeast.com/fatal-mugging-victim-pak-hos-family-asks-for-mercy-for-killer-teaunte-bailey"
-     }
+     },
+     "court": "Alameda County Superior Court",
+     "level": "state_trial"
     },
     {
      "date": "2023-08-17",
      "en": "A jury convicted the man charged on all counts, including felony murder and robbery.",
      "zh": "陪审团裁定被起诉的男子所有罪名成立，包括重罪谋杀和抢劫。",
+     "stage": "verdict",
      "src": {
       "label": "Alameda County District Attorney",
       "url": "https://da.alamedacountyca.gov/?p=2070"
-     }
+     },
+     "court": "Alameda County Superior Court",
+     "level": "state_trial"
     },
     {
      "date": "2021-03-11",
      "en": "He died two days after the attack; the district attorney said it would charge a suspect with special-circumstance murder.",
      "zh": "他在被袭击两天后去世；地区检察官表示将以特殊情节谋杀罪起诉一名嫌疑人。",
+     "stage": "statement",
      "src": {
       "label": "KTVU",
       "url": "https://ktvu.com/news/elderly-man-attacked-in-oakland-robbery-dies-suspect-charged-with-murder"
@@ -8641,8 +9315,13 @@ window.ASIAN_DATA = {
     ],
     "total": 14
    },
-   "last_checked": "2026-12-11",
-   "archive": null
+   "last_checked": "2026-12-15",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "州最高法院拒绝复审申请",
+    "en": "State supreme court denied review"
+   }
   }
  ],
  "overall": {

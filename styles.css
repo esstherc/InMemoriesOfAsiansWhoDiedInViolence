@@ -196,6 +196,28 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .updates time, .links time { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; padding-top: 0.1rem; }
 .updates p { margin: 0 0 0.25rem; }
 .updates .src { font-size: 0.875rem; }
+.case-summary { margin: 1.5rem 0; padding: .1rem 0 .1rem 1.25rem; border-left: 1px solid var(--candle); }
+.case-asof, .case-detail { display: block; color: var(--muted); font-size: .9rem; line-height: 1.6; }
+.case-summary strong { display: block; margin: .25rem 0; color: #fff1d6; font: 400 1.5rem/1.4 var(--serif); }
+.case-line li, .case-line li:last-child {
+  position: relative; padding: .95rem 0 .95rem 1.65rem; border: 0; overflow-wrap: anywhere;
+}
+.case-line li:not(:last-child)::before {
+  content: ""; position: absolute; top: 1.7rem; bottom: -1.7rem; left: .4rem;
+  width: 1px; background: var(--line);
+}
+.case-line li::after {
+  content: ""; position: absolute; top: 1.7rem; left: .4rem; transform: translate(-50%,-50%);
+  width: .48rem; height: .48rem; background: var(--candle); border-radius: 50%;
+}
+.case-line li.context::after { background: var(--bg); border: 1px solid var(--muted); }
+.case-line li.current::after { width: .76rem; height: .76rem; box-shadow: 0 0 .9rem .12rem rgba(255,184,104,.46); }
+.case-date { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; font-size: .92rem; }
+.case-line .current .case-date span { color: var(--candle); }
+.case-line .context .case-date span, .case-line .incident { color: var(--muted); }
+@media (max-width: 34rem) {
+  .case-date { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: .2rem .75rem; margin-bottom: .35rem; }
+}
 .links .outlet { display: block; color: var(--muted); font-size: 0.875rem; }
 .links a { overflow-wrap: anywhere; }
 @media (max-width: 34rem) { .updates li, .links li { grid-template-columns: 1fr; gap: 0.15rem; } }

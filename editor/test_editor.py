@@ -85,6 +85,57 @@ class EditorTests(unittest.TestCase):
         self.assertEqual(before['headlines'], after['headlines'])
         self.assertTrue(any(p['place']==first['place'] and p['id'] in after['geo']['dots'] for p in after['people']))
 
+    def test_case_summary(self):
+        p = next(p for p in self.state['people'] if len(p['updates']) >= 2)
+        form = self.form(p)
+        a, b = form['person']['updates'][:2]
+        form['person']['caseSummary'] = dict(zh='正在审理', en='')
+        a.update(stage='hearing', court='Test Court', level='state_trial')
+        b['status'] = 'charges'
+        with self.assertRaises(ValueError):
+            editor.prepare(form)
+        del b['status']
+        a['scheduled'] = '2000-01-01'
+        with self.assertRaises(ValueError):
+            editor.prepare(form)
+        a['scheduled'] = '2099-01-01'
+        form['person']['updates'].reverse()
+        raw, changes, _ = editor.prepare(form)
+        self.assertEqual(list(changes), [editor.DATA])
+        editor.commit(raw, changes)
+        saved = next(v for v in editor.snapshot()[3]['people'] if v['id'] == p['id'])
+        self.assertEqual(saved['updates'][-1], a)
+
+    def test_custom_timeline_and_tracking(self):
+        form = self.form(self.state['people'][0])
+        p = form['person']
+        p['caseSummary'] = dict(zh='等待复核', en='Awaiting review')
+        u = p['updates'][0]
+        u['stage'] = dict(zh='复核', en='', kind='case')
+        with self.assertRaises(ValueError):
+            editor.prepare(form)
+        u['stage']['en'] = 'Review'
+        p['caseStatus'] = 'invalid'
+        with self.assertRaises(ValueError):
+            editor.prepare(form)
+        p['caseStatus'] = 'non-active'
+        raw, changes, _ = editor.prepare(form)
+        editor.commit(raw, changes)
+        self.assertEqual(editor.snapshot()[3]['people'][0], p)
+
+    def test_stage_kind(self):
+        form = self.form(self.state['people'][0])
+        u = form['person']['updates'][0]
+        u['stage'] = dict(zh='纪念', en='Tribute')
+        for kind in (None, 'other'):
+            u['stage']['kind'] = kind
+            with self.assertRaises(ValueError):
+                editor.prepare(form)
+        u['stage']['kind'] = 'context'
+        raw, changes, _ = editor.prepare(form)
+        editor.commit(raw, changes)
+        self.assertEqual(editor.snapshot()[3]['people'][0]['updates'][0], u)
+
     def test_rejected(self):
         for values in [dict(original=None), dict(parts={'zh':['missing!!!'], 'en':[]}), dict(point=[-1,10])]:
             form = self.form(self.state['people'][0])

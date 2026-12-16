@@ -35,7 +35,7 @@ function select(id){
   const year = Number(today.slice(0,4));
   const person = id ? structuredClone(state.people.find(p=>p.id===id)) : {
     id:nextId(year), sex:"", name:"", age:"", age_zh:null, heritage:"", year, place:"",
-    incident:"", died:"", how:pair(), life:pair(), what:pair(), updates:[], media:[],
+    incident:"", died:"", how:pair(), life:pair(), what:pair(), caseStatus:"active", caseSummary:pair(), updates:[], media:[],
     photo:null, photos:[], ready:true, last_checked:today, archive:null
   };
   form = {person,original:id||null,revision:state.revision,base:profileVersion(id),generated:state.generated,
@@ -107,6 +107,30 @@ function actions(i,n){
 }
 const kinds = () => [["local_news",t("其他地方媒体","Other local news")],["local_tv",t("地方电视台","Local TV")],["national",t("全国性媒体","National")],["community",t("亚裔社群媒体","Asian community media")],["official",t("官方","Official")],["aggregator",t("聚合平台","Aggregator")],["other",t("其他","Other")]];
 const collection=(index=tab)=>["","","updates","media","photos"][index];
+function caseOptions(key, empty){
+  return [["",empty],...Object.entries(window.CaseLabels[key]).map(([code,labels])=>[code,t(...labels)])];
+}
+const mainStages="incident investigation arrest charges arraignment pretrial trial guilty verdict sentence appeal retrial closure".split(" ");
+function stageChoice(i){
+  const path="person.updates."+i+".stage", value=get(path), custom=value && typeof value==="object";
+  const labels=window.CaseLabels.stage;
+  const title=t("时间线类别","Timeline category"), empty=t("未分类","Unclassified");
+  const options=codes=>codes.map(c=>'<option value="'+c+'"'+(value===c?' selected':'')+'>'+esc(t(...labels[c]))+'</option>').join("");
+  const codes=mainStages.concat(Object.keys(labels).filter(c=>!mainStages.includes(c)));
+  const group=(kind,name)=>'<optgroup label="'+name+'">'+options(codes.filter(c=>labels[c][2]===kind))+'</optgroup>';
+  const kindField=field(path+".kind",t("所属分类","Category"),[
+    ["",t("请选择","Choose a category")],["case",t("案件进展","Case development")],["context",t("其他动态","Other update")]
+  ]);
+  return '<div data-choice><label>'+title+'<select data-path="'+path+'"><option value="">'+empty+'</option>'+
+    '<option value="__custom"'+(custom?' selected':'')+'>'+t("手动填写…","Custom…")+'</option>'+
+    group("case",t("案件进展","Case developments"))+group("context",t("其他动态","Other updates"))+
+    '</select></label>'+(custom?kindField+field(path+".zh","中文")+field(path+".en","English"):"")+'</div>';
+}
+function updateTitle(v,i){
+  const stage=window.CaseLabels.stage[v.stage];
+  return (i+1)+" · "+(v.date||"—")+" · "+
+    (stage?t(...stage)+" · ":v.stage?.[lang]?v.stage[lang]+" · ":"")+(v[lang]||v.src.label);
+}
 function records(){
   const media=tab===3, key=collection(), items=form.person[key];
   let html=btn("insert",media?t("＋ 添加报道","＋ Add report"):t("＋ 添加进展","＋ Add update"));
@@ -114,6 +138,11 @@ function records(){
     btn("oldest",t("最早在前","Oldest first"))+'</div>';
   if(media) html+=hint(t("折叠标题按网址生效，共用该链接的人物页也会同步。报道分类决定统计。","Headline folding applies to every profile sharing that URL. Outlet kind determines statistics."))+
     '<datalist id="outlets">'+[...new Set(state.people.flatMap(p=>p.media.map(m=>m.outlet)))].sort().map(s=>'<option value="'+esc(s)+'">').join("")+'</datalist>';
+  if(!media) html=grid(field("person.caseStatus",t("案件追踪状态","Case tracking status"),[
+    ["active",t("持续追踪","Active")],["non-active",t("暂停追踪","Non-active")]
+  ],true)+field("person.caseSummary.zh",t("案件摘要 · 中文","Case summary · Chinese"),"area")+
+    field("person.caseSummary.en",t("案件摘要 · 英文","Case summary · English"),"area"))+
+    hint(t("摘要留空时，该语言显示最近一条案件进展的类别。追踪状态仅供编辑使用，不改变 Agent 搜索频率。","Leave either language blank to show the latest case category in that language. Tracking status does not affect Agent searches."))+html;
   return html+items.map((v,i)=>{
     const path="person."+key+"."+i+".";
     const f=(k,...args)=>field(path+k,...args);
@@ -124,8 +153,11 @@ function records(){
       '<label class="wide"><input data-fold="'+i+'" type="checkbox" '+(form.fold.includes(v.url)?"checked":"")+'> '+t("默认折叠此标题","Fold headline by default")+'</label>'+
       f("type",t("人物页筛选标签（选填）","Profile filter (optional)"),[["",t("不设置","None")],...["news","legal","community","politics","statements","tv","victim"].map((v,i)=>[v,t(["新闻","司法","社群","政治","声明","电视","人物"][i],v)])])+
       f("hl",t("重点报道","Highlight"),"checkbox")+f("us",t("美国来源","US source"),"checkbox");
-    else fields+=f("src.label",t("来源名称","Source"))+f("src.url",t("来源链接","Source URL"),"url",true)+f("zh","中文","area")+f("en","English","area");
-    return '<details><summary>'+esc((i+1)+" · "+(v.date||"—")+" · "+(media?v.outlet+" · "+v.title:(v[lang]||v.src.label)))+'</summary>'+grid(fields+actions(i,items.length))+'</details>';
+    else fields+=stageChoice(i)+
+      f("scheduled",t("预定出庭或听证（选填）","Scheduled court date (optional)"),"date")+
+      f("court",t("法院正式名称","Court name"))+f("level",t("法院级别","Court level"),caseOptions("level",t("未确认","Unconfirmed")))+
+      f("src.label",t("来源名称","Source"))+f("src.url",t("来源链接","Source URL"),"url",true)+f("zh","中文","area")+f("en","English","area");
+    return '<details><summary>'+esc(media?(i+1)+" · "+(v.date||"—")+" · "+v.outlet+" · "+v.title:updateTitle(v,i))+'</summary>'+grid(fields+actions(i,items.length))+'</details>';
   }).join("");
 }
 function photos(){
@@ -179,6 +211,7 @@ $("#panel").oninput=e=>{
     if(el.checked)form.fold.push(url);
   }else if(path){
     if(path.startsWith("person.archive.")&&!form.person.archive)form.person.archive=pair();
+    if(path.startsWith("person.caseSummary."))form.person.caseSummary??=pair();
     const keys=path.split("."),key=keys.pop(),obj=get(keys.join("."));
     let value=el.type==="checkbox"?el.checked:el.type==="number"?Number(el.value):el.value;
     if(path.endsWith(".url")&&form.fold.includes(obj.url)&&path.startsWith("person.media.")){
@@ -191,14 +224,23 @@ $("#panel").oninput=e=>{
     if(path==="person.age_zh"&&!value)value=null;
     if(path==="person.age"&&/^\d+$/.test(value))value=Number(value);
     if(key==="date"&&path.startsWith("person.media.")&&!value)value=null;
-    if((key==="type"||key==="lang")&&!value)delete obj[key];
+    const choice=key==="stage";
+    if(choice&&value==="__custom"){
+      const preset=window.CaseLabels[key][obj[key]];
+      value={zh:preset?.[0]||"",en:preset?.[1]||"",kind:""};
+    }
+    if(["type","lang","stage","scheduled","court","level"].includes(key)&&!value)delete obj[key];
     else obj[key]=value;
     if(["person.name","person.place","person.id","person.year"].includes(path))title();
     if(path==="person.place")form.point=null;
     const summary=el.closest("details")?.querySelector("summary");
     if(summary){
       const i=Number(path.split(".")[2]),v=form.person[collection()][i];
-      summary.textContent=(i+1)+" · "+(v.date||"—")+" · "+(tab===3?v.outlet+" · "+v.title:v[lang]||v.src.label);
+      summary.textContent=tab===3?(i+1)+" · "+(v.date||"—")+" · "+v.outlet+" · "+v.title:updateTitle(v,i);
+    }
+    if(choice){
+      const i=Number(keys[2]);
+      el.closest("[data-choice]").outerHTML=stageChoice(i);
     }
   }else return;
   changed();

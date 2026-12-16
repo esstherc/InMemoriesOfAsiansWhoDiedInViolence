@@ -240,6 +240,56 @@
     return { title: "Asian Lives Lost to Violence", html: html, h1: true, home: true };
   }
 
+  function caseTimeline(p, lang) {
+    const zh = lang === "zh", labels = window.CaseLabels;
+    const label = (group, code) => code && typeof code === "object"
+      ? code[lang] || "" : labels[group][code]?.[zh ? 0 : 1] || "";
+    const date = iso => esc(fmtDate(iso, lang, "long"));
+    const updates = p.updates;
+    const isCase = stage => (typeof stage === "string" ? labels.stage[stage]?.[2] : stage?.kind) === "case";
+    const current = updates.reduce((latest, u) => {
+      if (!u.date || !isCase(u.stage) || !label("stage", u.stage).trim()) return latest;
+      return !latest || u.date > latest.date ? u : latest;
+    }, null);
+    const manual = p.caseSummary?.[lang]?.trim();
+    function details(u) {
+      const court = [u.court, label("level", u.level)].filter(Boolean).join(" · ");
+      let text = court ? '<span class="case-detail">' + esc(court) + '</span>' : "";
+      if (u.scheduled) {
+        const past = u.scheduled < new Date().toLocaleDateString("sv-SE");
+        const prefix = past ? (zh ? "原定出庭或听证日期（待核实）" : "Previously scheduled date (unconfirmed)") :
+          (zh ? "下次出庭或听证（暂定）" : "Next court date (scheduled)");
+        text += '<span class="case-detail">' + prefix + ' · ' + date(u.scheduled) + '</span>';
+      }
+      return text;
+    }
+    let summary = "";
+    if (manual) {
+      summary = '<div class="case-summary"><span class="case-asof">' +
+        (zh ? "案件摘要" : "Case summary") + '</span><strong>' + esc(manual) + '</strong></div>';
+    } else if (current) {
+      summary = '<div class="case-summary"><span class="case-asof">' +
+        (zh ? "据 " + date(current.date) + " 的记录" : "Case update · " + date(current.date)) +
+        '</span><strong>' + esc(label("stage", current.stage)) + '</strong>' + details(current) + '</div>';
+    }
+    const rows = updates.map(u => {
+      const stage = label("stage", u.stage);
+      const cls = u === current ? "current" : !isCase(u.stage) ? "context" : "";
+      return '<li class="' + cls + '"><div class="case-date"><time datetime="' + esc(u.date) + '">' +
+        date(u.date) + '</time>' + (stage ? '<span>' + esc(stage) + '</span>' : "") +
+        '</div><div><p>' + esc(u[lang]) + '</p>' + (u === current && !manual ? "" : details(u)) +
+        '<span class="src">' + ext(u.src.url, u.src.label) + '</span></div></li>';
+    });
+    if (rows.length && p.incident && !updates.some(u => u.stage === "incident" && u.date === p.incident)) {
+      const start = '<li class="incident"><div class="case-date"><time datetime="' + esc(p.incident) +
+        '">' + date(p.incident) + '</time><span>' + (zh ? "事发" : "Incident") +
+        '</span></div><div>' + esc(p.place) + '</div></li>';
+      if (updates[0].date < updates[updates.length - 1].date) rows.unshift(start);
+      else rows.push(start);
+    }
+    return summary + '<ol class="updates case-line">' + rows.join("") + '</ol>';
+  }
+
   function person(lang, id) {
     var t = T[lang], p = D.people.filter(function (x) { return x.id === id; })[0];
     if (!p) return { title: "In Memory", html: '<h1>' + esc(t.notFound) + '</h1><p><a href="#/' + lang + '/">' + esc(t.goHome) + '</a></p>', h1: true };
@@ -252,11 +302,8 @@
     html += '<section class="section" aria-labelledby="s-what"><h2 id="s-what">' + esc(t.what) + '</h2>' + window.ReadingChoice.what(p, lang, esc) + '</section>';
 
     html += '<section class="section" aria-labelledby="s-upd"><h2 id="s-upd">' + esc(t.updates) + '</h2>' +
-      '<p class="section-note">' + esc(t.checked) + " " + esc(fmtDate(p.last_checked, lang, "long")) + '</p><ol class="updates">';
-    p.updates.forEach(function (u) {
-      html += '<li><time datetime="' + esc(u.date) + '">' + esc(fmtDate(u.date, lang, "long")) + '</time><div><p>' + esc(u[lang]) + '</p><span class="src">' + ext(u.src.url, u.src.label) + '</span></div></li>';
-    });
-    html += "</ol></section>";
+      '<p class="section-note">' + esc(t.checked) + " " + esc(fmtDate(p.last_checked, lang, "long")) + '</p>' +
+      caseTimeline(p, lang) + '</section>';
 
     var tl = p.tally, filt = p.media.some(function (m) { return m.type; });
     function mediaItem(m) {

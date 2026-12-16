@@ -19,6 +19,8 @@ ROOT = HERE.parent
 DATA, MAP, CHOICE, CONFIG = FILES = (
     'data.js', 'map.js', 'reading-choice/reading-choice.js', 'research-agent/config.json')
 PREFIX = 'window.ASIAN_DATA = '
+LABELS = 'case-timeline/labels.js'
+OPTIONS = json.loads((ROOT / LABELS).read_text(encoding='utf8').removeprefix('window.CaseLabels = ').strip().removesuffix(';'))
 LOCK = threading.Lock()
 TOKEN = secrets.token_urlsafe(24)
 PREVIEWS = {}
@@ -125,7 +127,36 @@ def validate(form, state):
                 t('检查报道的标题、媒体、分类、链接和日期 #', 'Check title, outlet, kind, URL and date for report #') + str(i))
         require(m['url'] not in seen, t('本人物的报道链接重复 #', 'Duplicate report URL #') + str(i))
         seen.add(m['url'])
+    require(p.setdefault('caseStatus', 'active') in ('active', 'non-active'),
+            t('案件追踪状态无效', 'Invalid case tracking status'))
+    summary = p.setdefault('caseSummary', {'zh':'', 'en':''})
+    require(isinstance(summary, dict) and set(summary) == {'zh','en'} and
+            all(isinstance(value, str) for value in summary.values()),
+            t('案件摘要格式无效', 'Invalid case summary'))
     for i, u in enumerate(p['updates'], 1):
+        u.pop('updateKind', None)
+        require('status' not in u, t('请将旧摘要移至案件摘要栏', 'Move the old summary to the case summary fields'))
+        for field in OPTIONS:
+            value = u.get(field)
+            if field == 'stage' and isinstance(value, dict):
+                require(value.get('kind') in ('case', 'context'),
+                        t('请选择自定义类别的所属分类 #', 'Choose a category for the custom stage #') + str(i))
+                require(set(value) == {'zh', 'en', 'kind'} and all(isinstance(value[k], str) and value[k].strip() for k in ('zh','en')),
+                        t('自定义类别请同时填写中英文 #', 'Enter both languages for a custom category #') + str(i))
+            else:
+                require(value is None or (isinstance(value, str) and value in OPTIONS[field]),
+                        t('时间线选项无效 #', 'Invalid timeline field #') + str(i))
+        if not u.get('stage'):
+            warnings.append(t('进展未分类 #', 'Unclassified update #') + str(i))
+        if u.get('scheduled'):
+            require(valid(u['scheduled']) and u['scheduled'] >= u['date'],
+                    t('预定日期无效或早于记录 #', 'Invalid scheduled date or before record #') + str(i))
+            if u['scheduled'] < date.today().isoformat():
+                warnings.append(t('预定日期已过，请查证结果 #', 'Scheduled date passed. Check outcome #') + str(i))
+        if u.get('level') and not u.get('court', '').strip():
+            warnings.append(t('请核对法院名称 #', 'Check court name #') + str(i))
+        if u.get('stage') == 'closure':
+            warnings.append(t('确认所有相关程序均已结束后才可标为结案', 'Verify all relevant proceedings before marking a case closed'))
         require(valid(u['date'], True) and u['src']['label'].strip() and url(u['src']['url']) and
                 (u['en'].strip() or u['zh'].strip()), t('检查进展及其来源 #', 'Check update and source #') + str(i))
         if not u['en'].strip() or not u['zh'].strip():
@@ -345,6 +376,8 @@ class Handler(BaseHTTPRequestHandler):
             if path == 'state':
                 with LOCK:
                     return self.reply(snapshot()[3])
+            if path == LABELS:
+                return self.reply(local(LABELS).read_bytes(), 'text/javascript')
             if path.startswith('preview/'):
                 _, token, name = path.split('/', 2)
                 files = PREVIEWS[token]
@@ -354,7 +387,7 @@ class Handler(BaseHTTPRequestHandler):
                                   m[0] if re.match(r'<script src="[a-z/-]+\.js">', m[0]) else '', html, flags=re.S)
                     html = re.sub(r'<link[^>]*href="https?://[^>]*>', '', html)
                     return self.reply(html.encode(), 'text/html; charset=utf-8')
-                require(name in FILES[:3] or name in ('app.js', 'styles.css', 'favicon.svg', 'icon-180.png')
+                require(name in FILES[:3] or name in (LABELS, 'app.js', 'styles.css', 'favicon.svg', 'icon-180.png')
                         or re.fullmatch(r'(coverage|reading-choice|on-this-month)/[\w-]+\.(css|js)', name)
                         or re.fullmatch(r'helvetica-neue-5/[\w.-]+\.otf', name)
                         or name.startswith('photos/'), 'Asset')
