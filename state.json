@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "seen": {
+    "bca213157b5169684a853cf1290b70f1a22e37aae1a2623b08229560fd7ec077": {
+      "case_id": "2021-A06",
+      "event_date": "2026-01-12",
+      "event_key": "fulton-suppression-motions-denied-2026-01-12",
+      "summary": "在另行审理的 Fulton 县案件中，据当地媒体报道，法官 Ural Glanville 于 2026-01-12 的动议听证会上驳回了辩方排除搜查所得证据的请求，次日的听证会上又驳回了排除社交媒体账号、车辆和购枪记录证据的动议。该案是死刑案，检方依据佐治亚州仇恨犯罪法寻求死刑；被告在 Fulton 县案中作无罪答辩。Feng 本人的 Cherokee 县案件已于 2021 年认罪判刑，不受影响。此事不在现有 known_updates 中，属先前遗漏的相关程序进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "3ecd69ee346ff4c674205408bd41983b80ab01413c674bd78032b43ee2be9037": {
+      "case_id": "2021-A06",
+      "event_date": "",
+      "event_key": "fulton-second-defense-attorney-added-2026",
+      "summary": "据 FOX 5 Atlanta、CBS Atlanta 和 Yahoo 转载的报道，Fulton 县法官 Glanville 曾说，辩方只有一名具备死刑案资格的律师，案件无法推进。后来第二名合格律师加入，案件得以继续。检方继续寻求死刑。这些文章在 2026-06-29 听证之前发布，不在现有 known_updates 中。具体听证日期从摘要中无法确定，因此 event_date 留空。",
+      "signature": "84ef0528bfd22b858d4c2fa7bc73e776d3c4efc3cc49b416318c3631737b41bf",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "bb166de1dc129c661018d5f6bfa5c5f3630da44cc0a455d35418a47ce049bb39": {
+      "case_id": "2022-B02",
+      "event_date": "2023-05-12",
+      "event_key": "family-civil-suit-nypd-filed-2023-05-12",
+      "summary": "据 NBC News 和 CNN 报道，Lee 的姨母（遗产管理人）于 2023-05-12 在纽约郡最高法院对 NYPD 成员和纽约市提起诉讼，指称警方响应迟缓、拖延提供医疗救助，导致她死亡。诉讼称警察约一小时二十分钟后才进入公寓。诉状要求陪审团审判以及惩罚性和补偿性赔偿。这是民事诉讼，诉状内容只是原告的指称，不是法院认定。CNN 2024-06 的报道在认罪之后提到该诉讼仍在进行；搜索未找到诉讼的最新状态。此条不在现有 known_updates 中。",
+      "signature": "fb8076dd6dbfc4265852c3adc8ff5e18b761f4fd386fe599574fd9097b2e7344",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "20413290378855eb7d95c05dbaae613285c97fd0160c8ed1cbbf0314dc6da3dd": {
+      "case_id": "2022-B02",
+      "event_date": "",
+      "event_key": "friend-remembrance-substack-2026",
+      "summary": "一篇个人 Substack 文章（作者署名 Jieun）近期发布，是朋友的悼念文，提到家属已起诉州和 NYPD，并希望把一处无家可归者收容所以她的名字命名。该文章是个人博客，没有新的法律事实，其中关于家属诉求的说法只能证明作者这样写，不能证明属实。",
+      "signature": "b8921f130e7f5b4bd59dab08430d8c1e07f876c4f72344e45631bd19fa8ff9f7",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "4a7102f2e7eb2f5757cc542dab62a15b6e6fb1d8d3a63b407d28df7e8969db62": {
+      "case_id": "2023-C01",
+      "event_date": "2026-12-04",
+      "event_key": "texas-supreme-court-dismissal-mall-owner-suit-2026-12-04",
+      "summary": "得州最高法院于2026-12-04裁定，Allen Premium Outlets 的所有者和运营方对2023年5月6日的枪击案不负法律保护义务，指令下级法院驳回原告对这些被告的全部索赔。报道称该裁定不妨碍原告对其他被告提起的诉讼。多篇报道的搜索摘要称，Kyu Song Cho 与 Cindy Cho、James Cho 是这起诉讼所代表的遇难者；这一点未打开原页面核实。这是民事财产责任判决，不涉及对枪手的刑事责任，也未认定动机。裁定发生在本期窗口（2026-12-09起）之前。",
+      "signature": "4a30ab9d8a6c4bbe31aa40bd954c1d16a9773e16d15ea27e212e766ea45ca7fb",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "527153a6a214106b4f3ca6f17f17d83197a1d198bcb6d9f53cc6032adc40f12f": {
+      "case_id": "2023-C02",
+      "event_date": "2026-12-04",
+      "event_key": "texas-supreme-court-dismissal-mall-owner-suit-2026-12-04",
+      "summary": "得州最高法院于2026-12-04裁定，Allen Premium Outlets 的所有者和运营方对2023年5月6日的枪击案不负法律保护义务，指令下级法院驳回对这些被告的全部索赔；该裁定不妨碍其他诉讼。搜索摘要称 Cindy Cho（报道中写作 Cindy Shinyoung Cho）是诉讼所代表的遇难者之一，未打开原页面核实。该裁定是民事判决，不涉及动机认定。裁定发生在本期窗口之前。",
+      "signature": "0d370dbb3a6b54cee545b9dc43cbddb12c9e791d496c30d99ec626801f1961c1",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "54aa71886eca460080892c25dec00a14bce3b119d6f5537acf28b84c7443bde5": {
+      "case_id": "2023-C03",
+      "event_date": "2026-12-04",
+      "event_key": "texas-supreme-court-dismissal-mall-owner-suit-2026-12-04",
+      "summary": "得州最高法院于2026-12-04裁定，Allen Premium Outlets 的所有者和运营方对2023年5月6日的枪击案不负法律保护义务，指令下级法院驳回对这些被告的全部索赔；该裁定不妨碍其他诉讼。搜索摘要称3岁的 James Cho 是诉讼所代表的遇难者之一，未打开原页面核实。该裁定是民事判决，不涉及动机认定。裁定发生在本期窗口之前。",
+      "signature": "3642318c0455974a76b2f571891eddc984a1a01db6d3a97b2fbcd18fa7b38ef4",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "0f41cec23ffca5f294a1ace322d28d1ce7d48a0e8d93e74af91b197bf6377cab": {
+      "case_id": "lead-6053663c2c805469",
+      "event_date": "2026-12-14",
+      "event_key": "subway-beating-death-adult-court-2026-12-14",
+      "summary": "这位 42 岁的中国籍厨师于 2026-11-25 在布鲁克林地铁站台被三名未成年人殴打，2026-12-04 在医院去世。据 AP/PBS，法官于 2026-12-14 裁定 17 岁被告按成年人受审。Fox News 称一名被告当天作无罪答辩，案件留在成人法庭。NBC 报道，纽约市长称目前没有证据表明这是仇恨犯罪。此为研究草稿，不是已核实的仇恨犯罪结论。",
+      "signature": "3e353424ab44c9e0afd90c96ada5ef6e1d42f7b5bcce5ab22f7219e51bb50e55",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "bbd02c604360c9a89e0d39d006259f96a7f7175e0adf8d2f0992a1c99e0a640f": {
+      "case_id": "lead-0c1ac343071eaaf1",
+      "event_date": "2026-12-09",
+      "event_key": "indictment-first-degree-murder-2026-12-09",
+      "summary": "曼哈顿地区检察官办公室于 2026-12-09 宣布，大陪审团以升级后的罪名起诉一名 25 岁男子，指控他于 2026-11-20 下午闯入 62 岁的 Jin Yu 在 Catherine 街的住所，将其勒毙并性侵。官方新闻稿称，另有一名 66 岁友人在冲突中受伤，已出院。Gothamist 称该男子无家可归，被羁押不得保释。Jin Yu 的家人另发起了募款。指控尚未经审判证实。",
+      "signature": "2cf0f7dc164791334d4f97b8da67c4943d2a96d72f18a6dd234852896c638113",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "c7b4a26b1dd3f8272a6c0ca3bb38ba46e24b4b9b03bc73ef7f395b4cd19cddd6": {
+      "case_id": "2024-007",
+      "event_date": "2025-03-26",
+      "event_key": "second-defendant-indictment-arraignment-2025-03-26",
+      "summary": "这是 known_updates 中尚未记录的庭审进展。Gothamist 报道，在 2025-03-26，在南卡罗来纳州被捕的 19 岁被告在曼哈顿最高法院就起诉书（谋杀、抢劫、入室盗窃、持械）受审讯，作无罪答辩。法官 Curtis Farber 以其涉嫌潜逃为由拒绝保释，并将下次开庭定在 7 月（当年的 7 月，我没有找到该庭期结果）。这是被告的无罪抗辩，不是定罪。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "8aa1f5cdd5bb85e17c279eb9082f37cf8d5dd773db007bb21a8f3373df6c2945": {
+      "case_id": "2024-007",
+      "event_date": "2026-12-14",
+      "event_key": "memorial-poster-jacky-liang-protest-2026-12-14",
+      "summary": "Fox News 在关于 Jacky Liang 抗议活动的报道中提到，抗议者展示的海报纪念 Ying Zhu Liu，她于 2024-09-09 在保护丈夫时被枪杀。这不是案件的新进展，只是社区纪念类的覆盖报道。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "ec8e3eac17407df47cea3b552205712a9aa5212fe79565b9dd54b733f2f68e1e": {
+      "case_id": "2024-009",
+      "event_date": "2026-10-02",
+      "event_key": "name-spelling-chun-ki-kim",
+      "summary": "AJC 在 2026-10 的民事诉讼报道中说明，此前媒体写作 Chun-ki Kim，但家属律师和民事诉状写作 Chun Ki Kim。这是姓名拼写更正，案件事实没有新进展。目前没有找到 2026-12-09 之后的新进展。",
+      "signature": "336f7c6f2b7db5855ac51c1af3559540b4619d67c0d3faa0734c1ea64a5260fd",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "27da500c1c62af89ab558d3a8b8bfd93af36d86d75ba79359fbe234f52ad2a40": {
+      "case_id": "2024-010",
+      "event_date": "",
+      "event_key": "accessory-no-contest-plea",
+      "summary": "known_updates 中尚未记录的进展。据 Yahoo 转载的地方报道，被告的母亲把无罪答辩改为对重罪从犯罪名不抗辩，称最高可判三年，判决听证安排在 9 月 23 日。该报道说，主要被告仍被羁押不得保释，作无罪答辩，将在 12 月回到法庭。页面未显示发布日期和年份，因此事件日期留空。我没有找到这些后续庭期的结果。",
+      "signature": "b88b6b7dfee9a143d94f4c0f0ac3b5776c401535618c436f338327c5906c5a1e",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "27744c6c08d23497a51ce5331a2612adefa628279857712fee440e4c9e12dd1e": {
+      "case_id": "2024-011",
+      "event_date": "2024-11-22",
+      "event_key": "manslaughter-charge-2024-11-22",
+      "summary": "日本共同社（Kyodo）在 2024-11-26 的报道称，警方在事发次日以伤害罪逮捕了嫌疑人；嫌疑人于 11 月 12 日出庭并否认指控；11 月 22 日被以伤害致死罪（manslaughter）起诉，动机不明。这比 known_updates 中 NBC 的 2024-12-11 日期更早，补充了具体日期。这是指控，不是定罪。",
+      "signature": "eb0644275488f9385bd5f91a6259dddf1a81e1d70f875656365d2a6e27d88b38",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "639d3524f668026fbe75010963a366eeb5de9912f94c22d978fff718da61cc99": {
+      "case_id": "2024-012",
+      "event_date": "2026-11-17",
+      "event_key": "sentence-four-consecutive-life-terms",
+      "summary": "福克斯洛杉矶台页面确认，被告在 2026-11-17 被判四个连续的无假释终身监禁，此前已于 2026-08-13 认罪。这与登记册已有的判决记录一致，只是重复报道，不是新进展。检索窗口内没有查到该案的后续进展，如上诉。",
+      "signature": "1b2a16798b775d1c1d56089ac75a16cd96830cc9b3974a1af377e85a1636c237",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "6e7b2d90925b50a4223f0c932353d5eab9cf83775b57d83aaa763868fa3cd804": {
+      "case_id": "2024-013",
+      "event_date": "2026-11-17",
+      "event_key": "sentence-four-consecutive-life-terms",
+      "summary": "福克斯洛杉矶台页面确认，被告在 2026-11-17 被判四个连续的无假释终身监禁，与登记册已有记录一致，只是重复报道。检索窗口内没有查到后续进展。",
+      "signature": "3bfc1e04a8776b2186f6ac8d8c9e0272b0e4ae8da272bc9fa76acc06236c4bb4",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "0970491ec3adc87e9960fe16f13366328c4aa2e12782f883484ba51f7667e00e": {
+      "case_id": "2024-014",
+      "event_date": "",
+      "event_key": "trial-scheduled-2026-03-05-status-unknown",
+      "summary": "KING 5（2025-12 的周年报道）称法庭记录显示被告审判预定 2026-03-05 开始，KOMO 的周年报道也称预定 2026 年 3 月开庭。这个预定日期登记册里原来没有记录。在 2026-12 的检索中没有找到该审判是否已开庭、延期或有结果，所以只能记为曾经预定、当前状态不明。事发时 Yim 在执勤，是 Metro 司机 26 年来首次执勤时被杀；FOX 13 Seattle 的周年报道称被告仍在押候审。",
+      "signature": "efd7dbc415eef382a91d74ba26b4317406386e00e31832c7d2c9e6e95a7f1c67",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "8c669f980bcdd25e91bcaa4f4a24c77cf99df256d692089b6086b10819843584": {
+      "case_id": "2025-001",
+      "event_date": "2025-05-06",
+      "event_key": "arraignment-not-guilty-bond-7-5m",
+      "summary": "Fox 8 报道称三名被控者在 2025-05-06（周二）受审前传讯时均作无罪抗辩，法官为每人定保释金 750 万美元；WDSU 同日（2025-05-06）也报道了保释金。这些进展登记册此前没有收录，不是本周新发生的事。三人的罪名是二级谋杀，其中一人被控为二级谋杀的从犯（principal）。检索中没有找到 2025-05 之后的审判日期或判决。",
+      "signature": "756b8818cca75532e7b2c19fb2addcfffb0a76fae738b9c8043b6ab210049d9c",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "ad408b1c6be3e93c7c4e855de397e3c814db1b2a728c79cf57dea7df2efdf167": {
+      "case_id": "2025-002",
+      "event_date": "2026-08-06",
+      "event_key": "first-court-appearance-after-extradition",
+      "summary": "登记册已有 2026-08-04 引渡记录。新增的是：Elk Grove News 称被告将在引渡次日 2026-08-05 下午受审前传讯；KTXL（经 Yahoo）称他首次出庭，日期不清。另外据福克斯 Yahoo 摘要，被告预定于 2026-12-01 再次出庭，已过期但没有查到结果。",
+      "signature": "8ac090a715c3e06f4c64366200fb1a04a66b63470307aa5bf39dd3a844bfb8de",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "e5b49b401fe26db8bbaf24690419f4aa108ea7e9cd7d80f57836f264de81e810": {
+      "case_id": "2025-002",
+      "event_date": "",
+      "event_key": "wrongful-death-suit-by-other-victims-daughters",
+      "summary": "2026 年 11 月初，另一名死者（34 岁，Phuc Minh Vo）的两个女儿在萨克拉门托县高等法院对酒吧经营方、房东、Elk Grove 市和加州酒类管理局提起过失致死民事诉讼。起诉书称被告与 18 岁顾客 Huynh 发生争吵后取枪返回开火；这是诉状的指控，不是法院认定。该诉讼并非 Huynh 家属提起，但属于相关的民事程序。",
+      "signature": "2a2318912e00ac4c82e19b0340888529133bd7c91a55c03c7daf9540552d7629",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "b3abc66684d518458d2578a10fb42bacd7213649c55a7369910557e33fe908c4": {
+      "case_id": "2025-003",
+      "event_date": "2026-11-02",
+      "event_key": "civil-wrongful-death-lawsuit-filed-2026-11",
+      "summary": "据 Sacramento Bee（2026-11-09 经 Yahoo 转载）和 CBS Sacramento 报道，Phuc Minh Vo 的两个年幼女儿（8 岁和 11 岁）在萨克拉门托县高等法院提起不当致死民事诉讼。被告包括 Z Town 经营方、房东、Elk Grove 市和加州酒类管制部门（ABC）。诉状称经营方没有背景审查和有效安保，并称死者是无关的旁观者。Bee 称诉状在报道前一周提交，CBS 称提交日期为 11 月 2 日。这些都是原告的指控，尚未经法院认定。刑事案方面，Bee 称被告仍关押在萨克拉门托县监狱，面对两项杀人指控。此进展不在已知更新中，但发布日期早于本次搜索窗口。",
+      "signature": "9fb1c3958edfad348e50ae0c67b0ff41c329742e4f80e04030e2b90760645be7",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "a4f3b63d53ef3aadf46b359298d1a6a4387ac543e7df2ac68ad631ff49282f38": {
+      "case_id": "2025-004",
+      "event_date": "2026-11-25",
+      "event_key": "sheriff-case-to-da-review",
+      "summary": "圣华金县警长在 2026-11-25 的视频讲话中说，调查已到可移交县检察官办公室审查的程度，由检方独立判断是否提出指控。检察官 Ron Freitas 回应说，办公室将全力追责，并请公众耐心。Local News Matters（2026-11-29）等报道称，案发一周年时仍无逮捕或指控。已知更新（2026-12-01 Stocktonia）已记录移交检方，这些是对同一进展的重复报道。未找到 2026-12-09 之后的新进展。",
+      "signature": "36d8dcc035e2ed7ced228796891584b0d5db65e4553ab473a83814f9b6ed11fe",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "627cb17cacf36747f52c7294f5e6773a7b99a6f1ef0f44ab4c4432d0adf1d984": {
+      "case_id": "2026-001",
+      "event_date": "2026-01-18",
+      "event_key": "no-charges-self-defense",
+      "summary": "本次搜索没有找到新进展。警方 2026-01-18 的新闻稿称，开枪者经与县检察官办公室磋商后被认定为合法自卫，不会被起诉。ABC11 称开枪者是现役军人，陆军犯罪调查司令部已接手。未找到之后的民事诉讼、复核或新进展。",
+      "signature": "851bb44c806937f215452c936fd88ae36e7641c967c2f5a726edd6176c54d422",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "f8d5c5751bd60cf6c8bed2aaaa10f174f687375153c0d20706c65884b82fde91": {
+      "case_id": "2026-002",
+      "event_date": "2026-01-18",
+      "event_key": "no-charges-self-defense",
+      "summary": "本次搜索没有找到新进展。警方 2026-01-18 称开枪者合法自卫、不会被起诉。Timothy Nakamoto，43 岁，在医院死亡。未找到之后的民事诉讼、复核或新进展。",
+      "signature": "cb858155ab3ec0f2556cc0f017c6ddcc54bd7ddc9d6b22923e2c0758e7791785",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "95768e7b5f67f822a17970138f8948cb510b39c6a77493a14becfb21833f6229": {
+      "case_id": "2026-004",
+      "event_date": "",
+      "event_key": "community-fundraiser-army-veteran",
+      "summary": "Korea Daily 英文版报道，Kyung Chang Lee 的家人发起了筹款，他是美军退伍军人，曾服役 14 年，留下妻子和两个孩子。该报称他是韩裔受害者，并称圣安东尼奥韩裔社区和朋友组织了悼念和支持活动。另有韩文报道称他在 2026-02-18 的 MYST Hookah + Ultra Lounge 枪击中遇难。刑事方面，两名被告被控多人资本谋杀，KSAT 称保释金为 75 万美元。未找到起诉书、听证或开庭日期。筹款本身不能核实案情，指控也不等于定罪。",
+      "signature": "bfcfade5d10386e33b63dded215e215c907968d575bf295e1df7c42a34cef8e3",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "4f571f167321f78ac6ca48e868f922b1a555acfc714a6762dc33a33be46c3d72": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-15",
+      "event_key": "dashcam-release-da-self-defense-review-no-arrest",
+      "summary": "12月15日（周二），旧金山警方公开了取自奎因（Quinn）车内行车记录仪的约四分半钟影像，警察局长 Derrick Lew 和地区检察官 Brooke Jenkins 召开记者会。媒体报道称：警方说，非执勤的美国海关与边境保护局（CBP）官员报警称自己被跟踪、担心性命；影像中奎因多次喊出威胁，并下车用雨伞击打其车辆；警方说该官员称把雨伞误认为管状物或棍棒，且他的幼女在车内。Jenkins 说，“正当防卫”将是评估是否起诉的关键，该官员不会按执勤警官的标准被评判，而是适用普通刑法。截至 12月15日未逮捕任何人，也未宣布是否起诉。报道称 CBP 另行进行行政审查。这些是警方、检察官和 CBP 的说法，不是法院认定；奎因家属说影像只是“一个更复杂故事的片段”，要求审查该官员的行为。",
+      "signature": "5380a435b880f3be56387a36051239a4ca12be6e7d145581013596aef1a7ab9e",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "93836c58d45a3fe38f66afe5e7b70c289da5958949cb00ac9bad69390eeaca1f": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "ethnicity-reports-korea-daily",
+      "summary": "Korea Daily 英文版有两篇报道提到奎因的族裔，但说法不一致：一篇称旧金山联合学区向该报确认她是韩国裔（Korean），另一篇引述其他报道称她是韩国人父亲的混血后裔。这些页面只作为片段读取，发表日期未确认。其他主流媒体仅称她为亚裔或未说明具体族裔。",
+      "signature": "56e38bf67eb7429bb437c5a9773e3e7847edb443d1f46769327fbaa5c2918ec8",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "4170e2a80ebda515611e724e1fa5d62c15fa15afab2bbc1ef268fdc651f59207": {
+      "case_id": "2026-C01",
+      "event_date": "",
+      "event_key": "juvenile-next-hearing-february-3",
+      "summary": "WAVY 报道，那名涉案未成年雇员（案发时 17 岁，现已成年）于 12月3日就非预谋杀人（involuntary manslaughter）和简单殴打认罪，法官暂缓作出有罪认定，等候社会背景报告，下次听证定于“2月3日”（报道未写年份，已安排但尚未发生）。这补充了此前已知的答辩听证更新。两名成年被告（母亲和继父/其伴侣）仍被报道面临二级谋杀指控，本次搜索未发现其大陪审团结果或新的庭审日期。以上均为指控或庭审进展，不是对成年被告的定罪。",
+      "signature": "82a59709937ff3bd270955b09ce1cc41bafb2a64ddf1088d487981e0ab8fbd22",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "54ecfe4be64889afa0fce7ee00ff360f9086cbfd2654d12a080cb3bfe0d674c7": {
+      "case_id": "2026-C02",
+      "event_date": "2026-12-01",
+      "event_key": "arraignment-no-bail-next-hearing-2027-01-04",
+      "summary": "12月1日的首次出庭聆讯中，Troy Latin 和 Aaron Wilbon 被指控谋杀及相关罪名，法官下令不得保释，并为二人指派律师。检方称受害儿童共九名，并提出帮派加重情节。下次庭审定于1月4日上午8:30（已安排，尚未发生；Signal Post 写明为2027年）。这些内容与已知的 12月2日更新基本一致，属重复报道，不是新进展。",
+      "signature": "7d827694245f8582f661b371ad2a14077a2cf8be191fcaaa44f6d30bb5a93036",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    "7bea6207403e55620eaee0111621f735d01bf549593e8d2b4cc8e968714edf32": {
+      "case_id": "P-2026-01",
+      "event_date": "2026-12-09",
+      "event_key": "indictment-first-degree-murder",
+      "summary": "曼哈顿地区检察官办公室12月9日的新闻稿称，大陪审团已起诉25岁被告，列入一项一级谋杀及两项二级谋杀等罪名；起诉书所列均为指控，被告在被证实有罪前推定无罪。《世界日报》报道，被告当天在曼哈顿州高等法院出庭，共面临19项控罪，并称余金为华裔妇女。本次搜索未找到下次庭审日期。此内容与已知的12月9日起诉更新重复，属重复报道，不是新进展。《世界日报》另报道，当天法庭上仅有一名社区人士旁听。",
+      "signature": "8ad78bea54d014f633dfdcf1a440edacb997788343698e7394bb0fde5e8c1ef3",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    }
+  },
+  "last_success": {
+    "2021-A06": "2026-12-16",
+    "2021-B01": "2026-12-16",
+    "2021-B02": "2026-12-16",
+    "2022-B01": "2026-12-16",
+    "2022-B02": "2026-12-16",
+    "2024-012": "2026-12-16",
+    "2024-013": "2026-12-16",
+    "2024-014": "2026-12-16",
+    "2025-001": "2026-12-16",
+    "2025-002": "2026-12-16",
+    "2025-003": "2026-12-16",
+    "2025-004": "2026-12-16",
+    "2026-001": "2026-12-16",
+    "2026-002": "2026-12-16",
+    "2026-004": "2026-12-16",
+    "2026-018": "2026-12-16",
+    "2026-C01": "2026-12-16",
+    "2026-C02": "2026-12-16",
+    "P-2026-01": "2026-12-16"
+  },
+  "candidates": {
+    "lead-6053663c2c805469": {
+      "id": "lead-6053663c2c805469",
+      "name": "Jacky Jie Cai Liang (Liang Jie Cai / 梁杰才)",
+      "place": "Brooklyn, NY (D 线地铁/Fort Hamilton Parkway 站)",
+      "incident": "2026-11-25",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "在美国因暴力致死，多个来源称他是中国移民或中国公民，属中国（东亚）受害者。不论动机均可收录，目前未确立仇恨犯罪。被告均为未成年人，未列出姓名。伤后于 2026-12-04 死亡，不属于官员执法或羁押死亡。",
+      "seed_urls": [
+        "https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court",
+        "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+        "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+        "https://foxnews.com/live-news/jacky-liang-suspect-pleads-not-guilty-case-to-be-tried-in-adult-court"
+      ]
+    },
+    "lead-0c1ac343071eaaf1": {
+      "id": "lead-0c1ac343071eaaf1",
+      "name": "Jin Yu (Jinhua Yu)",
+      "place": "Manhattan, NY (Chinatown, Catherine Street)",
+      "incident": "2026-11-20",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "在美国因暴力致死，不属于官员执法或亲密伴侣、家庭凶杀，满足暴力致死的条件。但已读到的官方和主流来源摘要没有说明族裔。只有 CrimeBytes、gsmglobalnews、dimsumdaily 等低质量来源称她是华裔，Chinatown 的地点不能推断族裔。因此族裔是证据缺口，目前仅作为线索，需要人工核实族裔来源。",
+      "seed_urls": [
+        "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/",
+        "https://gothamist.com/news/charges-against-chinatown-killing-suspect-upgraded-to-first-degree-murder",
+        "https://pix11.com/news/local-news/woman-found-dead-in-chinatown-apartment-identified-nypd/"
+      ]
+    }
+  }
+}
