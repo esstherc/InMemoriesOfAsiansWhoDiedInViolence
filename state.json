@@ -131,19 +131,19 @@
       "case_id": "2024-012",
       "event_date": "2026-11-17",
       "event_key": "sentence-four-consecutive-life-terms",
-      "summary": "福克斯洛杉矶台页面确认，被告在 2026-11-17 被判四个连续的无假释终身监禁，此前已于 2026-08-13 认罪。这与登记册已有的判决记录一致，只是重复报道，不是新进展。检索窗口内没有查到该案的后续进展，如上诉。",
-      "signature": "1b2a16798b775d1c1d56089ac75a16cd96830cc9b3974a1af377e85a1636c237",
+      "summary": "Fox LA 和 Fox 的视频页再次确认，被告 2026-11-17 被判四个连续的无假释终身监禁，此前已于 2026-08-13 认罪。与登记册已有记录一致，是重复报道。没有找到上诉等后续进展。",
+      "signature": "d29117bcd8030904bd3d00da4cbadb299052dfa664cc791c77f9b8d013c10699",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     "6e7b2d90925b50a4223f0c932353d5eab9cf83775b57d83aaa763868fa3cd804": {
       "case_id": "2024-013",
       "event_date": "2026-11-17",
       "event_key": "sentence-four-consecutive-life-terms",
-      "summary": "福克斯洛杉矶台页面确认，被告在 2026-11-17 被判四个连续的无假释终身监禁，与登记册已有记录一致，只是重复报道。检索窗口内没有查到后续进展。",
-      "signature": "3bfc1e04a8776b2186f6ac8d8c9e0272b0e4ae8da272bc9fa76acc06236c4bb4",
+      "summary": "Fox LA 判决页再次确认，被告在 2026-11-17 被判四个连续的无假释终身监禁，与登记册记录一致，是重复报道。没有找到上诉等后续进展。",
+      "signature": "07a19c6162ce5025a9334820b760cc6b60414fde91e9fa38656f0a6d073761b0",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     "0970491ec3adc87e9960fe16f13366328c4aa2e12782f883484ba51f7667e00e": {
       "case_id": "2024-014",
@@ -270,6 +270,114 @@
       "signature": "8ad78bea54d014f633dfdcf1a440edacb997788343698e7394bb0fde5e8c1ef3",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
+    },
+    "d2d7dcdc6b83b9b96d7e411c8fbb5701bd0c66fc9435487b89ec91d8cf6c462b": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-13",
+      "event_key": "death-and-murder-charge-2026-12-13",
+      "summary": "一名 85 岁保安于 2026-11-28 晚在 Olympic Boulevard 2800 街区的商场外，因劝阻一名滋事男子被其拳击，倒地后头部撞到混凝土，病危送医，2026-12-13 去世。LAPD 称原先的殴打/虐待老人指控将改为谋杀。嫌疑人被捕后关押，保释金为 10.5 万美元（Radio Korea 引述 LA Local），下次出庭日期为 2027-01-13（已安排，尚未发生）。Radio Korea 引述 LA Local 称，LAPD 表示不按仇恨犯罪调查。此为指控而非定罪。",
+      "signature": "05a2a8eb4475c51287d9df740d60c8eb3340e2b69a99c488690de75f30fde223",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "9dba14973f10e8276ace619f5d70915976cd791de93950aab6f7efbacc6a6cde": {
+      "case_id": "2024-005",
+      "event_date": "",
+      "event_key": "criminal-proceedings-suspended-not-competent-2025-06",
+      "summary": "ABC7 San Francisco 和 KABC 报道：旧金山地区检察官办公室透露，法院认定被告“目前无受审能力”，刑事程序中止，待其被认定具备受审能力后恢复。ABC7 引述的下次出庭日期为 2025-06-18（Department 15）。此事态不在已知 known_updates 中。具体裁定日期报道只称“本周”，未给出确切日期。2025-06 之后的状态未找到。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "783f026be130de850a5e84147487edbed2fe5a2965e44f1ff39a789aab7b9f6b": {
+      "case_id": "2024-005",
+      "event_date": "",
+      "event_key": "civil-wrongful-death-suit-allowed-to-proceed-2025-06",
+      "summary": "KABC、ABC7 和 KTVU 报道：加州高等法院（San Francisco Superior Court）裁定死者家属对 BART 的非正常死亡民事诉讼可继续进行（指控包括危险公共财产状况和疏忽导致的非正常死亡）。具体日期报道称“周一”，大致在 2025-06 初。这是已记录的民事起诉（CGC-25-621614）之后的新进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "0006dd6101c2d9a9ad302d6cae691d633446f3a31b688c02bbceb132c8876629": {
+      "case_id": "2024-006",
+      "event_date": "",
+      "event_key": "no-new-development-date-discrepancies",
+      "summary": "未发现逮捕、起诉或检方决定的新报道。检索到的韩文及英文报道与已知来源一致：LAPD 称其为 19 岁韩裔男子，West Bureau 凶案组调查，家属称其在 7 月底被袭后头部受伤；LAPD 称尚无嫌疑人描述。新增的 Korea Daily 2024-08-18 报道只重复了 LAPD 的求助信息。关于死亡日期和事件顺序，各报道有出入，见 conflicts。",
+      "signature": "9ecebdd423aebc295cbb46865d6d15d8b9717e4d1c8fae0bfde974e4534d53b8",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "a393721f0f3cc745e1048fec2cc8527ce92adcaa6ae6a0b1ddd7f4ca275b16fe": {
+      "case_id": "2022-B01",
+      "event_date": "",
+      "event_key": "da-working-to-restore-fitness-2025-01",
+      "summary": "ABC7 NY 在 2025-01-16 的报道称，曼哈顿地区检察官办公室表示正在设法起诉被控推 Go 的被告。该被告此前被认定无受审能力。家属律师说，她上周被告知要为数月内的听证做准备。检方和医生希望他能再次恢复受审能力。这是未列入现有 known_updates 的 2025 年进展。报道没有给出听证日期，只说是“未来几个月内”。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "909bd050f9514d878ae1f3d8f360792c654c26aeb56a31d8cb2e90cee4863c63": {
+      "case_id": "2022-B01",
+      "event_date": "2026-01-15",
+      "event_key": "status-kirby-prosecution-pending-2026-01",
+      "summary": "AABANY 博客在 2026-02-19 发文，记述第四周年祈祷步行（2026-01-15）。文中称，被告 2024 年 4 月通过精神评估后，转押 Rikers Island 时停药，4 月 30 日出庭时行为失控，被送回 Kirby 精神病院。博客称检方仍决意让他受审。该文没有给出新的开庭日期，也没有给出新的受审能力裁定。这是律师协会博客的转述，不是法院文件。",
+      "signature": "1ab657a3b01309767102ea40aa268ca9bbdd52888a717df923d029b15c400321",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "b3e30153baa94c268f5d6e9320789ab38ab1a36d63c9034fd6595797d5655189": {
+      "case_id": "2022-B02",
+      "event_date": "",
+      "event_key": "coverage-chinatown-murder-recalls-2022-case",
+      "summary": "Internewscast（疑似转载）在大约三周前报道了 2026-11-20 的一起华埠谋杀案，并回顾了 Lee 的案件，重复了此前已知的事实：她被跟进公寓遇害，凶手后来认罪。没有新的法律进展。页面没有显示明确的发布日期。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "96ac27b36abc84cb0edd6e97e432fdc37e8fa9915a9d35417bc3f4fa1ed5b60e": {
+      "case_id": "2024-014",
+      "event_date": "",
+      "event_key": "trial-rescheduled-january-status-2026-12",
+      "summary": "King County Metro 官方博客在 2026-12-16 发文，宣布 12 月 18 日 12:18 举行默哀。文中称被告仍在押，等待“目前预定的一月审判”，没有写年份，也没有写具体日期。这与此前记录的“2026-03-05 开庭”不同，说明原定的三月审判没有按期进行，原因没有找到。一月的审判只是预定，尚未发生。",
+      "signature": "431f220ff7f54a9c9f535f27964660a61d0c02521c7b0528ea8be29914d006e4",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "93c138034e5de4aef59cfd72a3bd52913f536f42d8029aab35ad77f7c1e213ba": {
+      "case_id": "lead-ed355ab54f649785",
+      "event_date": "2026-12-04",
+      "event_key": "death-after-subway-beating-2026-12-04",
+      "summary": "42 岁的 Brooklyn 厨师 Jacky Jie Cai Liang 在感恩节前夜下班回家途中，在 D 线列车及站台上与几名青少年发生冲突，被殴打后于 2026-12-04 去世。ABC7 称他在袭击九天后死亡。NPR 的摘要称他是华裔厨师。警方逮捕并起诉了三名未成年人（12 岁男孩、17 岁男孩、15 岁女孩）。布鲁克林地区检察官称，一旦法医认定为他杀，将向大陪审团申请对 17 岁被告提出谋杀指控。检察官同时表示，目前证据不足以认定为偏见犯罪，但不排除。NBC 的摘要称法医办公室已认定为他杀。发案日期 2026-11-25 是根据“九天前”推算，尚需核对。",
+      "signature": "c3319bd69d24b4cf0aca10e5f59dfa75c4d754abf7503ea70529d0f9c2ebc6ec",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "0198d89fe878a20ae63acabb0a330ddabfe44fcb650bf316fb5d297be4943b0d": {
+      "case_id": "lead-ae9250feee5574b7",
+      "event_date": "2026-12-12",
+      "event_key": "memorial-nationwide-rallies-2026-12-12",
+      "summary": "NPR 报道，2026-12-12 全美一百多个城市举行“全国 Jacky Liang 日”悼念活动。NBC News 的摘要称，此前一周数千人曾走过 Brooklyn Bridge。Yahoo News 的摘要称，两名较年幼的少年被告在家事法庭的重要听证被推迟至少一周；这是预定的程序，不是已发生的结果。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "9172c0b679db9355e138266deeb814c58c0daec4b9263b4dacf7b18eba8b0a2c": {
+      "case_id": "P-2026-01",
+      "event_date": "2027-01-13",
+      "event_key": "next-hearing-2027-01-13",
+      "summary": "此前一次搜索未找到下次庭审日期，本次找到：CBS 纽约台报道，被告12月9日出庭并作无罪答辩，下次出庭日期为1月13日，目前仍在羁押。搜狐转载报道写明为2027年1月13日。这是已排定的庭审，尚未发生。检方指控均未经审判证实，被告在定罪前推定无罪。",
+      "signature": "daadf2c7b0e3b992fb57c7ab6013c913cc88e0de1e8a134b4ad9a4ee6741d2b4",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "b002f66d5af49eec8ab131a4e7f865e383e251c6dc5c2b2c3a2db8ff6eb54c2f": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "memorial-and-repeat-coverage-2026-12",
+      "summary": "纪念网站 rememberyu.org（余金花）和 Asian Lives Matter 的纪念页重复了已知的12月9日起诉信息。福克斯新闻12月14日的直播页提到她，是在报道另一起案件的抗议活动时顺带涉及。以上均未出现新的法律进展。",
+      "signature": "6a0ad31ae9f169e59024431e002e30baa10e19202e0b9b1934317b92f7f2ad76",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     }
   },
   "last_success": {
@@ -291,7 +399,7 @@
     "2026-018": "2026-12-16",
     "2026-C01": "2026-12-16",
     "2026-C02": "2026-12-16",
-    "P-2026-01": "2026-12-16"
+    "P-2026-01": "2026-12-17"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -323,6 +431,54 @@
         "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/",
         "https://gothamist.com/news/charges-against-chinatown-killing-suspect-upgraded-to-first-degree-murder",
         "https://pix11.com/news/local-news/woman-found-dead-in-chinatown-apartment-identified-nypd/"
+      ]
+    },
+    "lead-e8cbeb3b8a361208": {
+      "id": "lead-e8cbeb3b8a361208",
+      "name": "Hong Min（姓名次序待核；韩文报道亦作“民某”，英文报道称 Mr. Min）",
+      "place": "Los Angeles (Koreatown), CA",
+      "incident": "2026-11-28",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "属于美国境内暴力致死，不涉及亲密伴侣、警察执法或羁押，在范围内。但英文报道（KTLA、CBS LA、LA Times Now）未写明受害者族裔。族裔只见于韩文媒体摘要（Seoul Shinmun、Special Times 称“한인”），且来自转述，尚未打开原页核实。姓名写法也有出入。需人工核对族裔、姓名及死亡日期。不应据此认定为仇恨犯罪。",
+      "seed_urls": [
+        "https://www.radiokorea.com/news/article.php?uid=512702",
+        "https://radiokorea.com/news/article.php?uid=512783",
+        "https://ktla.com/news/local-news/85-year-old-security-guard-dies-la-assault/",
+        "https://www.cbsnews.com/losangeles/news/85-year-old-koreatown-security-guard-dies-punch/",
+        "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/17/20261217500074",
+        "https://www.specialtimes.co.kr/news/articleView.html?idxno=499380"
+      ]
+    },
+    "lead-ed355ab54f649785": {
+      "id": "lead-ed355ab54f649785",
+      "name": "Jacky Jie Cai Liang (Liang Jie Cai)",
+      "place": "Brooklyn, NY (D train / Fort Hamilton Parkway station)",
+      "incident": "2026-11-25",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "美国境内暴力致死；NPR 摘要称其为华裔（Chinese），符合东亚新案范围，不论动机。尚未证实是仇恨犯罪，地区检察官称目前证据不足。嫌疑人均为未成年人，此处不记录姓名。NPR 页面抓取受阻，华裔身份需要人工核对一手或已读来源。",
+      "seed_urls": [
+        "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+        "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+        "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+        "https://gothamist.com/news/they-beat-him-to-death-for-nothing-colleagues-of-subway-attack-victim-recall-a-family-man"
+      ]
+    },
+    "lead-ae9250feee5574b7": {
+      "id": "lead-ae9250feee5574b7",
+      "name": "Jacky Jie Cai Liang (Liang Jie Cai)",
+      "place": "Brooklyn, NY",
+      "incident": "2026-11-25",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "与上一条是同一案件的悼念和社区反应，不构成仇恨犯罪认定；族裔来源见上一条。",
+      "seed_urls": [
+        "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+        "https://www.yahoo.com/news/us/article/12-year-old-suspect-in-killing-of-brooklyn-chef-jacky-jie-cai-liang-to-appear-in-court-today-152501810.html"
       ]
     }
   }
