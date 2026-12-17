@@ -20,7 +20,7 @@ window.CoverageTimeline = (function () {
     const presets = [[0, tr("全部", "All time")], [7, tr("前 7 天", "First 7 days")],
       [30, tr("前 30 天", "First 30 days")], [365, tr("第一年", "First year")]];
     const control = (op, text, title) => '<button type="button" data-op="' + op + '" aria-label="' + title + '">' + text + '</button>';
-    const html = note(tr("每行是一起事件。圆点标出报道日期，数字表示聚在一起的报道数。点击圆点查看原文，点击左侧报道数查看全部链接。细线止于最后检索日。", "Each row shows one incident. Select a dot to see the reports published around that time. Numbers group nearby reports. The count beside each name opens all links. The line ends at our last search.")) +
+    const html = note(tr("每行代表一起事件，圆点表示报道发表的时间。相近的报道会合并显示，点内数字表示报道数量。点击圆点查看相关报道，或点击左侧的报道总数查看全部。时间轴截至本站资料更新日期。", "Each row represents one incident. Dots show when reports were published. Reports published close together are grouped into a single dot, with the number inside showing how many. Select a dot to see those reports or the total on the left to see all reports for that incident. The timeline ends on the date of our latest update.")) +
       '<div class="cov-key"><span><i class="mark general"></i>' + tr("大众媒体", "General-audience outlets") +
       '</span><span><i class="mark community"></i>' + tr("亚裔社群媒体", "Asian community media") +
       '</span><span><i class="mark mixed"></i>' + tr("两类都有", "Both") + '</span></div>' +

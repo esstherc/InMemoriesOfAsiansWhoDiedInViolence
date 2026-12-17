@@ -17,7 +17,7 @@ window.Coverage = function ({ D, lang, view, esc, fmtDate, ext, outletName, outl
     md_count: (n, total) => tr("共 " + total + " 家媒体，当前显示 " + n + " 家", "Showing " + n + " of " + total + " outlets"),
     md_inc: tr("涉及事件数", "Incidents covered"), md_fol: tr("持续追踪", "Followed"),
     c_stories: tr("报道数", "Reports"),
-    md_note: () => tr("点击媒体名称，查看这家媒体的报道。横条长度表示报道过的事件数，亮色部分表示其中持续追踪的事件数。", "Select an outlet to read its coverage. Each bar shows how many incidents it covered. The highlighted part shows how many it followed with at least two reports.")
+    md_note: () => tr("默认显示报道过至少两起事件的媒体。点击媒体名称或数字，可以查看相关报道。横条表示这家媒体报道过的事件数量，亮色部分表示其中有多少起得到持续追踪。", "By default, we show outlets that covered at least two incidents. Select an outlet name or a number to see the reports. Each bar shows how many incidents the outlet covered. The highlighted portion shows how many it covered at least twice.")
   };
   const kindLabel = k => k === "community" ? t.k_comm : t[k];
   const follow = tr("同一家媒体对同一事件有至少两条报道，就计为持续追踪。两条报道可能在同一天发表。", "We count an outlet as having followed an incident if we found at least two reports from it, even on the same day.");
@@ -95,8 +95,8 @@ window.Coverage = function ({ D, lang, view, esc, fmtDate, ext, outletName, outl
       'We found no national coverage for ' + missing.length + (missing.length === 1 ? ' incident.' : ' incidents.') + ' Asian community outlets covered ' + other + ' of them.') + '</p>';
     if (eligible.length) {
       const count = button(later.length, tr("事发至少一年后的报道", "Reports a year or more later"), later);
-      html += '<p>' + tr('截至检索日，有 ' + eligible.length + ' 起事件已过去至少一年，其中 ' + count + ' 起在事发一年后仍有报道。',
-        'Of the ' + eligible.length + (eligible.length === 1 ? ' incident that took' : ' incidents that took') + ' place at least a year before our last search, ' + count + ' received coverage a year or more after the event.') + '</p>';
+      html += '<p>' + tr('在事发已满一年的 ' + eligible.length + ' 起事件中，有 ' + count + ' 起在事发一年后仍能找到相关报道。',
+        'For ' + count + ' of the ' + eligible.length + (eligible.length === 1 ? ' incident' : ' incidents') + ' that took place at least a year ago, we found reports published a year or more later.') + '</p>';
     }
     return html + '<details class="cov-method"><summary>' + tr("这些数字怎么算？", "How we count coverage") + '</summary>' +
       note(tr("这些数字来自本站收录的报道。同一起事件可能有多家媒体报道，即使有多位逝者，我们也只算一起。按人物查看时，列出的是每个人页面上的所有链接。", "These figures reflect the reports we’ve collected. We count each incident once, even when several people died. More than one type of outlet may have covered it. The person view includes all links on each profile.")) + '</details></header>';
@@ -135,7 +135,7 @@ window.Coverage = function ({ D, lang, view, esc, fmtDate, ext, outletName, outl
       return '<tr><th scope="row">' + covNames(lang, g) + '<span class="meta">' + esc(g.place + " · " + date(g.incident)) +
         '</span></th>' + cells.join("") + '</tr>';
     });
-    return note(tr("每行是一起事件。点击数字查看报道。● 表示这类媒体中至少有一家持续追踪了这起事件。", "Each row represents one incident. Select a count to read the reports. A ● marks categories where at least one outlet followed the incident.") + " " + follow) +
+    return note(tr("每行代表一起事件。数字表示各类媒体发表的报道数量。● 表示其中至少有一家媒体持续追踪了这起事件。", "Each row represents one incident. The numbers show how many reports each type of outlet published. A ● means at least one outlet in that category followed the incident.") + " " + follow) +
       '<div class="table-wrap"><table class="mx-table"><thead><tr><th scope="col">' + tr("事件", "Incident") + '</th>' +
       COV_KINDS.map(k => '<th scope="col" class="mx">' + kindLabel(k) + '</th>').join("") +
       '</tr></thead><tbody>' + rows.join("") + '</tbody></table></div>';

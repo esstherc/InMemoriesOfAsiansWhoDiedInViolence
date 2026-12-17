@@ -1511,7 +1511,7 @@ window.ASIAN_DATA = {
   {
    "id": "P-2026-01",
    "sex": "F",
-   "name": "Jin Yu",
+   "name": "Jinhua Yu",
    "age": 62,
    "age_zh": null,
    "heritage": "",
@@ -1524,8 +1524,8 @@ window.ASIAN_DATA = {
     "zh": "她在唐人街自己的公寓里被勒死，检方称她同时遭到性侵。"
    },
    "life": {
-    "en": "Jin Yu was 62 and a Chinese immigrant who had lived in the United States for 28 years. Her family remembers her as a devoted mother and grandmother who supported her disabled husband and relatives in China. Her family says she loved running and badminton. People who knew her called her a staple of the Chinatown community. Her family asks that her name be written with the surname Yu first. She came to the United States at 34 and worked hard every day from then on; until her son reached adulthood, she was the family’s only earner. She cared for her husband, who is elderly, disabled and unable to work, and kept sending money to relatives in China. In Chinatown she was known as a kind neighbor, an enthusiastic friend and a loving mother and grandmother. Her days had a steady rhythm: after work she often ran by the river, and when she had free time she invited friends to play badminton. Every Friday for 28 years she did laundry, and she was three years from retirement. While her son worked in another state, she sent him a photo every few days to tell him she was safe. Those messages are precious to him now.",
-    "zh": "Jin Yu 六十二岁，是一位在美国生活了二十八年的中国移民。家人记得她是一位尽心尽力的母亲和祖母，供养着身有残疾的丈夫和在中国的亲人。家人说她爱跑步，也爱打羽毛球。认识她的人说她是唐人街社区里的一位熟面孔。她的家人希望媒体把姓 Yu 写在前面。她 34 岁来到美国，从此每天辛勤工作；在儿子成年之前，她是全家唯一的经济来源。她照顾年迈、残疾、无法工作的丈夫，还不断把钱寄给中国的亲人。在唐人街，她是出了名的善良邻居、热情朋友，也是慈爱的母亲和祖母。她的日子有稳定的节奏：下班后常去河边跑步，有空就约朋友打羽毛球，28 年来每个周五都在洗衣店做工，离退休还差三年。儿子在外州工作时，她每隔几天就发一张照片，告诉他自己平安。如今，这些消息对他来说无比珍贵。"
+    "en": "Jinhua Yu was 62 and a Chinese immigrant who had lived in the United States for 28 years. Her family remembers her as a devoted mother and grandmother who supported her disabled husband and relatives in China. Her family says she loved running and badminton. People who knew her called her a staple of the Chinatown community. Her son asks that her full name be written in English as Jinhua Yu. She came to the United States at 34 and worked hard every day from then on; until her son reached adulthood, she was the family’s only earner. She cared for her husband, who is elderly, disabled and unable to work, and kept sending money to relatives in China. In Chinatown she was known as a kind neighbor, an enthusiastic friend and a loving mother and grandmother. Her days had a steady rhythm: after work she often ran by the river, and when she had free time she invited friends to play badminton. Every Friday for 28 years she did laundry, and she was three years from retirement. While her son worked in another state, she sent him a photo every few days to tell him she was safe. Those messages are precious to him now.",
+    "zh": "余金花（Jinhua Yu）六十二岁，是一位在美国生活了二十八年的中国移民。家人记得她是一位尽心尽力的母亲和祖母，供养着身有残疾的丈夫和在中国的亲人。家人说她爱跑步，也爱打羽毛球。认识她的人说她是唐人街社区里的一位熟面孔。她的儿子希望媒体使用她的完整英文姓名 Jinhua Yu。她 34 岁来到美国，从此每天辛勤工作；在儿子成年之前，她是全家唯一的经济来源。她照顾年迈、残疾、无法工作的丈夫，还不断把钱寄给中国的亲人。在唐人街，她是出了名的善良邻居、热情朋友，也是慈爱的母亲和祖母。她的日子有稳定的节奏：下班后常去河边跑步，有空就约朋友打羽毛球，28 年来每个周五都在洗衣店做工，离退休还差三年。儿子在外州工作时，她每隔几天就发一张照片，告诉他自己平安。如今，这些消息对他来说无比珍贵。"
    },
    "what": {
     "en": "On the afternoon of Friday, November 20, 2026, officers called to her apartment on Catherine Street in Manhattan’s Chinatown found her unconscious with trauma to her face and neck. She was pronounced dead at Bellevue Hospital. The criminal complaint describes apparent strangulation with a cord, and her 66-year-old roommate was also hurt. Prosecutors allege that the man who broke into the apartment sexually abused and strangled her.",
