@@ -98,7 +98,7 @@
       "summary": "Fox News 在关于 Jacky Liang 抗议活动的报道中提到，抗议者展示的海报纪念 Ying Zhu Liu，她于 2024-09-09 在保护丈夫时被枪杀。这不是案件的新进展，只是社区纪念类的覆盖报道。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-18"
     },
     "ec8e3eac17407df47cea3b552205712a9aa5212fe79565b9dd54b733f2f68e1e": {
       "case_id": "2024-009",
@@ -131,19 +131,19 @@
       "case_id": "2024-012",
       "event_date": "2026-11-17",
       "event_key": "sentence-four-consecutive-life-terms",
-      "summary": "Fox LA 和 Fox 的视频页再次确认，被告 2026-11-17 被判四个连续的无假释终身监禁，此前已于 2026-08-13 认罪。与登记册已有记录一致，是重复报道。没有找到上诉等后续进展。",
-      "signature": "d29117bcd8030904bd3d00da4cbadb299052dfa664cc791c77f9b8d013c10699",
+      "summary": "Fox LA 和 MyNewsLA 再次报道，被告于 2026-11-17（周二）被判四个连续的无假释终身监禁；此前他已在 2026-08-13 认罪。与登记册已有记录一致，是重复报道，不是新进展。没有发现上诉或其他后续进展。",
+      "signature": "f6f8234c19cb1e76028b8a22ef4db0236ae0822165d9a657b3f34b9a3b69e2f2",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "6e7b2d90925b50a4223f0c932353d5eab9cf83775b57d83aaa763868fa3cd804": {
       "case_id": "2024-013",
       "event_date": "2026-11-17",
       "event_key": "sentence-four-consecutive-life-terms",
-      "summary": "Fox LA 判决页再次确认，被告在 2026-11-17 被判四个连续的无假释终身监禁，与登记册记录一致，是重复报道。没有找到上诉等后续进展。",
-      "signature": "07a19c6162ce5025a9334820b760cc6b60414fde91e9fa38656f0a6d073761b0",
+      "summary": "同一事件的重复报道：被告于 2026-11-17 被判四个连续的无假释终身监禁，此前已于 2026-08-13 认罪。与登记册已有记录一致，不是新进展。没有发现上诉等后续进展。",
+      "signature": "c2cb50919edbe53ac07a22be481ea61a73dbce8d949755b33edec7f98e0bd712",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "0970491ec3adc87e9960fe16f13366328c4aa2e12782f883484ba51f7667e00e": {
       "case_id": "2024-014",
@@ -167,10 +167,10 @@
       "case_id": "2025-002",
       "event_date": "2026-08-06",
       "event_key": "first-court-appearance-after-extradition",
-      "summary": "登记册已有 2026-08-04 引渡记录。新增的是：Elk Grove News 称被告将在引渡次日 2026-08-05 下午受审前传讯；KTXL（经 Yahoo）称他首次出庭，日期不清。另外据福克斯 Yahoo 摘要，被告预定于 2026-12-01 再次出庭，已过期但没有查到结果。",
-      "signature": "8ac090a715c3e06f4c64366200fb1a04a66b63470307aa5bf39dd3a844bfb8de",
+      "summary": "FOX40 的视频页在列表中显示为 2026-12-16 发布，标题“Man arrested for Elk Grove bar shooting makes court appearance”，内容是被告首次出庭。其文字与 KTXL（经 Yahoo）2026-08-07 的同名视频相同，所以很可能是同一段旧视频被重新索引，不是新进展。2026-12-01 的庭审结果没有找到。",
+      "signature": "39de49c06a1aa420ae47f0cff72fc000c43df46c38059ce78d2a40cc52da9c06",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-18"
     },
     "e5b49b401fe26db8bbaf24690419f4aa108ea7e9cd7d80f57836f264de81e810": {
       "case_id": "2025-002",
@@ -239,10 +239,10 @@
       "case_id": "2026-018",
       "event_date": "",
       "event_key": "ethnicity-reports-korea-daily",
-      "summary": "Korea Daily 英文版有两篇报道提到奎因的族裔，但说法不一致：一篇称旧金山联合学区向该报确认她是韩国裔（Korean），另一篇引述其他报道称她是韩国人父亲的混血后裔。这些页面只作为片段读取，发表日期未确认。其他主流媒体仅称她为亚裔或未说明具体族裔。",
-      "signature": "56e38bf67eb7429bb437c5a9773e3e7847edb443d1f46769327fbaa5c2918ec8",
+      "summary": "Korea Daily 英文版再次出现两种族裔说法：一篇的标题和正文称她是“Korean-American”，并称 SFUSD 在12月14日向该报确认她是韩国人（Korean）；另一篇称她是“混血，父亲是韩国人”（mixed descent with a Korean father）。这与此前已报告的两篇一致，没有新信息。NBC、Mission Local、KTVU、ABC7 的报道仍只称她是旧金山本地人或其生平，没有写具体族裔。混血背景仍需人工复核。",
+      "signature": "563d62f58dc953902026850a10608cecdfb963fe17feb49754c0500d50238a6f",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-18"
     },
     "4170e2a80ebda515611e724e1fa5d62c15fa15afab2bbc1ef268fdc651f59207": {
       "case_id": "2026-C01",
@@ -257,10 +257,10 @@
       "case_id": "2026-C02",
       "event_date": "2026-12-01",
       "event_key": "arraignment-no-bail-next-hearing-2027-01-04",
-      "summary": "12月1日的首次出庭聆讯中，Troy Latin 和 Aaron Wilbon 被指控谋杀及相关罪名，法官下令不得保释，并为二人指派律师。检方称受害儿童共九名，并提出帮派加重情节。下次庭审定于1月4日上午8:30（已安排，尚未发生；Signal Post 写明为2027年）。这些内容与已知的 12月2日更新基本一致，属重复报道，不是新进展。",
-      "signature": "7d827694245f8582f661b371ad2a14077a2cf8be191fcaaa44f6d30bb5a93036",
+      "summary": "没有发现12月2日之后的新进展。KCRA、ABC10、Stocktonia 和 Yahoo（The Record）重复了此前已知的信息：两名被告12月1日在圣华金县高等法院首次出庭，被控谋杀和未遂谋杀，被羁押不得保释，检方称这是帮派相关枪击，受害儿童共九名。Yahoo 转载称两人被控18项重罪，数字此前未记录，仅见于这一来源。下次庭审定于1月4日（Signal Post 称2027年；KCRA 的 Jan. 4 未写年份），已安排、尚未发生。以上均为指控。",
+      "signature": "47cf8b2a262211ace398ce96fce4149475294fef653c9e684d6f7c5c9abcd867",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-18"
     },
     "7bea6207403e55620eaee0111621f735d01bf549593e8d2b4cc8e968714edf32": {
       "case_id": "P-2026-01",
@@ -338,10 +338,10 @@
       "case_id": "2024-014",
       "event_date": "",
       "event_key": "trial-rescheduled-january-status-2026-12",
-      "summary": "King County Metro 官方博客在 2026-12-16 发文，宣布 12 月 18 日 12:18 举行默哀。文中称被告仍在押，等待“目前预定的一月审判”，没有写年份，也没有写具体日期。这与此前记录的“2026-03-05 开庭”不同，说明原定的三月审判没有按期进行，原因没有找到。一月的审判只是预定，尚未发生。",
-      "signature": "431f220ff7f54a9c9f535f27964660a61d0c02521c7b0528ea8be29914d006e4",
+      "summary": "King County Metro 官方博客（2026-12-16，已打开阅读）再次确认：被告仍在押，等待“目前预定的一月审判”，文中没有写年份和具体日期。与此前记录的“trial-rescheduled-january-status-2026-12”一致，是重复来源。这次没有找到审判日期的新信息。一月审判只是预定，尚未发生。",
+      "signature": "dc2c702f52782d48aefd368b3d18b8d92fda82173ef400d8b07a3476a1309c86",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "93c138034e5de4aef59cfd72a3bd52913f536f42d8029aab35ad77f7c1e213ba": {
       "case_id": "lead-ed355ab54f649785",
@@ -378,28 +378,168 @@
       "signature": "6a0ad31ae9f169e59024431e002e30baa10e19202e0b9b1934317b92f7f2ad76",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17"
+    },
+    "133bc42599be11b495697c0dd2e521e8f3d28ae554db0688289156816e351247": {
+      "case_id": "2021-A01",
+      "event_date": "",
+      "event_key": "tracking-app-evidence-ruling-2026-01",
+      "summary": "FOX 5 Atlanta 在 2026-01-12 报道，Fulton 县首席法官 Glanville 裁定，警方使用被告父母提供的手机定位应用来定位并抓捕被告是合法的，相关定位证据可在审判中使用。此进展不在已登记的 known_updates 中。文章发布日期为 2026-01-12；裁决的具体日期页面未明确，故 event_date 留空。检方正在寻求死刑，案件尚未定审判日期。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "f731133937ebde1c13cbacae709757f0880700fae603c75ba6a5c80f3d722ca1": {
+      "case_id": "2021-A02",
+      "event_date": "",
+      "event_key": "tracking-app-evidence-ruling-2026-01",
+      "summary": "FOX 5 Atlanta 在 2026-01-12 报道，Fulton 县首席法官 Glanville 裁定，警方使用被告父母提供的手机定位应用来定位并抓捕被告是合法的，相关定位证据可在审判中使用。此进展不在已登记的 known_updates 中。文章发布日期为 2026-01-12；裁决的具体日期页面未明确，故 event_date 留空。检方正在寻求死刑，案件尚未定审判日期。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "13580329fc350e7888e5e0a83a365a6f111bca8c8061e38c673b8ca6ed54f4d4": {
+      "case_id": "2021-A03",
+      "event_date": "",
+      "event_key": "tracking-app-evidence-ruling-2026-01",
+      "summary": "FOX 5 Atlanta 在 2026-01-12 报道，Fulton 县首席法官 Glanville 裁定，警方使用被告父母提供的手机定位应用来定位并抓捕被告是合法的，相关定位证据可在审判中使用。此进展不在已登记的 known_updates 中。文章发布日期为 2026-01-12；裁决的具体日期页面未明确，故 event_date 留空。检方正在寻求死刑，案件尚未定审判日期。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "b97169d28b6971bda5d26d6aa4ae78938a5e3fe0c84a2d82eef5e82b61fff945": {
+      "case_id": "2021-A04",
+      "event_date": "",
+      "event_key": "tracking-app-evidence-ruling-2026-01",
+      "summary": "FOX 5 Atlanta 在 2026-01-12 报道，Fulton 县首席法官 Glanville 裁定，警方使用被告父母提供的手机定位应用来定位并抓捕被告是合法的，相关定位证据可在审判中使用。此进展不在已登记的 known_updates 中。文章发布日期为 2026-01-12；裁决的具体日期页面未明确，故 event_date 留空。检方正在寻求死刑，案件尚未定审判日期。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "b98ea99a9c70bdf46b98a00a0ce33f84f8bfbdf4b8e4ab0036b1c86f11ae8090": {
+      "case_id": "2021-A01",
+      "event_date": "2026-03-31",
+      "event_key": "hearing-canceled-2026-03-31",
+      "summary": "Philippine Daily Inquirer USA 在 2026-05-27 报道，原定于 2026-03-31 在 Fulton 县法院举行的听证被法官在最后一刻取消，所以该听证没有举行。家属当时期待案件有进展，但仍没有新的审判日期。这则报道已在 known_sources 中，但取消听证这一进展没有记入 known_updates。该文还提到 1 月底的一次听证，涉及国内恐怖主义条款是否过于模糊，但页面没有给出准确日期。",
+      "signature": "25bf40e6657514bd7ab4ad3c2418f7b21656c84a7275b1ac79ca6928f6d00b58",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "25e0699a59ccf20095b8d4a023b1421525b9a46dd2a909be834283373663f64f": {
+      "case_id": "2021-A02",
+      "event_date": "2026-03-31",
+      "event_key": "hearing-canceled-2026-03-31",
+      "summary": "Philippine Daily Inquirer USA 在 2026-05-27 报道，原定于 2026-03-31 在 Fulton 县法院举行的听证被法官在最后一刻取消，所以该听证没有举行。家属当时期待案件有进展，但仍没有新的审判日期。这则报道已在 known_sources 中，但取消听证这一进展没有记入 known_updates。该文还提到 1 月底的一次听证，涉及国内恐怖主义条款是否过于模糊，但页面没有给出准确日期。",
+      "signature": "25bf40e6657514bd7ab4ad3c2418f7b21656c84a7275b1ac79ca6928f6d00b58",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "cd55035a97769c271782e3bcc4eb36f60d5ed2cecc96038d9f600edac84459f6": {
+      "case_id": "2021-A03",
+      "event_date": "2026-03-31",
+      "event_key": "hearing-canceled-2026-03-31",
+      "summary": "Philippine Daily Inquirer USA 在 2026-05-27 报道，原定于 2026-03-31 在 Fulton 县法院举行的听证被法官在最后一刻取消，所以该听证没有举行。家属当时期待案件有进展，但仍没有新的审判日期。这则报道已在 known_sources 中，但取消听证这一进展没有记入 known_updates。该文还提到 1 月底的一次听证，涉及国内恐怖主义条款是否过于模糊，但页面没有给出准确日期。",
+      "signature": "25bf40e6657514bd7ab4ad3c2418f7b21656c84a7275b1ac79ca6928f6d00b58",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "814ebbed814d384580e0a774684a228fcf927e60aee0b847481986d234e64129": {
+      "case_id": "2021-A04",
+      "event_date": "2026-03-31",
+      "event_key": "hearing-canceled-2026-03-31",
+      "summary": "Philippine Daily Inquirer USA 在 2026-05-27 报道，原定于 2026-03-31 在 Fulton 县法院举行的听证被法官在最后一刻取消，所以该听证没有举行。家属当时期待案件有进展，但仍没有新的审判日期。这则报道已在 known_sources 中，但取消听证这一进展没有记入 known_updates。该文还提到 1 月底的一次听证，涉及国内恐怖主义条款是否过于模糊，但页面没有给出准确日期。",
+      "signature": "25bf40e6657514bd7ab4ad3c2418f7b21656c84a7275b1ac79ca6928f6d00b58",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "dcc41786fecf09be6fbce68dde629477608054c05f50b11eb72a136a4244300c": {
+      "case_id": "2024-011",
+      "event_date": "",
+      "event_key": "death-date-discrepancy-nov-11-vs-nov-12",
+      "summary": "不同来源对死亡日期的说法不一致：NextShark 和 PetaPixel 写 2024-11-11，NBC News 写在 Bellevue 医院于 11 月 12 日去世，Wikidata 条目写 2024-11-12，共同社只写“本月中旬”。登记中的死亡日期为 2024-11-11。这只是日期核对问题，案件事实没有新进展。建议人工核对警方或法医记录。",
+      "signature": "cdc0804ff8dca8ef6b0bca11b5275d8f27fa3009f8413062eeaad32c2aaf9e10",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "2e9e4265da530e3daefe17f78ed97c0518566a130270edcb84ea43ee6ca46b65": {
+      "case_id": "2024-014",
+      "event_date": "2026-12-18",
+      "event_key": "memorial-moment-of-silence-2026-12-18",
+      "summary": "King County Metro 官方博客在 2026-12-16 公告：2026-12-18 12:18，全机构为 Yim 默哀；司机会在安全处把公交车靠边停下，有轨电车也将暂停服务。这是计划中的纪念活动，没有找到它已经举行的报道。2024-12-18 事发当天 Yim 在执勤。",
+      "signature": "20317fb22e3ca49d6e9528a1599f143a10ac9b129185db2fb9823241bb9555e6",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "49bb6effe561716ea4c96e83742905456e7190981e15a4d24840294ad3d6135e": {
+      "case_id": "2025-001",
+      "event_date": "",
+      "event_key": "store-reopened-after-killing-2025-02",
+      "summary": "Fox 8（2025-02-17）和 WWL 报道，Vu 的家人在她去世后重新开门营业这家超市；店里的价格标签是她亲笔写的，丈夫成为唯一店主。这是登记册此前未收录的社区反应，不是本周新发生的事。",
+      "signature": "2840195ad7a9d4be31b44aba69899b431ea52c240cb7e1bef9ed1d5c88059a05",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "cf54c058ec34bf2e89b6bafa04a47ab3bbb5fd2fa9adca8887d03b3baded3120": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-16",
+      "event_key": "da-interview-no-duty-to-retreat-no-charges-yet",
+      "summary": "据 Law Officer 报道（引述 NewsNation 访谈及纽约邮报、SFist），旧金山地区检察官 Brooke Jenkins 在12月16日（周三）晚的访谈中说：该非执勤 CBP 官员当时被车流“困住”，按加州法律没有退让义务；奎因在约七个街区的过程中说过二十多次要杀他；检方把他按普通公民而非执勤警官的框架评估。她称办公室尚未决定是否起诉；2023年8月奎因的危险驾驶事件被检方视为相关背景。检察官办公室告诉 SFGATE，这些公开说明只是介绍法律标准，并不预示结果，且警方尚未把案件提交给检方做起诉决定。截至12月17日未逮捕、未起诉。以上均为检察官和官员方说法，不是法院认定。",
+      "signature": "b0da48624bc1557dd44dfac697d9b4e2e15500bfab9fb570a684c3f69ac69f35",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "91cd038f30b49f261e6ad8167c1fee35fc0b4996a9a9bf4e5e8aca2484024aa2": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-17",
+      "event_key": "family-retains-attorney-burris-civil-suit",
+      "summary": "据 Mission Local、KRON4 和 Focal News，奎因家属12月17日（周四）宣布聘请民权律师 John Burris。Burris 称奎因的行为“不能正当化”被官员杀死，并与家属一起要求检察官和加州总检察长开展立即、独立的刑事调查。报道称家属正考虑联邦民权及非正常死亡民事诉讼，并计划12月18日上午在旧金山市政厅台阶召开记者会。截至本次搜索没有提起诉讼的报道，召开记者会也只是已预告、尚未核实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "3024cb1d06381c4ee5ac6a532a7bb3b29f75d488fbdfd855889b0d85b034974d": {
+      "case_id": "2026-C01",
+      "event_date": "2026-12-03",
+      "event_key": "juvenile-next-hearing-february-3",
+      "summary": "本轮搜索没有发现新的法律进展。WAVY（Yahoo 转载）、WTKR、WTVR 和 Law&Crime 重复了此前已知的信息：未成年雇员12月3日出庭，法官暂缓作出有罪认定，等候社会背景报告；WAVY 报道下次听证定于“2月3日”（未写年份，已安排、尚未发生）。两名成年被告仍被报道面临二级谋杀指控，没有找到庭审结果。以上均是指控或庭审进展，不是对成年被告的定罪。",
+      "signature": "7833005c287b8381e5cca1f15911ad0e17efa96097947f24b2acbfee43f9e278",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "49318eebbf5ff698ca6dcc165c0952d99ebc4c6f1615b369f569cea5e123a850": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "family-fundraiser-husband-housing-2026-12",
+      "summary": "没有新的法律进展。社区层面的新报道：星岛日报（12月11日）称，余金花的丈夫因无力交租被房东赶走，家属通过 GoFundMe 和媒体为他寻求新住所；世界日报称，家属于12月9日发起募款，截至12月11日已超11万美元；虎嗅（12月17日前后，约1天前）称，截至12月16日已收到23万多美元，并称她是福州马尾人。其子称，款项将用于其丈夫的住所、医疗欠款和丧葬费。这些是社区报道和家属自述，不是法院事实。",
+      "signature": "7a78e4a1f0cb5ba6c572fddfd2e0ed9d8a300be6febe8d85aebc02acb9b68c36",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     }
   },
   "last_success": {
-    "2021-A06": "2026-12-16",
-    "2021-B01": "2026-12-16",
-    "2021-B02": "2026-12-16",
-    "2022-B01": "2026-12-16",
-    "2022-B02": "2026-12-16",
-    "2024-012": "2026-12-16",
-    "2024-013": "2026-12-16",
-    "2024-014": "2026-12-16",
-    "2025-001": "2026-12-16",
-    "2025-002": "2026-12-16",
+    "2021-A06": "2026-12-18",
+    "2021-B01": "2026-12-18",
+    "2021-B02": "2026-12-18",
+    "2022-B01": "2026-12-18",
+    "2022-B02": "2026-12-18",
+    "2024-012": "2026-12-18",
+    "2024-013": "2026-12-18",
+    "2024-014": "2026-12-18",
+    "2025-001": "2026-12-18",
+    "2025-002": "2026-12-18",
     "2025-003": "2026-12-16",
     "2025-004": "2026-12-16",
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-16",
-    "2026-C01": "2026-12-16",
-    "2026-C02": "2026-12-16",
-    "P-2026-01": "2026-12-17"
+    "2026-018": "2026-12-18",
+    "2026-C01": "2026-12-18",
+    "2026-C02": "2026-12-18",
+    "P-2026-01": "2026-12-18",
+    "2024-007": "2026-12-18",
+    "2024-008": "2026-12-18",
+    "2024-009": "2026-12-18",
+    "2024-010": "2026-12-18",
+    "2024-011": "2026-12-18"
   },
   "candidates": {
     "lead-6053663c2c805469": {
