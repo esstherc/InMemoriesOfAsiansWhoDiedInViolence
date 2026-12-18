@@ -239,8 +239,8 @@
       "case_id": "2026-018",
       "event_date": "",
       "event_key": "ethnicity-reports-korea-daily",
-      "summary": "Korea Daily 英文版再次出现两种族裔说法：一篇的标题和正文称她是“Korean-American”，并称 SFUSD 在12月14日向该报确认她是韩国人（Korean）；另一篇称她是“混血，父亲是韩国人”（mixed descent with a Korean father）。这与此前已报告的两篇一致，没有新信息。NBC、Mission Local、KTVU、ABC7 的报道仍只称她是旧金山本地人或其生平，没有写具体族裔。混血背景仍需人工复核。",
-      "signature": "563d62f58dc953902026850a10608cecdfb963fe17feb49754c0500d50238a6f",
+      "summary": "韩文媒体称她是“韩裔/韩国人”（한인）。Korea Daily 12月15日称她是韩国人父亲的混血儿，Nate（12月17日）同样写“韩国裔父亲”。这与已记录的“混血、父亲为韩国人”说法一致，没有新信息。英文本地媒体仍无具体族裔，混血背景仍需人工复核。",
+      "signature": "547e9e3e7df26013d281a8dab7dd7b06ef2d399a713c92236e52dea5b6e55f69",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18"
     },
@@ -689,8 +689,8 @@
       "case_id": "lead-e8cbeb3b8a361208",
       "event_date": "",
       "event_key": "korean-media-ethnicity-attribution-2026-12-17",
-      "summary": "韩国媒体（经向日报、美国韩国日报转引的联合社稿、首尔经济日报英文版）称死者为韩国裔/韩人，但出处是“当地韩文媒体报道”，且部分标题用“韩人推测”。报道称警方未公开其身份，也未将此案定为仇恨犯罪。族裔仍无官方或家属直接表述，不能视为已证实。",
-      "signature": "9702f263fd0e291ffd7e6f037c74f1ed9d3ea16958689de528c8027a3ae08f5c",
+      "summary": "한경 等韩文媒体称，警方没有公布死者身份，是当地韩文媒体称死者为韩国裔；台湾 SETN 称其为“洪民”并称韩裔，出处是《韩国日报》和 LA Local。另有英文页面称洪民是“Korean American”，但转述 Univision。LA Local 称是 MyNewsLA 报道验尸官确认姓名为 Hong Min。族裔仍属转述。",
+      "signature": "c8e4029f111a3958ae5eca65069e3512d2f93a6c456f72f731f836752d5a750a",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
     },
@@ -707,8 +707,116 @@
       "case_id": "P-2026-01",
       "event_date": "",
       "event_key": "community-donations-gofundme-2026-12",
-      "summary": "没有新的法律进展。新浪新闻和微博的帖子称，谷爱凌为余金花及另一名遇害华裔女性的众筹各捐款 1.1 万美元。世界日报报道，余金花的子女发起 GoFundMe 募款。这些是社区和募款报道，不是法院事实。检方对被告的指控仍是已知的 12 月 9 日起诉；下次庭审 1 月 13 日仍是已排定、尚未发生。",
-      "signature": "108db0cf32840ccf8242b8045766f87cf64859d9b6819f74626efd70a0873811",
+      "summary": "家属 GoFundMe 页面当前显示已筹 240,013 美元，目标 25 万美元，较此前报道的 23 万多美元略增。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实，也没有新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-17",
+      "event_key": "detroit-vigil-madison-heights-2026-12-17",
+      "summary": "WDIV（2026-12-18，已打开阅读）报道，密歇根州 Madison Heights 的华人协会在周四（12月17日）晚举行悼念活动，为 Liang 呼吁正义。文章重复已知事实：11月25日遇袭，12月4日去世，三名未成年人被起诉。这是外州的社区悼念，不是法律进展。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "f59c1dce72cb46184d93f1207142dada844f63389e4a0e39ec7a4d748a301e43": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-17",
+      "event_key": "la-korean-association-statement-2026-12-17",
+      "summary": "Korea Daily 报道，LA 韩人会12月17日发表声明，要求彻查85岁韩裔保安之死，并提出这可能是对他报警的报复，也可能是仇恨犯罪。多家韩文媒体称，他于2026-11-28 被殴打，12月13日去世，检方12月15日改以谋杀罪起诉。有报道称他此前已报警，警方约100分钟后才到。此事为指控与社区说法，尚无审判结果。",
+      "signature": "ce72231e89fe850ee6ac88818de15d5ac7a0e86ad569c2e153241cc0a6d4125e",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "21cc5b5bb3ca7d4b96f0978334853acbf2c42a554f2b3ad063d6369d4b3b48a3": {
+      "case_id": "2026-016",
+      "event_date": "",
+      "event_key": "vigil-fort-hamilton-station-2026-12-12",
+      "summary": "X 上的帖子称，社区在 Fort Hamilton 地铁站为 Liang 举行悼念活动。@newyorkers_x 12月8日预告，悼念活动定于12月12日（周六）16:00，在 44街与 Fort Hamilton Parkway 路口。ABC7NY 12月13日发帖称其家人出席了悼念活动。这是社区悼念，不是法律进展；活动具体日期仅有预告，ABC7NY 帖子未写明日期。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "7881a8741baa50efa16d1481bbceb749c7855f7bcb5d22543312a480f0b102d6": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-12",
+      "event_key": "plano-rally-justice-for-jacky-2026-12-12",
+      "summary": "Dallas Texas TV 在 X 上称，12月12日德州 Plano 举行了要求为 Liang 伸张正义的集会。另有帖子称全国70多个城市举行集会和悼念，该说法来自政治类账号，无法核实。均只是社区反应线索，需新闻或官方来源确认。",
+      "signature": "730a62161256a1419950d51588af37da727daec8f12415255f9d019331b77505",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "b2a19ec09c7291caa986aa9fa8963391c5a91f425f08a2f10320cf91e382b9fb": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-10",
+      "event_key": "change-org-petitions-judge-reassignment-2026-12",
+      "summary": "Change.org 上多份请愿书（创建于12月6日至16日）要求更换主审法官、改革少年司法或不释放15岁女孩。二手报道称要求更换成人法院法官的请愿签名已超17万。这属于社区反应，不是法庭记录。一份请愿书称12月7日和10日家事法庭法官驳回了封闭羁押请求，与已记录的 Chan 说法基本相符，但请愿书不能作为法律事实依据。",
+      "signature": "f1562343108b7a13630416926055667f348409b6160298ed2178c3f9502f8475",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "6821a635886875d20ad06c592705ba137b7927b12458cc75a47338466e2a38d2": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "2026-12-16",
+      "event_key": "da-murder-charges-filed-2026-12-16",
+      "summary": "据 ABC7 报道，旧金山地区检察官宣布对一名64岁嫌犯提出两项谋杀、一项谋杀未遂和一项纵火指控。检方称嫌犯持有针对另一名死者的宣言，且与其中一名死者相识。指控仅为指控，尚无判决。Wong 之妹为第三名受害者，因吸入浓烟受伤。动机未定性为仇恨犯罪。",
+      "signature": "05554ad12da0bcc12aa792743f61976e347835c6be01b1bb5788ec613286556f",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "492a70a9fd7a45b25c916b7f5fa749c41e778c0a2caf9a20543b9ce3f2ca50da": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "",
+      "event_key": "family-statement-via-attorney-2026-12-16",
+      "summary": "多家媒体称，家属律师 Kenneth K. Yoo 代表要求匿名的家属发表声明：死者是三个成年子女的父亲、祖父，希望公众关注针对亚裔长者的暴力并要求对被告处以最高刑罚。他还说死者住在科里亚城，退休后兼职做保安。声明未提及族裔。以上是家属经律师转述，案件仍属指控阶段。",
+      "signature": "8ba430ef8374283a30987552e685fbd5edf20ee623b1d3f8b35cdc69499fb1f5",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "df78f22224a4caffc44f9abd2081a4c654d18ddc5b162c00bf8398cfdb670ecd": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "",
+      "event_key": "custody-bail-105000-2026-12-16",
+      "summary": "LA Local 称，县监狱记录显示被告截至周三（12月16日）关押在 Pitchess 北区拘留所，保释金10.5万美元。韩国媒体引述 Radio Korea 也报道了同一数额。此为羁押状态，不是判决；被告尚未定罪，尚无已确认的开庭日期。",
+      "signature": "5a48b50edb010a038a4f85fd5f450a7926317af67ec477bfa856c29385394f6a",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "0c16bb9b3d2ec4f214387cc5634d58d22bf30cdcb3f8aa625bcbbcd77afa655c": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-17",
+      "event_key": "attorneys-say-da-remarks-signal-no-charges",
+      "summary": "Mission Local（12月17日发布）称，四名刑事辩护律师认为，地区检察官 Jenkins 在全国电视节目上的发言显示她不太可能起诉这名非执勤 CBP 官员。文章同时说检察官办公室尚未作出正式决定。这是律师的判断，不是官方决定或法院认定；仍无逮捕或起诉。",
+      "signature": "d7d26c71cb386a8441403134e6948297eac76951ad35ec5549f9fabcdffa9a01",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "6184a690803db1b79640c0ee2287dd59fdd9ef1cd9853fcc86a0d6ffd36e4fb0": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-18",
+      "event_key": "sfpd-town-hall-scheduled-2026-12-18",
+      "summary": "Patch 和 Nate 新闻（引述 LA Times 等）称，警察局长 Lew 定于12月18日（周五）举行居民说明会，通报案件进展。这只是预告，没有找到已举行的报道；仍无逮捕或起诉。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "505c7ad58bebfe7e9c2d3f4717a71a939ccb7a8bd1629b39aa3a300fdfe9f5f0": {
+      "case_id": "2026-018",
+      "event_date": "2026-05-01",
+      "event_key": "license-suspension-lifted-chronicle-report",
+      "summary": "Nate 新闻转述 SF Chronicle：奎因2023年事件后的驾照吊销已于今年5月解除，事发时驾照有效。另有报道说该吊销是2023年事件的后果，两者并不矛盾，但详细日期未核实。这是二手转述，需查 Chronicle 原文。",
+      "signature": "a024ab5d792f32dd48b1a2704723857293e2901c0afb2df01170bf1d62fb13cb",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "46fa4c1963d99f8414f9d94918768e5d9c595ec245cfefbb315572cac3e7e262": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "national-day-of-remembrance-mention-2026-12",
+      "summary": "旧金山公共新闻（SF Public Press）报道旧金山纪念 Jacky Liang 的大型集会时，有发言者把 Jinhua Yu 列为同期遇害的亚裔受害者之一。这属于社区纪念层面的提及，没有新的法律进展；集会具体日期报道中只写“周六”，故不填日期。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
     }
@@ -737,7 +845,10 @@
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
-    "2024-011": "2026-12-18"
+    "2024-011": "2026-12-18",
+    "discovery-news": "2026-12-18",
+    "discovery-community": "2026-12-18",
+    "2026-016": "2026-12-18"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -775,10 +886,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "美国境内暴力致死，不涉及亲密伴侣、警察执法或羁押，在范围内。族裔只见于二手的韩文媒体转述，措辞带“推测”，尚无官方或家属直接表述；姓名写法和死亡日期也需人工核对。不得据此认定为仇恨犯罪。",
+      "scope_note": "事件本身在范围内，但族裔只见于二手媒体转述，没有官方或家属直接表述；姓名写法也未核对，需人工审核。不得据此认定为仇恨犯罪。",
       "seed_urls": [
-        "https://www.khan.co.kr/article/202612172139001/",
-        "https://en.sedaily.com/world/2026/12/18/85-year-old-korean-guard-dies-after-assault-in-la-koreatown"
+        "https://www.hankyung.com/article/2026121897487",
+        "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/"
       ]
     },
     "lead-ed355ab54f649785": {
@@ -819,10 +930,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事件地点和时间在美国、2021年之后，暴力致死，不论动机均纳入。但族裔只见于世界日报的片段，未打开原文核实，也没有英文来源佐证。是否属华裔及具体归属需人工复核。动机未明，不能当作仇恨犯罪。",
+      "scope_note": "事件在美国、2021年之后，暴力致死，不论动机均纳入；起诉说明案件被按谋杀处理。族裔仅见世界日报称 Wong 为华裔，ABC7、KTVU 等英文来源未提族裔，具体归属需人工核实。嫌犯与死者相识，检方称宣言针对另一名死者，没有来源称其为族裔仇恨案。",
       "seed_urls": [
-        "https://www.worldjournal.com/wj/story/121368/9941061",
-        "https://abc7news.com/post/deadly-san-francisco-haight-ashbury-hostage-situation-may-have-unfolded-during-bible-study-neighbors-say/20160181/"
+        "https://abc7news.com/post/eugene-wong-sue-brown-san-francisco-district-attorney-announce-charges-haight-ashbury-bible-study-attack-killed-2/20169283/",
+        "https://www.worldjournal.com/wj/story/121368/9945714"
       ]
     }
   }
