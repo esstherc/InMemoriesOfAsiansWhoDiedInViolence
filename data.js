@@ -25,6 +25,16 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-12-16",
+     "en": "California Attorney General Rob Bonta said San Francisco police and prosecutors were still investigating the fatal shooting, and that opening a state investigation before the local inquiry concluded would be premature. Local prosecutors had not decided whether to file criminal charges.",
+     "zh": "加州总检察长 Rob Bonta 表示，旧金山警方和检方仍在调查这起致命枪击，在当地调查结束前启动州级调查为时过早；当地检方尚未决定是否提出刑事指控。",
+     "stage": "investigation",
+     "src": {
+      "label": "KQED",
+      "url": "https://www.kqed.org/news/12114559/rob-bonta-says-independent-investigation-into-olivia-kim-quinn-killing-would-be-premature"
+     }
+    },
+    {
      "date": "2026-12-14",
      "en": "San Francisco police said they were reviewing witness statements, the shooter’s statement and dash-camera footage that captured the incident. No arrest had been made as of December 14; police said they were working with the district attorney.",
      "zh": "旧金山警方称，正在审查目击者陈述、开枪者陈述，以及拍下事件的行车记录仪影像。截至 12 月 14 日，警方尚未逮捕任何人，并表示正与地区检察官办公室合作调查。",
@@ -46,6 +56,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "KQED",
+     "kind": "local_news",
+     "title": "Rob Bonta Says Independent Investigation Into Olivia Kim Quinn Killing Would Be Premature",
+     "url": "https://www.kqed.org/news/12114559/rob-bonta-says-independent-investigation-into-olivia-kim-quinn-killing-would-be-premature",
+     "date": "2026-12-16",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "San Francisco Police Department",
      "kind": "official",
@@ -117,8 +138,9 @@ window.ASIAN_DATA = {
    "photos": [],
    "ready": true,
    "tally": {
-    "mainstream": 2,
+    "mainstream": 3,
     "mainstream_outlets": [
+     "KQED",
      "Mission Local",
      "San Francisco Standard"
     ],
@@ -128,9 +150,9 @@ window.ASIAN_DATA = {
     "community": [
      "AsAmNews"
     ],
-    "total": 6
+    "total": 7
    },
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-18",
    "archive": null,
    "caseStatus": "active",
    "caseSummary": {
@@ -162,6 +184,19 @@ window.ASIAN_DATA = {
     "zh": "2026 年 11 月 25 日夜里，感恩节前夜，据警方和家属说法，Liang 先生在结束 11 小时的班后，于约 9 点 20 分乘坐北行的 D 线地铁回家。一群青少年先在车厢里、随后在站台上袭击了他。他靠生命维持系统维持了几天，12 月 4 日去世。法医裁定他的死亡为他杀，死因是头部钝力损伤。"
    },
    "updates": [
+    {
+     "date": "2026-12-17",
+     "en": "A Brooklyn Family Court judge allowed a 15-year-old girl charged with misdemeanors in connection with the confrontation to live with her mother in Connecticut under home restrictions while the case continues. She is not accused of taking part in the fatal beating. Her next court date is January 11, 2027.",
+     "zh": "布鲁克林家事法庭准许一名因事发前冲突而面临轻罪指控的 15 岁女孩，在限制外出等条件下回康涅狄格州母亲家居住，案件继续审理。她未被指控参与致命殴打；下次出庭日期为 2027 年 1 月 11 日。",
+     "stage": "bail",
+     "scheduled": "2027-01-11",
+     "court": "Kings County Family Court",
+     "level": "state_trial",
+     "src": {
+      "label": "AP",
+      "url": "https://apnews.com/article/liang-jiecai-brooklyn-subway-beating-9a58db442ec9fdb63732806414518516"
+     }
+    },
     {
      "date": "2026-12-14",
      "en": "A 17-year-old defendant was arraigned on an indictment including second-degree murder. A Brooklyn judge kept the case in adult criminal court and ordered him held without bail. His next court date is February 8, 2027. The charges remain allegations; there has been no conviction.",
@@ -267,6 +302,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "AP",
+     "kind": "national",
+     "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+     "url": "https://apnews.com/article/liang-jiecai-brooklyn-subway-beating-9a58db442ec9fdb63732806414518516",
+     "date": "2026-12-17",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "Newsweek",
      "kind": "national",
@@ -1376,9 +1422,9 @@ window.ASIAN_DATA = {
      "American Bazaar",
      "World Journal"
     ],
-    "total": 95
+    "total": 97
    },
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-18",
    "archive": {
     "en": "A news archive indexed roughly 300 stories about this case from U.S. outlets between November 26 and December 11, 2026. This page links to the ones we could open on the web. The archive count is an estimate made from headlines. The archive also holds transcripts of roughly 30 more television and radio programs whose headlines mention the case; most are multi-topic show rundowns, and they are not listed one by one.",
     "zh": "2026 年 11 月 26 日至 12 月 11 日，一个新闻档案库收录了约 300 篇美国媒体关于此案的报道。本页只列出我们能在网上打开的部分。档案库的数字是根据标题估算的。档案库另收录约 30 档电视和广播节目的文字稿，标题提到了此案，多数是多话题节目的目录，这里没有逐条列出。"
@@ -1500,7 +1546,7 @@ window.ASIAN_DATA = {
     ],
     "total": 6
    },
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-18",
    "archive": null,
    "caseStatus": "active",
    "caseSummary": {
@@ -1932,7 +1978,7 @@ window.ASIAN_DATA = {
     ],
     "total": 28
    },
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-18",
    "archive": {
     "en": "This page links to the reports about this case that we could open on the web. It is a partial list; local and Chinese-language outlets may have covered it further.",
     "zh": "本页列出我们能在网上打开的、与此案相关的报道。这只是部分清单，本地媒体和中文媒体可能还有更多报道。"
@@ -2171,7 +2217,7 @@ window.ASIAN_DATA = {
     ],
     "total": 11
    },
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-18",
    "archive": {
     "en": "This page links to the reports about this case that we could open on the web. It is a partial list; local and Chinese-language outlets may have covered it further.",
     "zh": "本页列出我们能在网上打开的、与此案相关的报道。这只是部分清单，本地媒体和中文媒体可能还有更多报道。"
@@ -9918,6 +9964,12 @@ window.ASIAN_DATA = {
     "tracked": 0
    },
    {
+    "outlet": "KQED",
+    "kind": "local_news",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
     "outlet": "KRON4",
     "kind": "local_tv",
     "cases": 1,
@@ -10129,5 +10181,5 @@ window.ASIAN_DATA = {
    }
   ]
  },
- "generated": "2026-12-16"
+ "generated": "2026-12-18"
 };
