@@ -257,8 +257,8 @@
       "case_id": "2026-C02",
       "event_date": "2026-12-01",
       "event_key": "arraignment-no-bail-next-hearing-2027-01-04",
-      "summary": "没有发现12月2日之后的新进展。KCRA、ABC10、Stocktonia 和 Yahoo（The Record）重复了此前已知的信息：两名被告12月1日在圣华金县高等法院首次出庭，被控谋杀和未遂谋杀，被羁押不得保释，检方称这是帮派相关枪击，受害儿童共九名。Yahoo 转载称两人被控18项重罪，数字此前未记录，仅见于这一来源。下次庭审定于1月4日（Signal Post 称2027年；KCRA 的 Jan. 4 未写年份），已安排、尚未发生。以上均为指控。",
-      "signature": "47cf8b2a262211ace398ce96fce4149475294fef653c9e684d6f7c5c9abcd867",
+      "summary": "12月2日之后未发现新进展。多家媒体重复：两名被告12月1日首次出庭，被羁押不得保释，下次出庭1月4日（Signal Post 写明2027年，8:30，为已排定、尚未发生）。罪名条数各报道不一：KCRA 和 Fox40 称16项，The Record（Yahoo）称18项。以上均为检方指控，不是定罪。",
+      "signature": "1e3bacdcfd70a7a6b6fd402664806f671d90281cd082d6319f9a6039eb270ed7",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18"
     },
@@ -275,10 +275,10 @@
       "case_id": "lead-e8cbeb3b8a361208",
       "event_date": "2026-12-13",
       "event_key": "death-and-murder-charge-2026-12-13",
-      "summary": "一名 85 岁保安于 2026-11-28 晚在 Olympic Boulevard 2800 街区的商场外，因劝阻一名滋事男子被其拳击，倒地后头部撞到混凝土，病危送医，2026-12-13 去世。LAPD 称原先的殴打/虐待老人指控将改为谋杀。嫌疑人被捕后关押，保释金为 10.5 万美元（Radio Korea 引述 LA Local），下次出庭日期为 2027-01-13（已安排，尚未发生）。Radio Korea 引述 LA Local 称，LAPD 表示不按仇恨犯罪调查。此为指控而非定罪。",
-      "signature": "05a2a8eb4475c51287d9df740d60c8eb3340e2b69a99c488690de75f30fde223",
+      "summary": "报道称，85岁保安在科里亚城商场因劝阻骚扰者被一拳击倒，头部撞到水泥地。MyNewsLA 称他12月13日（周日）在医院去世，12月15日（周二）县地检署把所有指控合并为一项谋杀罪。警方未将此案列为仇恨犯罪。以上均为指控，未审判。",
+      "signature": "e188c90100f74b6a4a013afacdad9e72edb5d88708f4d0a269c5fec22019b40f",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "9dba14973f10e8276ace619f5d70915976cd791de93950aab6f7efbacc6a6cde": {
       "case_id": "2024-005",
@@ -491,8 +491,8 @@
       "case_id": "2026-018",
       "event_date": "2026-12-17",
       "event_key": "family-retains-attorney-burris-civil-suit",
-      "summary": "据 Mission Local、KRON4 和 Focal News，奎因家属12月17日（周四）宣布聘请民权律师 John Burris。Burris 称奎因的行为“不能正当化”被官员杀死，并与家属一起要求检察官和加州总检察长开展立即、独立的刑事调查。报道称家属正考虑联邦民权及非正常死亡民事诉讼，并计划12月18日上午在旧金山市政厅台阶召开记者会。截至本次搜索没有提起诉讼的报道，召开记者会也只是已预告、尚未核实。",
-      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "summary": "家属聘请 John Burris 的事已有记录，没有新的法律进展。新增细节：Davis Vanguard 称 Burris 与 BNC Law Offices 的两名律师共同代理，要求地区检察官和加州总检察长立即开展独立刑事调查，并主张以谋杀罪起诉。联邦民权及非正常死亡诉讼仍只是“考虑中”，未见提起诉讼的报道。12月18日上午的记者会仅为预告，未核实是否已举行。以上为家属律师的主张。",
+      "signature": "496a617b95a45040eb8a594b7da14c69b14cbcaa68ed680cc53a9ae1b95a39ea",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
     },
@@ -585,6 +585,132 @@
       "signature": "439b949550f598ab0860108c2a12c59623152de17d0e5c0a0d6a9841ee2f23f7",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
+    },
+    "67eb6e670ff3cf0ee3b0d52388c42c9bae05c0ee339e76382c3325e1c3d1c7fd": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-13",
+      "event_key": "victim-died-murder-charge-filed-2026-12-15",
+      "summary": "MyNewsLA 报道：85岁保安 Hong Min 于11月28日在 Olympic Blvd 的商场被一名27岁男子击打后摔倒头部撞地，伤重后于周日（12月13日）去世。12月15日（周二）洛杉矶县地检将原有的殴打类指控合并改为一项谋杀罪。警方未将其定为仇恨犯罪。以上为指控，不是判决。",
+      "signature": "f6dc50f27597601f2894bb01bf43034c8b30d193ce8833eddff18809d7910f26",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "96323bcee9d76d2b32bbd082ce8b49e1954f9ecb1401dcbada318bf1dad15965": {
+      "case_id": "P-2026-01",
+      "event_date": "2026-12-09",
+      "event_key": "grand-jury-indictment-first-degree-murder-2026-12-09",
+      "summary": "曼哈顿地检12月9日宣布，大陪审团起诉被告，新增一级谋杀罪，另有二级谋杀、未遂谋杀、一级入室盗窃等指控。CBS New York 报道被告当天作无罪答辩，继续羁押，下次出庭为1月13日（报道未写年份，已安排、尚未发生）。以上为指控，不是定罪。",
+      "signature": "a21194d3f1cabfdff78722dcce7007ae2b1fbab1721812075e520e62e512211e",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "7be06806b20e9f4f4f704f6276dfee7416cb786bc09efcfec11aea15695a99ca": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "grand-jury-indictment-three-counts-first-degree-murder-next-hearing-2027-01-15",
+      "summary": "皇后区地检宣布，大陪审团以多项罪名起诉被告，包括三项一级谋杀，指控其在法拉盛按摩店杀害39岁的 Shao Ling Huang。The Standard 报道，被告被无保释羁押，下次出庭日期为2027-01-15（已安排、尚未发生）。以上为指控。起诉日期的具体日期以地检页面为准，此处未核对。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "7ee1c85be2f9ec7265db7ffbb21c5cf5f1965e7f27683244395f4fe9af2887fa": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "ethnicity-chinese-language-media-huayi-conflict",
+      "summary": "阿波罗新闻网（12月16日）称奎因是“华裔”，文学城（12月17日）称“亚裔”，二者都没有引用说明族裔的来源。这与 Korea Daily 已记录的“韩裔”及“混血、父亲为韩国人”说法不一致。文学城还推测开枪者的族裔，但承认警方未确认，这不能作为证据。",
+      "signature": "cfa7c073be26df8180948a92f7be207fb3f2fc53d62478131ed907a776021fae",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "927ea1fc2b5bfb7163165004bbb13c3b19a46e2bd4e96ec7c0b5a3ae21187646": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "2026-12-11",
+      "event_key": "haight-hostage-standoff-fire-homicide-2026-12-11",
+      "summary": "12月11日晚，旧金山 Haight-Ashbury 一处住宅发生人质对峙和火灾。警方称一名女子被刺死；屋主71岁的 Eugene Wong 遭钝器重击，于12月12日在医院不治。警员开枪击伤嫌犯，嫌犯身份、动机和指控均未公布。世界日报称 Wong 是华裔；英文报道的片段未提及族裔。",
+      "signature": "d9fbd35b6895d8cd7c22d4bd102f2c060cc2b9758c4adc67bd7cf0976d651ae1",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "0560ab3f94f903a45dacdce8c0d6b2c016b63b66381a9e447f8b33ed1a033b82": {
+      "case_id": "lead-522f8f415c7c40ed",
+      "event_date": "2026-11-20",
+      "event_key": "excluded-former-partner-shooting-2026-11-20",
+      "summary": "美洲中央日报11月24日援引 ABC7 Chicago 和 NBC5 报道，22岁的 Kaitlyn Kim Lee 于11月20日在伊利诺伊州 Glen Ellyn 一处住宅中枪身亡。报道称嫌疑人是她的前男友，在警方追捕时死亡，据信为自杀。该报称她是韩裔，原因是前伴侣暴力，列为排除线索。",
+      "signature": "07a19c6162ce5025a9334820b760cc6b60414fde91e9fa38656f0a6d073761b0",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "ce26c0d14c64133adf3db361e886be664eafeef24172116efa174f969a2fc129": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-16",
+      "event_key": "editorial-korea-daily-investigation-fairness-2026-12-16",
+      "summary": "没有新的法律进展。Korea Daily 12月16日的社论称她是50多岁的韩裔女性，批评警方尚未逮捕或公布这名非执勤 CBP 官员的身份，并呼吁公正调查。AsAmNews 12月15日报道，数百人在集会上要求独立调查。社论属意见，只能说明该报的立场，不是事实认定。",
+      "signature": "431aff89c4b092c682c7f926ef966c1b32a210654ea74ba5b44fbbb15b25a089",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "575fa71df65b98617270ac0d271b0120acef67f75693046886b5bea9045c8c3a": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-17",
+      "event_key": "la-korean-american-federation-hate-crime-statement-2026-12-17",
+      "summary": "SBS（12月18日）报道，洛杉矶韩裔联盟12月17日发表声明，谴责这起袭击和死亡，提出可能是仇恨犯罪并要求严惩，还要求增加警力。SBS 另一篇称警方未将其列为仇恨犯罪，并称死者曾在袭击前四小时报警，警方据报晚到。这些是团体和媒体说法，不是官方认定。",
+      "signature": "ef2a9b72f90745f171746cbd14ec43d2fa604b1aa781a4d104ffe25c783891b0",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "b1a8876a88e102085760f839b46ea2c07f03a42d1a520886694b52227a53c44d": {
+      "case_id": "2026-017",
+      "event_date": "2026-12-04",
+      "event_key": "indictment-first-degree-murder-next-court-2027-01-15",
+      "summary": "皇后区地检官 Katz 在12月4日宣布，大陪审团以一级谋杀、性侵犯、抢劫等罪名起诉该嫌疑人。GSM Global News 称他当天在皇后区最高法院受审讯，被不保释羁押，下次出庭日期为2027-01-15（已安排，尚未发生）。以上均为指控，未判决。",
+      "signature": "832b3d2a0801f69224674fdab656dd0d3d058870c189e6bb27431ce320adbd6e",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "8f53ba6c759b2f32e6ac30730da45515b0e7d9c1c0bb87d6eafb376b1a543e62": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-15",
+      "event_key": "rally-city-hall-2026-12-15",
+      "summary": "Mission Local 和 ABC7 报道，12月15日（周二）数百人在市政厅外集会。其丈夫 Fred Quinn 呼吁逮捕并起诉开枪官员，家属和支持者要求独立调查。这是社区回应，不是法律进展。12月18日上午的记者会仍只是预告，未核实是否已举行。",
+      "signature": "d018606cec87227f325c0a7a2d101de3e58ad172b1b8e406cadd5931a41c143b",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "10ef998804456f35e27c614ca6077dae8d5e94f85cb1658497068499cbbc2091": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-17",
+      "event_key": "social-posts-eileen-gu-criticism-2026-12-17",
+      "summary": "X 上的公开帖子（社交线索，不能证明事实）：CGTN America 称当局尚未认定种族动机；12月17日 Charlotte Harpur 的帖子链接了关于 Eileen Gu 对其死亡的回应遭批评的文章。这些只是社交媒体和社区反应，不是新的法律进展。",
+      "signature": "e179d68471e051e556ba715e4a11b287432977d89c23f115c1e24f80f8e4e236",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "9522f4e1c2645a8ab7d4bf8f01b8fe660db7f0bee66e402219626b7d155c9ec8": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "",
+      "event_key": "korean-media-ethnicity-attribution-2026-12-17",
+      "summary": "韩国媒体（经向日报、美国韩国日报转引的联合社稿、首尔经济日报英文版）称死者为韩国裔/韩人，但出处是“当地韩文媒体报道”，且部分标题用“韩人推测”。报道称警方未公开其身份，也未将此案定为仇恨犯罪。族裔仍无官方或家属直接表述，不能视为已证实。",
+      "signature": "9702f263fd0e291ffd7e6f037c74f1ed9d3ea16958689de528c8027a3ae08f5c",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "6897bfdc7ba071bad24f4391aec4f79daeb7f3bca53b0f767bc5b8f49c8fef18": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-17",
+      "event_key": "legal-analysis-2023-footage-relevance-2026-12-17",
+      "summary": "Mission Local 的法律分析称，受访律师认为 2023 年的路怒事件在法律上基本无关紧要，因为开枪的官员当时并不知道她的过往。文章重申检察官 Jenkins 的说法：正当防卫是评估的关键。SFGATE 称检察官办公室说警方尚未把案件提交做起诉决定。仍无逮捕或起诉。这些是律师和官员的说法，不是法院认定。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "ee586d01d82058714e8279e87103108834693240a5221e265e55797c2ae49446": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "community-donations-gofundme-2026-12",
+      "summary": "没有新的法律进展。新浪新闻和微博的帖子称，谷爱凌为余金花及另一名遇害华裔女性的众筹各捐款 1.1 万美元。世界日报报道，余金花的子女发起 GoFundMe 募款。这些是社区和募款报道，不是法院事实。检方对被告的指控仍是已知的 12 月 9 日起诉；下次庭审 1 月 13 日仍是已排定、尚未发生。",
+      "signature": "108db0cf32840ccf8242b8045766f87cf64859d9b6819f74626efd70a0873811",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     }
   },
   "last_success": {
@@ -643,20 +769,16 @@
     },
     "lead-e8cbeb3b8a361208": {
       "id": "lead-e8cbeb3b8a361208",
-      "name": "Hong Min（姓名次序待核；韩文报道亦作“民某”，英文报道称 Mr. Min）",
+      "name": "Hong Min（姓名次序待核；韩文报道作“민 모 씨/民某”）",
       "place": "Los Angeles (Koreatown), CA",
       "incident": "2026-11-28",
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "属于美国境内暴力致死，不涉及亲密伴侣、警察执法或羁押，在范围内。但英文报道（KTLA、CBS LA、LA Times Now）未写明受害者族裔。族裔只见于韩文媒体摘要（Seoul Shinmun、Special Times 称“한인”），且来自转述，尚未打开原页核实。姓名写法也有出入。需人工核对族裔、姓名及死亡日期。不应据此认定为仇恨犯罪。",
+      "scope_note": "美国境内暴力致死，不涉及亲密伴侣、警察执法或羁押，在范围内。族裔只见于二手的韩文媒体转述，措辞带“推测”，尚无官方或家属直接表述；姓名写法和死亡日期也需人工核对。不得据此认定为仇恨犯罪。",
       "seed_urls": [
-        "https://www.radiokorea.com/news/article.php?uid=512702",
-        "https://radiokorea.com/news/article.php?uid=512783",
-        "https://ktla.com/news/local-news/85-year-old-security-guard-dies-la-assault/",
-        "https://www.cbsnews.com/losangeles/news/85-year-old-koreatown-security-guard-dies-punch/",
-        "https://www.seoul.co.kr/news/international/USA-amrica/2026/12/17/20261217500074",
-        "https://www.specialtimes.co.kr/news/articleView.html?idxno=499380"
+        "https://www.khan.co.kr/article/202612172139001/",
+        "https://en.sedaily.com/world/2026/12/18/85-year-old-korean-guard-dies-after-assault-in-la-koreatown"
       ]
     },
     "lead-ed355ab54f649785": {
@@ -687,6 +809,20 @@
       "seed_urls": [
         "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
         "https://spectrumlocalnews.com/us/snplus/public-safety/2026/12/18/family-local-leaders-to-mourn-chinese-chef-fatally-beaten-in-subway-at-funeral"
+      ]
+    },
+    "lead-d178baee9c998f5c": {
+      "id": "lead-d178baee9c998f5c",
+      "name": "Eugene Wong（黃尤金，据世界日报）",
+      "place": "San Francisco (Haight-Ashbury), CA",
+      "incident": "2026-12-11",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "事件地点和时间在美国、2021年之后，暴力致死，不论动机均纳入。但族裔只见于世界日报的片段，未打开原文核实，也没有英文来源佐证。是否属华裔及具体归属需人工复核。动机未明，不能当作仇恨犯罪。",
+      "seed_urls": [
+        "https://www.worldjournal.com/wj/story/121368/9941061",
+        "https://abc7news.com/post/deadly-san-francisco-haight-ashbury-hostage-situation-may-have-unfolded-during-bible-study-neighbors-say/20160181/"
       ]
     }
   }
