@@ -1,4 +1,4 @@
-name: Daily case research
+name: Case research
 
 on:
   schedule:
@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'plan = no API calls; smoke = one live case; daily = full research'
+        description: 'plan = no API calls; smoke = one live case; daily = recent cases; monthly = all cases'
         type: choice
-        options: [plan, smoke, daily]
+        options: [plan, smoke, daily, monthly]
         default: plan
   push:
     paths:
@@ -38,7 +38,7 @@ jobs:
           python-version: '3.12'
       - name: Test evidence gates and incremental state
         run: python -m unittest discover -s research-agent -p 'test_*.py' -v
-      - name: Plan daily coverage without network or API credentials
+      - name: Plan scheduled coverage without network or API credentials
         run: python research-agent/run.py --dry-run --output .research-output
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
@@ -84,7 +84,7 @@ jobs:
             echo 'Unable to inspect state branch; refusing to reset research history.' >&2
             exit "$result"
           fi
-      - name: Search news, public social posts and all known cases
+      - name: Search news, public social posts and due cases
         id: search
         env:
           MODEL_API_KEY: ${{ secrets.MODEL_API_KEY }}
@@ -93,6 +93,8 @@ jobs:
         run: |
           if [ "$RESEARCH_MODE" = "smoke" ]; then
             python research-agent/run.py --smoke --state .research-output/smoke-state.json --output .research-output
+          elif [ "$RESEARCH_MODE" = "monthly" ]; then
+            python research-agent/run.py --monthly --state .research-state/state.json --output .research-output
           else
             python research-agent/run.py --state .research-state/state.json --output .research-output
           fi
@@ -105,7 +107,7 @@ jobs:
           git -C .research-state config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C .research-state add -- state.json
           if ! git -C .research-state diff --cached --quiet; then
-            git -C .research-state commit -m "Update daily research state ${GITHUB_RUN_ID}"
+            git -C .research-state commit -m "Update research state ${GITHUB_RUN_ID}"
             git -C .research-state push origin HEAD:refs/heads/research-state
           fi
       - name: Save report and evidence for review

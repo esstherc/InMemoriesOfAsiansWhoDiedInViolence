@@ -9,6 +9,8 @@
   "timezone": "Asia/Shanghai",
   "overlap_days": 3,
   "initial_lookback_days": 7,
+  "recent_case_days": 90,
+  "monthly_lookback_days": 35,
   "batch_size": 5,
   "max_requests": 16,
   "max_tool_calls_per_request": 16,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily research runner. --dry-run plans coverage without credentials or network."""
+"""Research runner. --dry-run plans coverage without credentials or network."""
 import argparse
 import json
 import os
@@ -18,6 +18,7 @@ def main(argv=None, research=None):
     parser.add_argument("--output", type=Path)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--smoke", action="store_true", help="Check live search for one watchlist case; use isolated state")
+    parser.add_argument("--monthly", action="store_true", help="Include older cases outside the first of the month")
     args = parser.parse_args(argv)
     repo = args.repo.resolve()
     config = read_json(repo / "research-agent/config.json")
@@ -28,7 +29,7 @@ def main(argv=None, research=None):
     if state.get("version") != 1:
         raise ValueError("Unsupported state version")
     registry = load_registry(repo, config, state)
-    tasks = plan_tasks(registry, config, state, today)
+    tasks = plan_tasks(registry, config, state, today, monthly=args.monthly)
     if args.smoke:
         person = next((p for p in registry if p["id"] == "watch-olivia-kim-quinn"), registry[0])
         tasks = [{"id": "smoke-live-search", "since": (today.replace(day=1)).isoformat(),
@@ -59,7 +60,7 @@ def main(argv=None, research=None):
                  "assigned_ids": [p["id"] for p in task["people"]], "limitations": []}
         run["tasks"].append(entry)
         if index >= config["max_requests"]:
-            entry["detail"] = "Daily request limit reached; coverage will be retried next run."
+            entry["detail"] = "Request limit reached; coverage will be retried on its next scheduled run."
             persist()
             continue
         prior = list(state.get("seen", {}).values())

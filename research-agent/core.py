@@ -64,24 +64,38 @@ def search_start(today, last_success, initial_days, overlap):
     return start
 
 
-def plan_tasks(registry, config, state, today):
+def plan_tasks(registry, config, state, today, monthly=False):
     """Failed tasks keep their watermark so the next run covers the missed interval."""
     tasks = []
     watermarks = state.get("last_success", {})
+    recent_days = config.get("recent_case_days", 90)
+    if not isinstance(recent_days, int) or recent_days < 1:
+        raise ValueError("recent_case_days must be positive")
+    recent, older = [], []
+    for person in registry:
+        incident = person.get("incident") or person.get("died") or ""
+        try:
+            age = (today - date.fromisoformat(incident)).days
+        except ValueError:
+            age = 0  # Undated leads need prompt follow-up.
+        (recent if age <= recent_days else older).append(person)
     for spec in config["discovery_tasks"]:
         start = search_start(today, watermarks.get(spec["id"]), config["initial_lookback_days"], config["overlap_days"])
         if today.weekday() == 0:
             start = min(start, today - timedelta(days=30))
         tasks.append({**spec, "since": start.isoformat(), "until": today.isoformat(), "people": [],
-                      "known_people": [{"id": p["id"], "name": p["name"], "place": p["place"]} for p in registry]})
-    # Prioritize cases that have not been searched recently; all are still scheduled.
-    people = sorted(registry, key=lambda p: (watermarks.get(p["id"], ""), p["id"]))
+                      "known_people": [{"id": p["id"], "name": p["name"], "place": p["place"]} for p in recent]})
+    # Older cases run on the first day of each month, or on an explicit monthly run.
+    people = recent + (older if monthly or today.day == 1 else [])
+    people = sorted(people, key=lambda p: (watermarks.get(p["id"], ""), p["id"]))
     batch_size = config["batch_size"]
     if not isinstance(batch_size, int) or batch_size < 1:
         raise ValueError("batch_size must be positive")
     for i in range(0, len(people), batch_size):
         batch = people[i:i + batch_size]
-        start = min(search_start(today, watermarks.get(p["id"]), config["initial_lookback_days"], config["overlap_days"]) for p in batch)
+        start = min(search_start(today, watermarks.get(p["id"]),
+                                 config.get("monthly_lookback_days", 35) if p in older else config["initial_lookback_days"],
+                                 config["overlap_days"]) for p in batch)
         tasks.append({"id": f"followup-{i // batch_size + 1:02d}", "since": start.isoformat(), "until": today.isoformat(),
                       "instruction": "Search EVERY supplied person for new developments. Run a separate name query for each ID, plus alias/event searches as needed. Compare against known updates and prior findings. Also search without date restrictions for previously missed updates.",
                       "people": batch})
@@ -235,7 +249,7 @@ def markdown_text(value):
 
 
 def render_report(run):
-    out = [f"# 每日案件检索 · {run['date']}", "", f"运行状态：{run['status']}。已完成 {run['completed_tasks']}/{run['planned_tasks']} 个检索任务。",
+    out = [f"# 案件检索 · {run['date']}", "", f"运行状态：{run['status']}。已完成 {run['completed_tasks']}/{run['planned_tasks']} 个检索任务。",
            "", "以下为待核验研究材料，不自动写入纪念网站。公开社媒检索不涵盖私密、登录限定或未被索引的内容。", ""]
     for kind, title in (("new_case", "新案件线索"), ("update", "已有案件新进展"), ("coverage_only", "新增报道（无新进展）"), ("excluded_lead", "范围外／暂存线索")):
         out += [f"## {title}", ""]

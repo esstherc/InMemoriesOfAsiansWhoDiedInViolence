@@ -25,7 +25,7 @@ def finding(**changes):
 class CoreTests(unittest.TestCase):
     def setUp(self):
         self.today = date(2026, 12, 15)
-        self.person = {"id": "case-1", "name": "Example Person", "place": "Example, CA"}
+        self.person = {"id": "case-1", "name": "Example Person", "place": "Example, CA", "incident": "2026-12-01"}
         self.task = {"id": "followup-01", "people": [self.person]}
         self.result = {"task_complete": True, "checked_case_ids": ["case-1"], "limitations": [], "findings": [finding()]}
         self.config = {"batch_size": 1, "initial_lookback_days": 7, "overlap_days": 3,
@@ -104,11 +104,16 @@ class CoreTests(unittest.TestCase):
             self.assertFalse(people[0]["ready"])
             self.assertEqual(people[1]["name"], "Olivia Kim Quinn")
 
-    def test_all_people_planned_daily_even_with_old_incident(self):
-        people = [{"id": str(i), "name": f"Person {i}", "place": "US"} for i in range(43)]
+    def test_recent_daily_and_older_monthly(self):
+        people = [{"id": str(i), "name": f"Person {i}", "place": "US", "incident": "2021-03-16"} for i in range(43)]
+        people.append(self.person)
         self.config["batch_size"] = 5
         tasks = plan_tasks(people, self.config, {}, self.today)
-        self.assertEqual({p["id"] for t in tasks for p in t["people"]}, {p["id"] for p in people})
+        self.assertEqual({p["id"] for t in tasks for p in t["people"]}, {"case-1"})
+        self.assertEqual(len(tasks[0]["known_people"]), 1)
+        monthly = plan_tasks(people, self.config, {}, date(2027, 1, 1))
+        self.assertEqual({p["id"] for t in monthly for p in t["people"]}, {p["id"] for p in people})
+        self.assertEqual(plan_tasks(people, self.config, {}, self.today, monthly=True)[1]["since"], "2026-11-10")
 
     def test_monday_discovery_backfill(self):
         monday = date(2026, 12, 14)
