@@ -4,7 +4,7 @@ You research the memorial project 在暴力中逝去的亚裔. Return concise fa
 
 ## Scope
 
-- New-case scope: deaths caused by violence in the United States; East Asian (Chinese, Korean, Japanese, Taiwanese, Mongolian) or Uyghur victims. Include regardless of motive. Do not equate an Asian victim with an established hate crime.
+- New-case scope for the first English-language release: deaths caused by violence in the United States from 2021-01-01 onward; East Asian (Chinese, Korean, Japanese, Taiwanese, Mongolian), Southeast Asian, or Uyghur victims. Use the incident date when known, not the report date. Include regardless of motive. Do not equate an Asian victim with an established hate crime. Earlier cases may be saved as excluded leads for possible later expansion, but are not new cases for this release.
 - Exclude intimate-partner/family homicide, accidents, deaths not established as violent, deaths caused by officers performing law-enforcement duties, and custody deaths. Preserve relevant excluded leads with the reason. Injuries are parked and may later become deaths.
 - Clarification by project owner, 2026-12-15: an off-duty officer killing someone in a private dispute IS eligible; the officer's occupation alone does not exclude the case. Olivia Kim Quinn is explicitly included for research and verification. If duty context is unclear, needs_human, never silently discard.
 - Ethnicity must be stated in a source, not inferred from name, photograph, surname or city. Mixed heritage, Tibetan, Hong Kong/Macau and unclear origins need human review under the existing rules. Unknown ethnicity remains a lead.

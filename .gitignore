@@ -12,3 +12,4 @@ research-agent/local/
 .research-output/
 editor/local/
 *.draft.json
+_site/
