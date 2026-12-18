@@ -9,7 +9,8 @@
       intro: function (n) { return [
         "More than " + Math.floor((n - 1) / 10) * 10 + " Asian people have been killed in the United States since 2021.",
         "They were fathers and mothers who worked hard to support entire families, sons and daughters their parents were proud of, pillars of their communities, trusted friends. They were shop owners, chefs, dentists, attorneys, photographers\u2026 Some were shot at work, in their stores, spas and trucks; some were stabbed in their homes or workplaces; some were beaten to death on the street; some were pushed in front of a train or beaten to death on a subway platform on their way home from late shifts.",
-        "This site remembers their lives and records how their cases move forward."
+        "This site remembers their lives and records how their cases move forward.",
+        "The biographical details and case accounts on this site are based on news reports and GoFundMe pages."
       ]; },
       mark: "Asian Lives Lost to Violence", markShort: "Asian Lives", bless: ["May they rest in peace.", "May this society be free of violence."],
       hero: "In Memory of Asians Who Died in Violence",
@@ -52,7 +53,8 @@
       intro: function (n) { return [
         "2021 年以来，在美国被杀害的亚裔已超过 " + Math.floor((n - 1) / 10) * 10 + " 人。",
         "他们是辛勤工作、撑起一个家的父亲或母亲，是让父母骄傲的儿子或女儿，是社区的支柱，是值得信赖的朋友。他们是店主、厨师、牙医、律师、摄影师……然而，他们有的在工作中、在门店里被枪杀；有的在家中或工作场所被刺死；有的在街头、在地铁站被殴打致死……",
-        "谨以此网站纪念他们的生命，追踪案件推进。"
+        "谨以此网站纪念他们的生命，追踪案件推进。",
+        "本站的人物生平与案件经过根据新闻报道和 GoFundMe 筹款页面整理。"
       ]; },
       mark: "纪念在暴力中逝去的亚裔", markShort: "亚裔生命", bless: ["愿逝者安息。", "愿这个社会不再有暴力。"],
       hero: "纪念在暴力中逝去的亚裔",
