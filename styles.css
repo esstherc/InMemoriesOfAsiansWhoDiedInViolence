@@ -197,7 +197,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .updates p { margin: 0 0 0.25rem; }
 .updates .src { font-size: 0.875rem; }
 .case-summary { margin: 1.5rem 0; padding: .1rem 0 .1rem 1.25rem; border-left: 1px solid var(--candle); }
-.case-asof, .case-detail { display: block; color: var(--muted); font-size: .9rem; line-height: 1.6; }
+.case-detail { display: block; color: var(--muted); font-size: .9rem; line-height: 1.6; }
 .case-summary strong { display: block; margin: .25rem 0; color: #fff1d6; font: 400 1.5rem/1.4 var(--serif); }
 .case-line li, .case-line li:last-child {
   position: relative; padding: .95rem 0 .95rem 1.65rem; border: 0; overflow-wrap: anywhere;

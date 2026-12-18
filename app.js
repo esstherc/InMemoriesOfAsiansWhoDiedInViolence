@@ -281,12 +281,10 @@
     }
     let summary = "";
     if (manual) {
-      summary = '<div class="case-summary"><span class="case-asof">' +
-        (zh ? "案件摘要" : "Case summary") + '</span><strong>' + esc(manual) + '</strong></div>';
+      summary = '<div class="case-summary"><strong>' + esc(manual) + '</strong></div>';
     } else if (current) {
-      summary = '<div class="case-summary"><span class="case-asof">' +
-        (zh ? "据 " + date(current.date) + " 的记录" : "Case update · " + date(current.date)) +
-        '</span><strong>' + esc(label("stage", current.stage)) + '</strong>' + details(current) + '</div>';
+      summary = '<div class="case-summary"><strong>' + esc(label("stage", current.stage)) +
+        '</strong>' + details(current) + '</div>';
     }
     const rows = updates.map(u => {
       const stage = label("stage", u.stage);
