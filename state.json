@@ -68,10 +68,10 @@
       "case_id": "lead-6053663c2c805469",
       "event_date": "2026-12-14",
       "event_key": "subway-beating-death-adult-court-2026-12-14",
-      "summary": "这位 42 岁的中国籍厨师于 2026-11-25 在布鲁克林地铁站台被三名未成年人殴打，2026-12-04 在医院去世。据 AP/PBS，法官于 2026-12-14 裁定 17 岁被告按成年人受审。Fox News 称一名被告当天作无罪答辩，案件留在成人法庭。NBC 报道，纽约市长称目前没有证据表明这是仇恨犯罪。此为研究草稿，不是已核实的仇恨犯罪结论。",
-      "signature": "3e353424ab44c9e0afd90c96ada5ef6e1d42f7b5bcce5ab22f7219e51bb50e55",
+      "summary": "这与 2026-016 是同一案件的重复登记。2026-12-14 听证的新报道（ETtoday、联合新闻网、NBC New York）重复已知事实：17 岁被告作无罪答辩，案件留在成人法院，下次出庭 2027-02-08；检方当庭播放监控视频。此外，12-17 与 12-18 的新进展（15 岁少女获释、下次家事法庭 2027-01-11、葬礼）已记在 2026-016 下。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-18"
     },
     "bbd02c604360c9a89e0d39d006259f96a7f7175e0adf8d2f0992a1c99e0a640f": {
       "case_id": "lead-0c1ac343071eaaf1",
@@ -513,6 +513,78 @@
       "signature": "7a78e4a1f0cb5ba6c572fddfd2e0ed9d8a300be6febe8d85aebc02acb9b68c36",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
+    },
+    "3e9cd71a56791e59884377352dd0630d78c69d3cac434d27751a9a9ce0f80354": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-17",
+      "event_key": "family-court-15yo-released-2026-12-17",
+      "summary": "2026-12-17，布鲁克林家事法庭法官裁定，涉案的 15 岁少女释放到母亲监护下，附带定期报到、居家教学和电子监督等条件，并禁止其本人及家人联系死者家属。报道称，她被指控的是未遂袭击、威胁和逃票等轻罪，未被指控参与致命殴打；检方（市法务局）反对释放。这是家事法庭程序中的指控，不是定罪。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "63a66336dba4c930f9b9a7ce460556b90a02fcb6aa65bef18ba5cdd6e03ae60e": {
+      "case_id": "2026-016",
+      "event_date": "",
+      "event_key": "family-court-next-hearing-2027-01-11",
+      "summary": "预定程序：13 岁和 15 岁两名少年被告在布鲁克林家事法庭的下次出庭日期是 2027-01-11（预定，尚未发生）。ABC7 称 13 岁少年需亲自出庭，上午 10:30；市法务局称两人案件都在该日继续。此前各方曾预期这两案的事实认定听证（相当于审判）会更早开始，但检方获准延期。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "7864698efc416e335ddd56df614e17ead1811ad41da1bda342bc28b93daaed34": {
+      "case_id": "2026-016",
+      "event_date": "",
+      "event_key": "family-court-13yo-locked-detention-denied",
+      "summary": "Fox 5 报道，在家事法庭的一次听证中，13 岁少年获准缺席，法官驳回了检方将其转入封闭式羁押的请求；他仍在团体之家，面临两项二级谋杀和一项过失杀人指控，初始最高拘禁期 18 个月。这与已记录的 Stephen Chan 说法大体一致，但 Chan 的发帖日期（12-10）与 Fox 5 报道的“周四”听证日期有出入，具体日期需核对。",
+      "signature": "a82732da2f376e167fba63fe04abb7a37c896b9cdac8d4f2413fed71d39e3cc9",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "bc79039071f9b27e128aab09f2182da45ccadacb91d01a2663f31e5060a0021c": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-18",
+      "event_key": "funeral-2026-12-18",
+      "summary": "2026-12-18，梁杰财的葬礼在布鲁克林 Wan Shou Funeral Home 举行：早上公众吊唁，上午追悼会有官员致辞，随后计划安葬在 Staten Island 的 Moravian Cemetery。Yahoo 的实况摘要和路透社图片说明显示仪式已开始；墓地安葬为计划安排，本次未见到已完成的报道。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "5b9e70ead0fc07d9addf6d9e1dcf1615e6cad2d0e13f3dc129cfc0cdfcca0657": {
+      "case_id": "lead-ae9250feee5574b7",
+      "event_date": "2026-12-18",
+      "event_key": "funeral-2026-12-18",
+      "summary": "与上一条同一案件的悼念活动：2026-12-18 葬礼在布鲁克林举行，计划安葬于 Staten Island。NPR 也报道了 Fort Hamilton Parkway 站的临时纪念和社区的悲痛情绪。此为悼念和社区反应，不构成仇恨犯罪认定。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "1157d91bfbfc2e153e7c05d9a73aa6f063c567d9a91377c674b8c5bbe6c16c6c": {
+      "case_id": "lead-0c1ac343071eaaf1",
+      "event_date": "2026-12-03",
+      "event_key": "ethnicity-source-found-2026-12-03",
+      "summary": "此前的族裔证据缺口有所缓解：Documented NY（独立新闻机构）在 2026-12-03 称她是 62 岁的“Chinese immigrant”；World Journal 称她为“華裔婦女”，星岛日报称“華裔移民”。另有名字变体：Jin Yu、Yu Jin、Jinhua Yu、Jin Hua Yu、余金花、余金、余金華。建议人工确认族裔措辞（“华裔”与“中国公民/移民”）后再更新状态。",
+      "signature": "ec9a83b977dc794d591fb32c98612f9e49b4db92d9e6a00d93692e1cff4b83ad",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "77dfc3607283180e2e75612d75d9c6d16dd74e2e8830f59b6217c381e922da74": {
+      "case_id": "lead-0c1ac343071eaaf1",
+      "event_date": "2026-12-09",
+      "event_key": "next-hearing-2027-01-13",
+      "summary": "CBS New York 报道，被告在 2026-12-09（周三）出庭，对升级后的一级谋杀等指控作无罪答辩，仍被羁押；下次出庭日期是 2027-01-13（预定，尚未发生）。World Journal 称起诉书共 19 项罪名。这些仍是指控，尚无定罪。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "d2f14db953c00570e42c4cf60e289056419eb0a3d51855b3cb2e2612efbd75e0": {
+      "case_id": "2026-017",
+      "event_date": "2026-12-04",
+      "event_key": "indictment-arraignment-2026-12-04",
+      "summary": "未发现新的法律进展。新报道（Fox News 评论、Substack 评论、GSM 等聚合站）仅重复已知事实：2026-12-04 的起诉和提审，下次出庭 2027-01-15。Queens DA 新闻稿的摘要没有写明她的族裔；称她是华人的来源有 The Standard、World Journal（華女）、Fox News 评论文章。GSM 称善款超过 38 万美元，属于聚合站和筹款信息，不能单独证实案件。",
+      "signature": "439b949550f598ab0860108c2a12c59623152de17d0e5c0a0d6a9841ee2f23f7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     }
   },
   "last_success": {
@@ -550,12 +622,9 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "在美国因暴力致死，多个来源称他是中国移民或中国公民，属中国（东亚）受害者。不论动机均可收录，目前未确立仇恨犯罪。被告均为未成年人，未列出姓名。伤后于 2026-12-04 死亡，不属于官员执法或羁押死亡。",
+      "scope_note": "同 2026-016；重复登记，建议合并。",
       "seed_urls": [
-        "https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court",
-        "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-        "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
-        "https://foxnews.com/live-news/jacky-liang-suspect-pleads-not-guilty-case-to-be-tried-in-adult-court"
+        "https://www.ettoday.net/news/20261215/3288813.htm"
       ]
     },
     "lead-0c1ac343071eaaf1": {
@@ -566,11 +635,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "在美国因暴力致死，不属于官员执法或亲密伴侣、家庭凶杀，满足暴力致死的条件。但已读到的官方和主流来源摘要没有说明族裔。只有 CrimeBytes、gsmglobalnews、dimsumdaily 等低质量来源称她是华裔，Chinatown 的地点不能推断族裔。因此族裔是证据缺口，目前仅作为线索，需要人工核实族裔来源。",
+      "scope_note": "同上；预定的听证不是已发生的结果。",
       "seed_urls": [
-        "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/",
-        "https://gothamist.com/news/charges-against-chinatown-killing-suspect-upgraded-to-first-degree-murder",
-        "https://pix11.com/news/local-news/woman-found-dead-in-chinatown-apartment-identified-nypd/"
+        "https://www.cbsnews.com/newyork/news/alexander-florentino-murder-charges-jin-yu-chinatown-nyc/",
+        "https://www.worldjournal.com/wj/story/121381/9931140"
       ]
     },
     "lead-e8cbeb3b8a361208": {
@@ -615,10 +683,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "与上一条是同一案件的悼念和社区反应，不构成仇恨犯罪认定；族裔来源见上一条。",
+      "scope_note": "同 2026-016；此条仅记录悼念，不代表官方认定动机。",
       "seed_urls": [
-        "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-        "https://www.yahoo.com/news/us/article/12-year-old-suspect-in-killing-of-brooklyn-chef-jacky-jie-cai-liang-to-appear-in-court-today-152501810.html"
+        "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
+        "https://spectrumlocalnews.com/us/snplus/public-safety/2026/12/18/family-local-leaders-to-mourn-chinese-chef-fatally-beaten-in-subway-at-funeral"
       ]
     }
   }
