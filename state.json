@@ -689,8 +689,8 @@
       "case_id": "lead-e8cbeb3b8a361208",
       "event_date": "",
       "event_key": "korean-media-ethnicity-attribution-2026-12-17",
-      "summary": "한경 等韩文媒体称，警方没有公布死者身份，是当地韩文媒体称死者为韩国裔；台湾 SETN 称其为“洪民”并称韩裔，出处是《韩国日报》和 LA Local。另有英文页面称洪民是“Korean American”，但转述 Univision。LA Local 称是 MyNewsLA 报道验尸官确认姓名为 Hong Min。族裔仍属转述。",
-      "signature": "c8e4029f111a3958ae5eca65069e3512d2f93a6c456f72f731f836752d5a750a",
+      "summary": "韩经称警方没有公布死者身份，是当地韩文媒体称死者为韩国裔，且用“推定”一词；国民日报标题也称“推定为韩国人”。SBS 英文版称死者为韩国裔，出处是“当地媒体”。这些仍是族裔转述，没有官方或家属直接说明。",
+      "signature": "1cc2b20e810b0f4902eaea25723c2728880f972a9d51e883c51f2c7ce2e6cebf",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
     },
@@ -819,6 +819,60 @@
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
+    },
+    "efbfeaf0d695e4722754d06ae4f8984ac07fc1b943b83e79f503393a6378605e": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-12",
+      "event_key": "vigils-rallies-nationwide-2026-12-12",
+      "summary": "X 上多家媒体账号的帖子称：12月12日（周六）北美近百个城市举行悼念和声援集会，布鲁克林地铁站（Fort Hamilton）举行悼念活动，Plano 也有集会；ABC7NY 于12月13日发帖称其家属出席了悼念。这些只是社交平台上的帖子（线索），说明账号发布了什么，不能单独证实集会规模；案件的法律进展没有新内容。",
+      "signature": "c1a5c2692f6d3df9261d3718b41fa147e1cc2541e7120bfca6211658222a0b19",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "0bc8ab4bd9f105eca2e12ec59b360a4a855ffd5cc50c6c745be5fc0ab7b3c2ca": {
+      "case_id": "2026-017",
+      "event_date": "2026-11-16",
+      "event_key": "relative-tribute-weibo-world-journal-2026-12-16",
+      "summary": "World Journal 于2026-12-16 报道，她的堂侄女在微博发文悼念，称她曾患脑梗、赴美后两度遭抢劫，原本约定明年返乡。这是家属的说法，不是法律进展，也不改变既有案情。同一报道重复了检方指控：11项重罪，包括一级谋杀。",
+      "signature": "037b59a1a6a4a2febec14b0abd66ed6607873ff3306901aae08ef28b086f5997",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "9faeb02553e7ff640ae0e23e8e1751f04d0a98e15dfd58aa4d864773acc5293a": {
+      "case_id": "2026-017",
+      "event_date": "2026-11-15",
+      "event_key": "private-vigil-red-canary-song-mid-november",
+      "summary": "Documented 于2026-12-10 报道，Red Canary Song 在11月中旬为她举行了约十几人参加的私人追悼会，现场设有祭坛。该报道还提到，市议员 Sandra Ung 对案件表示悲痛。Sohu 引述 Red Canary Song 称，将协助家属办理骨灰回国事宜。这是社区悼念，不是公开集会。",
+      "signature": "ae0de8aa8ca729013b9298a25e01fbad42aff26cf1059769838161a9b1a75d1a",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "349839018bdd88821c6aec455e2b0039f2d6994f872dca5dca8424a9482603f7": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "vancouver-anti-asian-hate-rally-mention-2026-12",
+      "summary": "Sing Tao Toronto 报道了温哥华反仇视亚裔集会。一名参加者提到她的案件，集会主要悼念另一名遇害者梁杰财。她的案件只是被提及，本身不是集会主题。集会日期未核实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "8cca3187d46c2edb83cadf029e9a13c895d6cc8f96b71767331a7fb7e935906e": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "",
+      "event_key": "family-statements-memorial-sister-recovering",
+      "summary": "KTVU 报道，邻居在 Wong 的 Haight-Ashbury 住宅台阶前设立悼念处，Wong 之子 Christopher Wong 表示家属希望法庭严惩。世界日报称，Wong 之妹正在康复，家属在为她寻找住处。以上为家属和社区层面的新信息，不是新的法律进展。",
+      "signature": "5c93306fb2d29d8077cf6d2aa82bd47537d6aaafef860fe7cce632e6bed1c7a7",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    "be888ef26776257ae51d28b011f679f6a03c1045a4b625542ba851ad83e722a9": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2027-01-13",
+      "event_key": "next-hearing-2027-01-13",
+      "summary": "LA Local 和 IBTimes 称，县监狱记录显示被告下次开庭日期为2027-01-13，该日期尚未到来，属排定。两家报道均称被告关押在 Pitchess 北区拘留所，保释金10.5万美元。IBTimes 称被告尚未被定罪。此前记录写“无已确认开庭日期”，现补充该日期。来源称日期取自监狱记录，未见法院文件。",
+      "signature": "cbafcd9ca30f2c198a0946826658489765f542c49c6bc1095b8f9d618e905d9e",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     }
   },
   "last_success": {
@@ -848,7 +902,11 @@
     "2024-011": "2026-12-18",
     "discovery-news": "2026-12-18",
     "discovery-community": "2026-12-18",
-    "2026-016": "2026-12-18"
+    "2026-016": "2026-12-18",
+    "discovery-social": "2026-12-18",
+    "2026-017": "2026-12-18",
+    "lead-d178baee9c998f5c": "2026-12-18",
+    "lead-e8cbeb3b8a361208": "2026-12-18"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -886,10 +944,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事件本身在范围内，但族裔只见于二手媒体转述，没有官方或家属直接表述；姓名写法也未核对，需人工审核。不得据此认定为仇恨犯罪。",
+      "scope_note": "族裔只来自媒体转述，需人工审核。事件本身在范围内，不能据此认定为仇恨犯罪。",
       "seed_urls": [
         "https://www.hankyung.com/article/2026121897487",
-        "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/"
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008897396"
       ]
     },
     "lead-ed355ab54f649785": {
@@ -930,9 +988,9 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事件在美国、2021年之后，暴力致死，不论动机均纳入；起诉说明案件被按谋杀处理。族裔仅见世界日报称 Wong 为华裔，ABC7、KTVU 等英文来源未提族裔，具体归属需人工核实。嫌犯与死者相识，检方称宣言针对另一名死者，没有来源称其为族裔仇恨案。",
+      "scope_note": "事件在美国、2021年之后，暴力致死，已被按谋杀起诉，不论动机均纳入。族裔仍待核实：仅世界日报称 Wong 为华裔，且该报注明其中文名为音译或意译。KTVU、ABC7、CBS、纽约纪事报报道的可见内容均未提及族裔。检方称嫌犯与死者相识，未见来源称本案为仇恨犯罪。",
       "seed_urls": [
-        "https://abc7news.com/post/eugene-wong-sue-brown-san-francisco-district-attorney-announce-charges-haight-ashbury-bible-study-attack-killed-2/20169283/",
+        "https://www.ktvu.com/news/2-victims-killed-sf-haight-ashbury-home-during-bible-study-remembered-giving-people-2nd-chances",
         "https://www.worldjournal.com/wj/story/121368/9945714"
       ]
     }
