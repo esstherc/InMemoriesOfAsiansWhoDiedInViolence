@@ -211,6 +211,16 @@ window.ASIAN_DATA = {
      "level": "state_trial"
     },
     {
+     "date": "2026-12-12",
+     "en": "On National Jacky Liang Day, thousands joined rallies, marches and vigils across the United States to remember Liang and call for accountability and public safety. The nationwide day of remembrance was organized by United Chinese Americans.",
+     "zh": "“全美梁杰财纪念日”当天，美国多地数千人参加集会、游行和守夜活动，悼念梁杰财并呼吁追责和保障公共安全。这场全国纪念活动由美国华人联盟（United Chinese Americans）组织。",
+     "stage": "memorial",
+     "src": {
+      "label": "AP",
+      "url": "https://apnews.com/article/612cd5e5255642b4eec070f0ac06e8a7"
+     }
+    },
+    {
      "date": "2026-12-10",
      "en": "State Sen. Stephen Chan said on Instagram that prosecutors twice asked a judge to move the 13-year-old into locked detention and the judge denied both requests; he said the boy faces two counts of second-degree murder and one of manslaughter in Family Court, with a maximum initial placement of 18 months. (A politician's account, not a court record; Family Court is confidential.)",
      "zh": "州参议员 Stephen Chan 在 Instagram 上说，检方两次请求法官将那名 13 岁少年转入封闭式羁押，均被法官驳回；他说该少年在家事法庭面临两项二级谋杀和一项过失杀人指控，初始安置最长 18 个月。（出自政界人士账号，非法庭记录；家事法庭不公开。）",
@@ -330,6 +340,28 @@ window.ASIAN_DATA = {
      "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
      "date": "2026-12-14",
      "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "AP",
+     "kind": "national",
+     "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
+     "url": "https://apnews.com/article/612cd5e5255642b4eec070f0ac06e8a7",
+     "date": "2026-12-12",
+     "type": "community",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "United Chinese Americans",
+     "kind": "community",
+     "title": "12/12 National Jacky Liang Day",
+     "url": "https://ucausa.org/national-rally",
+     "date": "2026-12-12",
+     "type": "community",
      "hl": true,
      "us": true,
      "lang": "en"
