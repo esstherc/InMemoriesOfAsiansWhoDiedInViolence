@@ -231,6 +231,7 @@ th { font-weight: 500; color: var(--muted); font-size: 0.85rem; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; padding-right: 1.25rem; }
 .prose { max-width: 40rem; margin-bottom: 3rem; }
 .prose h1 { margin-bottom: 1.75rem; }
+.prose .about-signature { margin-bottom: 2.75rem; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }

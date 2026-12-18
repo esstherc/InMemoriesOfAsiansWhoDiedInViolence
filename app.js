@@ -404,7 +404,7 @@
 
   function about(lang) {
     var t = T[lang];
-    return { title: t.about + " — Asian Lives Lost to Violence", html: '<div class="prose"><h1>' + esc(t.about) + '</h1>' + t.about_p.map(function (s) { return "<p>" + esc(s).replace(/\[([^\]]+)\]\((#\/(?:zh|en)\/p\/[\w-]+)\)/g, '<a href="$2">$1</a>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1<span aria-hidden="true"> ↗</span></a>').replace(/([A-Za-z0-9._-]+@[A-Za-z0-9.-]+\.[a-z]{2,})/, '<a href="mailto:$1">$1</a>') + "</p>"; }).join("") + "</div>", h1: true };
+    return { title: t.about + " — Asian Lives Lost to Violence", html: '<div class="prose"><h1>' + esc(t.about) + '</h1>' + t.about_p.map(function (s) { var signature = s === "— Yanbing Chen 陈彦冰" || s === "—— 陈彦冰 Yanbing Chen"; return '<p' + (signature ? ' class="about-signature"' : '') + '>' + esc(s).replace(/\[([^\]]+)\]\((#\/(?:zh|en)\/p\/[\w-]+)\)/g, '<a href="$2">$1</a>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1<span aria-hidden="true"> ↗</span></a>').replace(/([A-Za-z0-9._-]+@[A-Za-z0-9.-]+\.[a-z]{2,})/, '<a href="mailto:$1">$1</a>') + "</p>"; }).join("") + "</div>", h1: true };
   }
 
   function initCoverageFilter(lang) {
