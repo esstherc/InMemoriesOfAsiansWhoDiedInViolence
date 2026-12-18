@@ -24,7 +24,7 @@
 - 计划时间：每天北京时间 **09:17**（UTC 01:17）运行新案件发现和近期案件追踪；每月 **1 日 09:17** 同一次运行也追踪所有往期案件。GitHub 调度可能延迟。
 - 普通 `push` / PR 只执行测试及无联网计划，不访问 API secrets。
 - 经明确要求立即运行时，维护者可提交带 `[run-research]` 标记的工作流变更；该次 `push` 会额外执行一次近期案件检索。
-- 手动运行：Actions → Case research → Run workflow。`mode=plan` 只验证计划；`mode=smoke` 对 Olivia 进行一次真实联网验证，不修改日常检查状态；`mode=daily` 运行新案发现及近期案件；`mode=monthly` 额外纳入往期案件。
+- 手动运行：Actions → Case research → Run workflow。`mode=plan` 只验证计划；`mode=smoke` 对 Olivia 进行一次真实联网验证，不修改日常检查状态；`mode=daily` 运行新案发现及近期案件；`mode=retry` 仅重跑今天尚未成功的任务；`mode=monthly` 额外纳入往期案件。
 - 在 Settings → Secrets and variables → Actions → **Repository secrets** 添加 `MODEL_API_KEY`，值为 NewAPI 密钥。无需 Environment secret 或独立搜索密钥。不要把密钥写入代码、报告或聊天。
 - 每次最多 16 个研究任务。2026-12-18 的 44 位网站人物中，5 位属于近期案件，另有近期待核线索；日常为 3 个发现任务加约 6 个单人追踪任务，共约 9 次 Messages 请求；月初约 12 个任务。每任务最多 6 次搜索及 2 次页面抓取，每页最多取 2,000 tokens，输出上限 12,000 tokens。单案验证最多 4 次搜索及 2 次页面抓取。发现任务每天轮换媒体和公开平台，报告明确列出未查范围；这些是请求数量限制，不是金额硬上限，费用以你的 NewAPI 渠道为准。
 - 日报在该次运行的 Summary 与 `research-report-*` artifact，保留 90 天。网页不自动更新，不发送消息、不自动开 Issue。

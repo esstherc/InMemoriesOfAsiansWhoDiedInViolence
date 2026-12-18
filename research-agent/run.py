@@ -6,7 +6,7 @@ import os
 import sys
 from pathlib import Path
 
-from core import (apply_result, load_registry, local_today, plan_tasks, read_json,
+from core import (apply_result, incomplete_tasks, load_registry, local_today, plan_tasks, read_json,
                   render_report, validate_result, write_json)
 from provider import ProviderConfigurationError, ProviderResponseError
 
@@ -19,6 +19,7 @@ def main(argv=None, research=None):
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--smoke", action="store_true", help="Check live search for one watchlist case; use isolated state")
     parser.add_argument("--monthly", action="store_true", help="Include older cases outside the first of the month")
+    parser.add_argument("--retry-incomplete", action="store_true", help="Retry only tasks not completed today")
     args = parser.parse_args(argv)
     repo = args.repo.resolve()
     config = read_json(repo / "research-agent/config.json")
@@ -30,6 +31,8 @@ def main(argv=None, research=None):
         raise ValueError("Unsupported state version")
     registry = load_registry(repo, config, state)
     tasks = plan_tasks(registry, config, state, today, monthly=args.monthly)
+    if args.retry_incomplete:
+        tasks = incomplete_tasks(tasks, state, today)
     if args.smoke:
         person = next((p for p in registry if p["id"] == "watch-olivia-kim-quinn"), registry[0])
         tasks = [{"id": "smoke-live-search", "since": (today.replace(day=1)).isoformat(),
@@ -90,7 +93,16 @@ def main(argv=None, research=None):
             run["usage"].append(response.get("usage", {}))
         except Exception as exc:
             # Never print provider response bodies, headers or credentials.
-            detail = str(exc) if isinstance(exc, (ProviderConfigurationError, ProviderResponseError)) else f"{type(exc).__name__}: task failed; watermark unchanged. Check provider configuration, credentials, quota or response schema."
+            if isinstance(exc, (ProviderConfigurationError, ProviderResponseError)):
+                detail = str(exc)
+            elif isinstance(exc, ValueError):
+                known = ("Provider claimed to check IDs outside this task", "Invalid ISO date",
+                         "Finding missing identity, event key or summary", "Unknown case_id",
+                         "Source must be a public HTTP(S) URL without credentials")
+                reason = next((item for item in known if str(exc).startswith(item)), "Result validation error")
+                detail = f"{reason}; task failed and watermark unchanged."
+            else:
+                detail = f"{type(exc).__name__}: task failed; watermark unchanged. Check provider configuration, credentials, quota or response schema."
             entry.update(status="failed", detail=detail)
             print(f"{task['id']}: {entry['detail']}", file=sys.stderr)
             if isinstance(exc, (ImportError, NotImplementedError, ProviderConfigurationError)):

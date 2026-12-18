@@ -58,6 +58,11 @@ class ProviderTests(unittest.TestCase):
         self.response["output"][1]["action"]["queries"] = ['"Example Alias" court']
         self.assertTrue(parse_response(self.response, self.task)["result"]["task_complete"])
 
+    def test_lead_parenthetical_attribution_is_not_part_of_search_name(self):
+        self.task["people"][0]["name"] = "Eugene Wong（黃尤金，据世界日报）"
+        self.response["output"][1]["action"]["queries"] = ['"Eugene Wong" San Francisco']
+        self.assertEqual(parse_response(self.response, self.task)["result"]["checked_case_ids"], ["case-1"])
+
     def test_discovery_requires_multiple_distinct_queries(self):
         task = {"id": "discovery-news", "people": []}
         self.result["checked_case_ids"] = []

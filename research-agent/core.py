@@ -112,6 +112,18 @@ def plan_tasks(registry, config, state, today, monthly=False):
     return tasks
 
 
+def incomplete_tasks(tasks, state, today):
+    """Retry only tasks without a successful watermark for this date."""
+    marks = state.get("last_success", {})
+    day = today.isoformat()
+    pending = []
+    for task in tasks:
+        keys = [task["id"]] if not task["people"] else [person["id"] for person in task["people"]]
+        if any(marks.get(key) != day for key in keys):
+            pending.append(task)
+    return pending
+
+
 def object_schema(properties):
     return {"type": "object", "properties": properties, "required": list(properties), "additionalProperties": False}
 

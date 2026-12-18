@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'plan = no API calls; smoke = one live case; daily = recent cases; monthly = all cases'
+        description: 'plan = no API calls; smoke = one live case; daily = recent cases; retry = unfinished tasks today; monthly = all cases'
         type: choice
-        options: [plan, smoke, daily, monthly]
+        options: [plan, smoke, daily, retry, monthly]
         default: plan
   push:
     paths:
@@ -95,6 +95,8 @@ jobs:
             python research-agent/run.py --smoke --state .research-output/smoke-state.json --output .research-output
           elif [ "$RESEARCH_MODE" = "monthly" ]; then
             python research-agent/run.py --monthly --state .research-state/state.json --output .research-output
+          elif [ "$RESEARCH_MODE" = "retry" ]; then
+            python research-agent/run.py --retry-incomplete --state .research-state/state.json --output .research-output
           else
             python research-agent/run.py --state .research-state/state.json --output .research-output
           fi

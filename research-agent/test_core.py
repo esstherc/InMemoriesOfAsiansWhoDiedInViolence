@@ -5,7 +5,7 @@ import unittest
 from datetime import date
 from pathlib import Path
 
-from core import (RESULT_SCHEMA, apply_result, canonical_url, load_registry,
+from core import (RESULT_SCHEMA, apply_result, canonical_url, incomplete_tasks, load_registry,
                   plan_tasks, render_report, validate_result, validate_shape)
 
 
@@ -128,6 +128,11 @@ class CoreTests(unittest.TestCase):
         monday = date(2026, 12, 14)
         tasks = plan_tasks([self.person], self.config, {}, monday)
         self.assertEqual(tasks[0]["since"], "2026-11-14")
+
+    def test_retry_skips_only_successfully_completed_tasks_today(self):
+        tasks = plan_tasks([self.person], self.config, {}, self.today)
+        state = {"last_success": {"discovery-news": "2026-12-15", "case-1": "2026-12-14"}}
+        self.assertEqual([task["id"] for task in incomplete_tasks(tasks, state, self.today)], ["followup-01"])
 
     def test_report_has_separate_objectives_and_no_html_or_mentions(self):
         f = self.clean()["findings"][0]

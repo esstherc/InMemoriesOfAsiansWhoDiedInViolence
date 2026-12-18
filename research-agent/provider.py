@@ -114,6 +114,12 @@ def normalize(value):
     return re.sub(r"[^\w]+", " ", value.casefold()).strip()
 
 
+def searchable_names(person):
+    # Research leads may append a parenthetical attribution to the actual name.
+    primary = re.split(r"[（(]", person["name"], maxsplit=1)[0].strip()
+    return list(dict.fromkeys([primary, *person.get("aliases", [])]))
+
+
 def parse_response(response, task):
     if not isinstance(response, dict) or response.get("status") != "completed" or response.get("error"):
         raise ProviderResponseError("NewAPI returned an incomplete or failed response.")
@@ -164,7 +170,7 @@ def parse_response(response, task):
     normalized_queries = [normalize(q) for q in queries]
     audited = set()
     for person in task["people"]:
-        names = [person["name"], *person.get("aliases", [])]
+        names = searchable_names(person)
         if any(normalize(name) and f" {normalize(name)} " in f" {query} "
                for name in names for query in normalized_queries):
             audited.add(person["id"])
@@ -188,7 +194,7 @@ def parse_response(response, task):
 def build_claude_payload(task, policy, previously_reported, config):
     return {
         "model": config["model"], "max_tokens": config["max_output_tokens"],
-        "system": policy + "\nUse exact supplied names in queries. Run the bounded searches requested by this task, then open one or two of the strongest original pages; do not spend the entire search budget on exploratory queries. A discovery task is complete after its four requested searches, even if other sources remain unsearched; name those gaps in limitations. A followup is complete after searching every assigned person by exact name and alias/event terms. Search is never exhaustive. Return only JSON matching the output contract, no markdown fences. Include only new developments, at most five findings per task and at most two sources per finding. Keep each summary under 70 words and each source evidence under 35 words. If more findings exist, mark task_complete false and list the remaining leads in limitations.",
+        "system": policy + "\nUse exact supplied names in queries; for a lead with a parenthetical attribution, search the name before the parenthesis. Run the bounded searches requested by this task, then open one or two of the strongest original pages; do not spend the entire search budget on exploratory queries. A discovery task is complete after its four requested searches, even if other sources or known_people remain unsearched; followups cover known_people individually. Name coverage gaps in limitations. A followup is complete after searching every assigned person by exact name and alias/event terms. Include every actually searched assigned ID in checked_case_ids. Search is never exhaustive. Use only valid ISO dates or empty strings, and only supplied IDs for existing cases. Return only JSON matching the output contract, no markdown fences. Include only new developments, at most five findings per task and at most two sources per finding. Keep each summary under 70 words and each source evidence under 35 words. If more findings exist, mark task_complete false and list the remaining leads in limitations.",
         "messages": [{"role": "user", "content": json.dumps({"task": task,
             "previously_reported": previously_reported, "output_schema": RESULT_SCHEMA}, ensure_ascii=False)}],
         "tools": [
@@ -255,7 +261,7 @@ def parse_claude_response(response, task):
     normalized_queries = [normalize(q) for q in queries]
     audited = {person["id"] for person in task["people"] if any(
         normalize(name) and f" {normalize(name)} " in f" {query} "
-        for name in [person["name"], *person.get("aliases", [])] for query in normalized_queries)}
+        for name in searchable_names(person) for query in normalized_queries)}
     claimed = set(result["checked_case_ids"])
     if claimed - audited:
         result["checked_case_ids"] = sorted(claimed & audited)
