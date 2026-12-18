@@ -68,7 +68,7 @@ def main(argv=None, research=None):
             assigned = set(entry["assigned_ids"])
             prior = [p for p in prior if p["case_id"] in assigned]
         else:
-            prior = sorted(prior, key=lambda p: p.get("last_seen", ""), reverse=True)[:100]
+            prior = sorted(prior, key=lambda p: p.get("last_seen", ""), reverse=True)[:25]
         try:
             response = research(task=task, policy=policy, previously_reported=prior, config=config)
             result = validate_result(response["result"], task, registry,

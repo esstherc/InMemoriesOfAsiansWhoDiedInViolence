@@ -104,6 +104,15 @@ class CoreTests(unittest.TestCase):
             self.assertFalse(people[0]["ready"])
             self.assertEqual(people[1]["name"], "Olivia Kim Quinn")
 
+    def test_registry_omits_duplicate_candidate_with_known_name_and_incident(self):
+        with tempfile.TemporaryDirectory() as directory:
+            known = {"id": "jacky", "name": "Jacky Jie Cai Liang", "place": "Brooklyn, NY",
+                     "incident": "2026-11-25"}
+            Path(directory, "data.js").write_text("window.ASIAN_DATA = " + json.dumps({"people": [known]}) + ";")
+            state = {"candidates": {"lead-1": {"id": "lead-1", "name": "Jacky Jie Cai Liang (Liang Jie Cai)",
+                      "place": "Brooklyn, NY (D train station)", "incident": "2026-11-25"}}}
+            self.assertEqual(len(load_registry(directory, {}, state)), 1)
+
     def test_recent_daily_and_older_monthly(self):
         people = [{"id": str(i), "name": f"Person {i}", "place": "US", "incident": "2021-03-16"} for i in range(43)]
         people.append(self.person)

@@ -49,6 +49,16 @@ def load_registry(repo, config, state):
     # Never filter an existing record on ethnicity or publication readiness.
     for person in config.get("watchlist", []) + list(state.get("candidates", {}).values()):
         if person["id"] not in ids:
+            # A prior model run may have saved a known victim under a new lead ID.
+            # Match only a name/alias plus place and incident to avoid merging namesakes.
+            duplicate = any(
+                person.get("place", "").split("(", 1)[0].strip().casefold() == known.get("place", "").split("(", 1)[0].strip().casefold()
+                and person.get("incident", "") == known.get("incident", "")
+                and any(len(alias) >= 5 and alias.casefold() in person.get("name", "").casefold()
+                        for alias in [known["name"], *known.get("aliases", [])])
+                for known in registry)
+            if duplicate:
+                continue
             registry.append(dict(person))
             ids.add(person["id"])
     if len(ids) != len(registry):
@@ -88,7 +98,7 @@ def plan_tasks(registry, config, state, today, monthly=False):
     # Older cases run on the first day of each month, or on an explicit monthly run.
     people = recent + (older if monthly or today.day == 1 else [])
     people = sorted(people, key=lambda p: (watermarks.get(p["id"], ""), p["id"]))
-    batch_size = config["batch_size"]
+    batch_size = config["batch_size"] if monthly or today.day == 1 else config.get("recent_batch_size", config["batch_size"])
     if not isinstance(batch_size, int) or batch_size < 1:
         raise ValueError("batch_size must be positive")
     for i in range(0, len(people), batch_size):

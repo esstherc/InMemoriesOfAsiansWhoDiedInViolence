@@ -12,12 +12,13 @@
   "recent_case_days": 90,
   "monthly_lookback_days": 35,
   "batch_size": 5,
+  "recent_batch_size": 3,
   "max_requests": 16,
-  "max_tool_calls_per_request": 16,
-  "max_output_tokens": 10000,
-  "max_fetch_content_tokens": 3000,
+  "max_tool_calls_per_request": 8,
+  "max_output_tokens": 12000,
+  "max_fetch_content_tokens": 1200,
   "discovery_tasks": [
-    {"id": "discovery-news", "instruction": "Search US local and national reporting for newly reported violent deaths since 2021-01-01 involving East Asian, Southeast Asian or Uyghur victims. Search Asian American plus Chinese, Korean, Japanese, Taiwanese, Mongolian, Uyghur and Southeast Asian community terms with killed, homicide, shooting, stabbing, assault death. Search unnamed victims by event, place and occupation as well. Do not restrict to hate crimes. Use at least four distinct queries."},
+    {"id": "discovery-news", "instruction": "Search US local and national reporting for newly reported violent deaths in the supplied since/until window involving East Asian, Southeast Asian or Uyghur victims. Search Asian American plus Chinese, Korean, Japanese, Taiwanese, Mongolian, Uyghur and Southeast Asian community terms with killed, homicide, shooting, stabbing, assault death. Search unnamed victims by event, place and occupation as well. Do not restrict to hate crimes. Use at least four distinct queries."},
     {"id": "discovery-community", "instruction": "Search AsAmNews, NextShark, NBC Asian America, World Journal, Korea Daily, Rafu Shimpo and Northwest Asian Weekly for newly reported violent deaths in the US. Use English and Chinese searches plus Korean/Japanese when relevant. Do not require ethnic origin in a headline. Use at least four queries across different outlets. Foreign reporting can generate leads; find US independent reporting for evidence."},
     {"id": "discovery-social", "instruction": "Search publicly indexed posts on Instagram, X, Facebook, Reddit, Threads and YouTube for new cases and updates to cases supplied in the registry. Use at least four site-restricted queries across platforms, including known names and event terms. Inspect public statements from families, community groups, journalists and officials. Posts and GoFundMe are leads only; trace claims to independent news or official records. Explicitly list platforms that could not be searched/read. Do not claim access to private accounts or all posts."}
   ],
@@ -25,6 +26,7 @@
   "aliases": {
     "2026-018": ["Olivia Quinn"],
     "2026-016": ["Jacky Liang", "Jie Cai Liang", "Liang Jiecai", "梁傑財", "梁杰财"],
+    "P-2026-01": ["Jin Yu", "Yu Jin", "Jin Hua Yu", "余金花", "余金華"],
     "2022-B01": ["Michelle Go"],
     "2022-B03": ["Guiying Ma"]
   }
