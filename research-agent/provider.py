@@ -188,13 +188,13 @@ def parse_response(response, task):
 def build_claude_payload(task, policy, previously_reported, config):
     return {
         "model": config["model"], "max_tokens": config["max_output_tokens"],
-        "system": policy + "\nUse exact supplied names in queries. Search the live web, fetch only the most important pages, and return only JSON matching the output contract. No markdown fences. Include only new developments, at most five findings per task and at most two sources per finding. Keep each summary under 70 words and each source evidence under 35 words. If more findings exist, mark task_complete false and list the remaining leads in limitations.",
+        "system": policy + "\nUse exact supplied names in queries. Run the bounded searches requested by this task, then open one or two of the strongest original pages; do not spend the entire search budget on exploratory queries. A discovery task is complete after its four requested searches, even if other sources remain unsearched; name those gaps in limitations. A followup is complete after searching every assigned person by exact name and alias/event terms. Search is never exhaustive. Return only JSON matching the output contract, no markdown fences. Include only new developments, at most five findings per task and at most two sources per finding. Keep each summary under 70 words and each source evidence under 35 words. If more findings exist, mark task_complete false and list the remaining leads in limitations.",
         "messages": [{"role": "user", "content": json.dumps({"task": task,
             "previously_reported": previously_reported, "output_schema": RESULT_SCHEMA}, ensure_ascii=False)}],
         "tools": [
             {"type": config["web_search_tool"], "name": "web_search", "max_uses": config["max_tool_calls_per_request"]},
             {"type": config["web_fetch_tool"], "name": "web_fetch",
-             "max_uses": min(3, config["max_tool_calls_per_request"]),
+             "max_uses": min(2, config["max_tool_calls_per_request"]),
              "max_content_tokens": config.get("max_fetch_content_tokens", 3000)}],
     }
 

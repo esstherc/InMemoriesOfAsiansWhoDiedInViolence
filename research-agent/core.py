@@ -107,7 +107,7 @@ def plan_tasks(registry, config, state, today, monthly=False):
                                  config.get("monthly_lookback_days", 35) if p in older else config["initial_lookback_days"],
                                  config["overlap_days"]) for p in batch)
         tasks.append({"id": f"followup-{i // batch_size + 1:02d}", "since": start.isoformat(), "until": today.isoformat(),
-                      "instruction": "Search EVERY supplied person for new developments. Run a separate name query for each ID, plus alias/event searches as needed. Compare against known updates and prior findings. Also search without date restrictions for previously missed updates.",
+                      "instruction": "Search each supplied person by exact name and one combined alias query, then use event/location terms as needed. Cover legal developments, family statements, memorials, rallies, protests and vigils. Compare against known updates and prior findings. Include an undated search to catch older missed developments. This case check is complete once the exact-name and alias/event searches are attempted; list blocked or unsearched sources as limitations.",
                       "people": batch})
     return tasks
 
