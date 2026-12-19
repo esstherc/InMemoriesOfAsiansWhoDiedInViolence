@@ -239,10 +239,10 @@
       "case_id": "2026-018",
       "event_date": "",
       "event_key": "ethnicity-reports-korea-daily",
-      "summary": "韩文媒体称她是“韩裔/韩国人”（한인）。Korea Daily 12月15日称她是韩国人父亲的混血儿，Nate（12月17日）同样写“韩国裔父亲”。这与已记录的“混血、父亲为韩国人”说法一致，没有新信息。英文本地媒体仍无具体族裔，混血背景仍需人工复核。",
-      "signature": "547e9e3e7df26013d281a8dab7dd7b06ef2d399a713c92236e52dea5b6e55f69",
+      "summary": "12月18至19日的韩文媒体（引用联合通讯社消息，含 Korea Times 和 Nate）称她是“韩国裔”（한국계）。与已记录的韩文说法一致，没有新信息，也没有说明具体族裔或混血来源。英文本地媒体仍未写明族裔，混血背景仍需人工复核。",
+      "signature": "dd418513d45bd41c94095943d09fe52c4e139eca35113dea04998064412ed7dd",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "4170e2a80ebda515611e724e1fa5d62c15fa15afab2bbc1ef268fdc651f59207": {
       "case_id": "2026-C01",
@@ -257,10 +257,10 @@
       "case_id": "2026-C02",
       "event_date": "2026-12-01",
       "event_key": "arraignment-no-bail-next-hearing-2027-01-04",
-      "summary": "12月2日之后未发现新进展。多家媒体重复：两名被告12月1日首次出庭，被羁押不得保释，下次出庭1月4日（Signal Post 写明2027年，8:30，为已排定、尚未发生）。罪名条数各报道不一：KCRA 和 Fox40 称16项，The Record（Yahoo）称18项。以上均为检方指控，不是定罪。",
-      "signature": "1e3bacdcfd70a7a6b6fd402664806f671d90281cd082d6319f9a6039eb270ed7",
+      "summary": "本次检索只找到对已知事实的重复报道：两名被告12月1日首次出庭，被羁押不得保释。检方指控此案与帮派有关，且为预谋杀人。下次出庭日期为2027年1月4日，属于已排定、尚未发生。罪名条数各报道不一，以上均为检方指控，不是定罪。",
+      "signature": "835ea707a49c6a37d03b188cd98903e797dd6eb3f9ae8ec4e941c5759f3db2e2",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "7bea6207403e55620eaee0111621f735d01bf549593e8d2b4cc8e968714edf32": {
       "case_id": "P-2026-01",
@@ -873,6 +873,132 @@
       "signature": "cbafcd9ca30f2c198a0946826658489765f542c49c6bc1095b8f9d618e905d9e",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
+    },
+    "cd9393f6e0627f4119b0c2cf27854177f8b954720769981d79b41f102fae7ce9": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-17",
+      "event_key": "community-vigils-madison-heights-frederick-2026-12",
+      "summary": "CBS Detroit 报道，密歇根州 Madison Heights 的华人协会于周四晚举办 Jacky Liang 悼念晚会；DC News Now（Yahoo）报道，马里兰州 Frederick 有100多人参加悼念活动。两篇都重复已知的法律事实，无新的法律进展。CBS Detroit 称另有一名13岁男孩在家事法庭受审。",
+      "signature": "84185e2d2bc71752ad75d25535b93252c4fdfd79c2224472c73b34b4415e8787",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "674f759f9db3ea1cf54ec7dfd557f3fafe89d73a308c649d7ec3fad63fe5d366": {
+      "case_id": "lead-dcd981c867b18f4c",
+      "event_date": "2022-12-12",
+      "event_key": "death-after-february-2022-robbery-assault",
+      "summary": "Korea Daily（转述 St. Louis Today）称，在圣路易斯经营服装店的63岁 Kim Nak-ho 于2022-02-09 在抢劫中被钝器重伤，在临终关怀中度过约10个月后于2022-12-12 去世。验尸官称死因为头部钝器伤，属他杀；报道时警方尚未确认嫌疑人。该页面在窗口期外，属较早的案件线索。",
+      "signature": "6adf4f0df6e93e118ae464f62a7dbc91addcba678bd8b1341ce7b47fe88c5e53",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "135c1d989ac81038113bc7f48079471dea9e3d9752f3e3fa306baabb64057718": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-12",
+      "event_key": "vigil-sunset-district-2026-12-12",
+      "summary": "旧金山纪事报和 Mission Local 的 X 帖子称，12月12日（周六）晚约100人在 Sunset District 参加奎因悼念晚会。她50岁，是 Lowell 高中的特教助理和两个孩子的母亲；旧金山联合学区校长致信家长表示哀悼。12月16日纪事报又发布了其丈夫和同事在晚会上讲话的视频。帖子未写明她的族裔，也无新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "d919e20787f9d16359658c14e5c3c4a558f092079fea075fb694995dc99c72b3": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-18",
+      "event_key": "funeral-brooklyn-2026-12-18",
+      "summary": "CNN 的 Facebook 页面显示，12月18日（周五）在布鲁克林殡仪馆为梁先生举行葬礼。纽约市长 Mamdani、纽约州总检察长 James 和康涅狄格州总检察长 Tong 到场。他11岁的儿子和家人出席，有亲友从中国赶来；家属律师在仪式上发言。登记册已有葬礼记录，这是重复的社区报道，不是新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "2528b8896cd610edd7db7e69ae801a761e3596cf406610f825051ee585da5b41": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-18",
+      "event_key": "burial-moravian-cemetery-2026-12-18",
+      "summary": "葬礼之后的安葬，已有多家媒体报道：灵柩由 Wan Shou Funeral Home 出发，前往 Staten Island 的 Moravian Cemetery 安葬。此前登记册只记录安葬为“计划”，没有已完成的报道。这是纪念类进展，不是法律进展。",
+      "signature": "dcaa615081caac437994d0b185aeb52a28a5eae3553ff3b4b05af26585f0b63a",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "895a5ccef3d1bd619bb93b1b3e335fbb67dddd1022b7b3ae630a209e42703ffc": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-17",
+      "event_key": "defense-claim-liang-approached-15yo-2026-12-17",
+      "summary": "ABC7 报道，15 岁女孩的律师在家事法庭释放听证中称，是 Liang 先走向女孩并打了她，女孩因此跌入座椅。这是辩方一方的说法，不是法庭认定。该报道同时称她被控未遂袭击、威胁和逃票，不被指控参与平台上的殴打。",
+      "signature": "c2dcd64d24e48716c22e4514993e539664c53c40abbed879aabb22d7e47f9f2b",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "8a97c4f32ed9557824ddc3e69cbd6742eba8c417cdcf8aee1e59c1589e28b2cb": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "fundraiser-amount-and-rally-mentions-2026-12",
+      "summary": "新报道只提及已知事实，没有新的法律进展。The Diplomat 称 Red Canary Song 发起的筹款在 12月10日查看时约为 53.5 万美元，高于此前记录的 27 万和 38 万，应视为不同时间点的数字。Documented 在“Jacky Liang Day”集会报道中顺带提到她的案件。她的案件不是集会主题。",
+      "signature": "fadaf998b332dd4fad9b66bcbb4d2bfdba0bf2c24921373536f9619cdcec1e98",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "2222695b3839268c17b186b5265497c66e958ee54c9694de2f0d8eed7540f52e": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-18",
+      "event_key": "sfpd-town-hall-held-2026-12-18",
+      "summary": "12月18日（周五）SFPD 与地区检察官 Jenkins 举行线上说明会。警方更正：该非执勤 CBP 官员唯一的 911 报警发生在开枪之后，而非此前所说开枪前后各一次。警方称已发现奎因与五起过往危险驾驶事件有关。Jenkins 讲解正当防卫标准，称提出自卫主张不等于自卫成立。仍无逮捕或起诉。以上为警方和检方说法，不是法院认定。",
+      "signature": "a37a983dd95e269c769a01e139ede9056d797567a1f697fbb1e9e2e2827a2f9e",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "a7c9312819c6fa6b25eeca84a2295153758ef6425437225045d59ac67cf20a62": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-18",
+      "event_key": "burris-press-conference-held-civil-suit-planned-2026-12-18",
+      "summary": "12月18日（周五）上午，家属律师 John Burris 与奎因丈夫在市政厅台阶举行记者会，要求地区检察官起诉该官员，称这是谋杀或过失杀人。Burris 说将在掌握更多事实后，在州或联邦法院提起非正常死亡或民权诉讼；报道称尚未提起。律师称有目击者说官员在开枪后给她戴上手铐，警方未证实。这些是家属律师的主张。",
+      "signature": "ef99d473f1e54a9827db945dc51673aae32d5ffd8b2b3460750e49d3e595d464",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "0ff52492f56834cced3aadb562c7453728aeb1756c465b9738c2a351f0030bdf": {
+      "case_id": "P-2026-01",
+      "event_date": "2026-12-11",
+      "event_key": "fundraiser-eileen-gu-donation-listing-2026-12-11",
+      "summary": "GSM Global News（12月11日）称，余金花家属 GoFundMe 的捐款名单上出现一笔署名“Eileen Gu”的11,000美元捐款，列第一位；另一名遇害女性的筹款页也有同名捐款。这是募款名单的转述，未经本人证实，也不涉及法院事实或新的法律进展。",
+      "signature": "69d4f718ec862ff46afbcdcb20a2c1f7b93f1d2c15e01717be9c464a82673653",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "5f762cf6d73dc638ae6b101dca780218bdf13d83d389dd424ff7884cd8551e6f": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "2026-12-17",
+      "event_key": "arraignment-continued-to-2026-12-21-mental-eval-request",
+      "summary": "据 NBC Bay Area 转载报道，被控嫌犯12月17日（周四）的简短庭审中，罪名为两项谋杀、谋杀未遂和纵火，传讯推迟至周一（12月21日，待发生）。辩护律师称将申请法院下令做精神健康评估。死者家属通过 Zoom 旁听。指控仅为指控，尚无判决。",
+      "signature": "a4faf49c38bb7d1b2249f1740c38717a549d2efa819c828903c44da89d5a0877",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "d2f6e3c16b7d1c5b2816494a97c38f100198244f97f7afb19e7fd892de0419ff": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-11-28",
+      "event_key": "lapd-confirms-100-minute-response-delay-2026-12-18",
+      "summary": "二手转述称，LAPD 发言人向 Korea Daily 确认：11月28日约15:02接到死者报警，警员约16:42才到场，相隔约100分钟；另一发言人称与报警优先级排序有关。LAPD 警官另称下午约3点已派人，但男子已离开。此前仅有“警方约100分钟后才到”的转述，现补充发言人确认。均为媒体转述。",
+      "signature": "63e16254eef1595aa4ac0c5a6a0efd54dee7bf3845d660d0d3723fc960ca3f59",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "910a4bda12926097e6c98c69e49b00ceaa7ee5b7cbab94b1874c77dcfd0bf558": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-12",
+      "event_key": "death-date-discrepancy-me-saturday-vs-lapd-sunday",
+      "summary": "The LA Local 称，县法医部门称死者于周六（12月12日）去世，而 LAPD 新闻稿称周日（12月13日）。此前记录均写12月13日。差异未解决，来源为媒体转述。",
+      "signature": "2915c4b5ba1b25d4635dfd6ca85d40aed30ac3507a4d6362fad3813c2cb89c71",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "086140313a882d331e0b442bd784870d14c332dfec822d222fa619c123bbff3b": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-17",
+      "event_key": "name-order-hong-min-me-identification-2026-12-17",
+      "summary": "The LA Local 经 MyNewsLA 称县法医部门12月15日（周二）确认死者为“Hong Min”。LA韩人会声明和部分韩文媒体写作“홍민/홍 민（Hong Min）”，而商户称“Mr. Min”，多家韩媒写“민 모 씨”。姓名次序仍未确定；族裔仍为韩文媒体转述。",
+      "signature": "3f9b3e058468817e11f778dda9843ae0727b092d0ca015f97282d315b54b74e1",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     }
   },
   "last_success": {
@@ -891,22 +1017,22 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-18",
+    "2026-018": "2026-12-19",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-18",
-    "P-2026-01": "2026-12-18",
+    "2026-C02": "2026-12-19",
+    "P-2026-01": "2026-12-19",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-18",
-    "discovery-community": "2026-12-18",
-    "2026-016": "2026-12-18",
+    "discovery-news": "2026-12-19",
+    "discovery-community": "2026-12-19",
+    "2026-016": "2026-12-19",
     "discovery-social": "2026-12-18",
-    "2026-017": "2026-12-18",
-    "lead-d178baee9c998f5c": "2026-12-18",
-    "lead-e8cbeb3b8a361208": "2026-12-18"
+    "2026-017": "2026-12-19",
+    "lead-d178baee9c998f5c": "2026-12-19",
+    "lead-e8cbeb3b8a361208": "2026-12-19"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -944,10 +1070,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "族裔只来自媒体转述，需人工审核。事件本身在范围内，不能据此认定为仇恨犯罪。",
+      "scope_note": "事件在范围内；姓名次序和族裔均仅来自媒体及社区团体转述，警方未公布身份，需人工审核。",
       "seed_urls": [
-        "https://www.hankyung.com/article/2026121897487",
-        "https://news.sbs.co.kr/english/article.do?news_id=N1008897396"
+        "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/",
+        "https://www.wikitree.co.kr/articles/1184581"
       ]
     },
     "lead-ed355ab54f649785": {
@@ -988,10 +1114,23 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事件在美国、2021年之后，暴力致死，已被按谋杀起诉，不论动机均纳入。族裔仍待核实：仅世界日报称 Wong 为华裔，且该报注明其中文名为音译或意译。KTVU、ABC7、CBS、纽约纪事报报道的可见内容均未提及族裔。检方称嫌犯与死者相识，未见来源称本案为仇恨犯罪。",
+      "scope_note": "事件在美国、2021年之后，暴力致死，已被起诉；检方称嫌犯与死者之一相识，已排除亲密伴侣/家庭案件和执法致死。但仍无英文来源说明 Wong 的族裔；只有世界日报称其为华裔。按规则族裔须有来源明确说明，需人工复核。",
       "seed_urls": [
-        "https://www.ktvu.com/news/2-victims-killed-sf-haight-ashbury-home-during-bible-study-remembered-giving-people-2nd-chances",
-        "https://www.worldjournal.com/wj/story/121368/9945714"
+        "https://www.newsbreak.com/news/5074854262961-attorney-for-suspect-in-deadly-sf-bible-study-attack-to-seek-mental-evaluation",
+        "https://www.sfchronicle.com/sf/article/haight-ashbury-killings-charges-22583966.php"
+      ]
+    },
+    "lead-dcd981c867b18f4c": {
+      "id": "lead-dcd981c867b18f4c",
+      "name": "Kim Nak-ho",
+      "place": "St. Louis, MO",
+      "incident": "2022-02-09",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "据该来源，他是 Korean-American，事发日期在2021年之后，属抢劫伤害致死，可能在范围内。但这是来自更早年份的旧文线索；窗口期内没有新进展，原始 St. Louis Today 报道未核对，案件是否已在登记册中也未知。",
+      "seed_urls": [
+        "https://en.koreadaily.com/korean-american-storeowner-attacked-in-february-robbery-dies-from-his-injuries/"
       ]
     }
   }
