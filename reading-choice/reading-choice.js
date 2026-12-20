@@ -1,6 +1,10 @@
 window.ReadingChoice = (function () {
   "use strict";
   const passages = {
+    "2026-011": {
+      en: ["The driver got out, opened the trunk and shot Aikebaer, who was inside. Deputies then shot and killed the driver."],
+      zh: ["驾驶车辆的男子下车后打开后备箱，向里面的 Aikebaer 开枪。县警员随后击毙了这名男子。"]
+    },
     "P-2026-01": {
       en: ["On the afternoon of Friday, November 20, 2026, officers called to her apartment on Catherine Street in Manhattan’s Chinatown found her unconscious with trauma to her face and neck.","The criminal complaint describes apparent strangulation with a cord, and her 66-year-old roommate was also hurt."],
       zh: ["2026 年 11 月 20 日（星期五）下午，警方接报赶到曼哈顿唐人街 Catherine Street 她的公寓，发现她已失去意识，脸部和颈部有创伤。","刑事控告书描述她疑似被绳索勒颈致死，与她同住的 66 岁室友也受了伤。"]

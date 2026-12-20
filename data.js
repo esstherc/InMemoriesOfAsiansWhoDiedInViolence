@@ -2282,22 +2282,22 @@ window.ASIAN_DATA = {
    "incident": "2026-07-29",
    "died": "2026-07-29",
    "how": {
-    "en": "After the power to his home was cut, he went outside to check, was shot and kidnapped, and was later found dead in the trunk of a car.",
-    "zh": "家中被断电后，他出门查看，遭枪击并被绑架，后来被发现死在一辆车的后备箱里。"
+    "zh": "家中停电后，他出门查看时遭到绑架。警方拦下涉案车辆后，他遭枪击身亡。",
+    "en": "He was abducted after going outside to check a power outage at home. He was fatally shot after deputies stopped the vehicle."
    },
    "life": {
     "en": "Shukur Aikebaer was 60, an immigrant from China and part of the Uyghur community in Chino Hills. He was the sole provider for his wife and three daughters. His eldest daughter called him “the greatest father ever.” Family photos show him surrounded by his wife and daughters, including one of him hugging a daughter at her graduation.",
     "zh": "Shukur Aikebaer 六十岁，来自中国的移民，是奇诺岗维吾尔社区的一员。他是妻子和三个女儿唯一的经济支柱。大女儿称他是“最好的父亲”。家人的照片里，他被妻子和女儿们围在中间，其中一张是他在女儿毕业典礼上拥抱她。"
    },
    "what": {
-    "en": "On the night of July 29, 2026, power to his home was cut. When he went outside to check the electrical panel, two men shot and kidnapped him. Deputies stopped the car after a short pursuit, and he was found dead in the trunk. Authorities said he had a prior working relationship with one of the suspects.",
-    "zh": "2026 年 7 月 29 日夜里，他家的电源被切断。他出门检查电箱时，两名男子向他开枪并将他绑架。副警长经短暂追逐拦下汽车，发现他已死在后备箱里。当局说，他与其中一名嫌疑人此前有过共事关系。"
+    "zh": "2026 年 7 月 29 日夜里，他家的电源被切断。他出门检查电箱时遭枪击，并被两名男子绑架。据警方介绍，县警员短暂追赶后拦下涉案车辆。驾驶车辆的男子下车后打开后备箱，向里面的 Aikebaer 开枪。县警员随后击毙了这名男子。另一名嫌疑人被捕。当局说，他与其中一名嫌疑人此前有过共事关系。",
+    "en": "On the night of July 29, 2026, power to his home was cut. When he went outside to check the electrical panel, he was shot. Two men abducted him. According to authorities, sheriff’s deputies stopped the vehicle after a short pursuit. The driver got out, opened the trunk and shot Aikebaer, who was inside. Deputies then shot and killed the driver.The other suspect was arrested. Authorities said Aikebaer had previously worked with one of the suspects."
    },
    "updates": [
     {
      "date": "2026-08-04",
-     "en": "The surviving suspect pleaded not guilty to murder at his first court appearance.",
-     "zh": "幸存的嫌疑人首次出庭，对谋杀指控作无罪抗辩。",
+     "en": "The defendant pleaded not guilty to murder at his first court appearance.",
+     "zh": "被告首次出庭，对谋杀指控作无罪抗辩。",
      "stage": "appearance",
      "src": {
       "label": "ABC7 Los Angeles",
@@ -2308,8 +2308,8 @@ window.ASIAN_DATA = {
     },
     {
      "date": "2026-08-03",
-     "en": "The district attorney charged the surviving suspect, a 66-year-old man, with murder under the felony-murder rule. The other suspect was killed by deputies.",
-     "zh": "地区检察官依重罪谋杀规则，以谋杀罪起诉幸存的 66 岁嫌疑人。另一名嫌疑人已被副警长击毙。",
+     "en": "The San Bernardino County District Attorney charged the 66-year-old defendant with murder under the felony-murder rule. Prosecutors alleged that he helped plan and carry out the kidnapping. Sheriff’s deputies shot and killed the other suspect.",
+     "zh": "圣贝纳迪诺县地区检察官依据重罪谋杀规则，以谋杀罪起诉了被捕的 66 岁男子。检方指控他参与策划并协助实施绑架。另一名嫌疑人已被县警员击毙。",
      "stage": "charges",
      "src": {
       "label": "San Bernardino County District Attorney",
@@ -3803,16 +3803,16 @@ window.ASIAN_DATA = {
    "incident": "2024-12-31",
    "died": "2025-01-03",
    "how": {
-    "en": "She was shot during a New Year’s Eve robbery at her family’s supermarket while trying to stop the robbers, and died three days later.",
-    "zh": "跨年夜，她在自家超市里试图阻止歹徒拿走香烟时遭枪击，三天后在医院去世。"
+    "zh": "跨年夜，她在自家超市试图制止一起抢劫时遭枪击，三天后在医院去世。",
+    "en": "She was shot while trying to stop a robbery at her family’s supermarket on New Year’s Eve. She died in the hospital three days later."
    },
    "life": {
     "en": "Thanh Vu owned Viet My Supermarket in New Orleans East for more than 30 years. She was a mother of six. After Hurricane Katrina the store came to serve many Hispanic immigrants, and neighbors remembered that she rehired former employees. Nearly 100 neighbors of every background gathered outside the store to remember her, and her eldest daughter, Hang Vu, thanked them for their kind words and memories of her mother.",
     "zh": "Thanh Vu 在新奥尔良东区经营 Viet My 超市三十多年，是六个孩子的母亲。卡特里娜飓风之后，这家店也服务许多拉美裔移民；街坊记得她常常重新雇用旧员工。近百位来自不同族裔的邻居聚集在店门外悼念她，大女儿 Hang Vu 含泪感谢大家对母亲的美好回忆和温暖话语。"
    },
    "what": {
-    "en": "On New Year’s Eve 2024, three people robbed her store. She was shot while trying to stop them from taking cartons of cigarettes, and she died in a hospital on January 3, 2025. Police described an armed robbery.",
-    "zh": "2024 年跨年夜，三个人闯入她的店里抢劫。她在试图阻止他们拿走整条香烟时中枪，2025 年 1 月 3 日在医院去世。警方称这是一起持枪抢劫案。"
+    "zh": "2024 年 12 月 31 日傍晚，新奥尔良东部的 Viet My 超市发生一起持械抢劫案。据 FOX 8 援引调查人员的说法，Thanh Vu 试图阻止嫌疑人拿走成条的香烟，其间遭到枪击。她被送往医院，于 2025 年 1 月 3 日去世。",
+    "en": "On the evening of December 31, 2024, an armed robbery took place at Viet My Supermarket in New Orleans East. According to investigators cited by FOX 8, Thanh Vu was shot when she tried to stop the suspects from taking cartons of cigarettes. She died in the hospital on January 3, 2025."
    },
    "updates": [
     {
@@ -3925,20 +3925,10 @@ window.ASIAN_DATA = {
     "zh": "Shawn Yim 五十九岁，是 King County Metro 的公交司机。一位同事兼朋友说，他是 Atlantic Base 为数不多的韩裔司机之一，为人正派，笑声爽朗，常选夜班路线。工会领导说他人缘好，受人尊敬。他去世前曾向司机工会反映过安全方面的担忧。他是忠诚的朋友、善良而体贴的公交司机，也是爱家的丈夫，在 King County Metro 开车。家人记得他的温暖、善良，尤其是那个照亮每一天、每个场合的笑容。同事说他总带来积极的能量，是一个有高尚道德、分得清是非的人。他常主动要求加班，多是夜班，为的是养家。亲近的朋友叫他“Yimmer”，记得他是了不起的家庭男人、同事，也是铁杆的梦幻橄榄球玩家。"
    },
    "what": {
-    "en": "Shortly before 3 a.m. on Wednesday, December 18, 2024, Yim was stabbed near 15th Avenue NE in Seattle’s University District after an altercation with a passenger. He died near the scene. His death was the first killing of a Metro driver on duty in 26 years. Police arrested a 53-year-old man on December 21, 2024. According to Korea Daily, in November 2025 he was charged with second-degree murder and third-degree assault. These are allegations. No fetched source reports a bias allegation.",
-    "zh": "2024 年 12 月 18 日（星期三）凌晨 3 点前不久，Yim 在西雅图大学区 15th Avenue NE 附近，与一名乘客发生争执后被刺伤，在现场附近去世。这是 26 年来第一次有 Metro 司机在执勤时被杀。警方于 2024 年 12 月 21 日逮捕了一名 53 岁男子。据《韩国日报》报道，2025 年 11 月他被控二级谋杀和三级伤害。这些均为指控。没有已读来源报道偏见方面的指控。"
+    "en": "Shortly before 3 a.m. on Wednesday, December 18, 2024, Yim was stabbed near 15th Avenue NE in Seattle’s University District after an altercation with a passenger. He died near the scene. His death was the first killing of a Metro driver on duty in 26 years. Police arrested a 53-year-old man on December 21, 2024. On December 23, King County prosecutors charged the defendant with first-degree murder, second-degree assault and third-degree assault. They also sought a deadly weapon enhancement on the murder charge. On January 6, 2025, the defendant pleaded not guilty in King County Superior Court. The reports we reviewed did not mention any allegation of bias.",
+    "zh": "2024 年 12 月 18 日（星期三）凌晨 3 点前不久，Yim 在西雅图大学区 15th Avenue NE 附近，与一名乘客发生争执后被刺伤，在现场附近去世。这是 26 年来第一次有 Metro 司机在执勤时被杀。警方于 2024 年 12 月 21 日逮捕了一名 53 岁男子。12 月 23 日，金县检方以一级谋杀罪、二级伤害罪和三级伤害罪起诉被告，并就谋杀指控提出使用致命武器的量刑加重主张。2025 年 1 月 6 日，被告在金县高等法院出庭，对相关指控作无罪抗辩。我们查阅的报道中未提及有关偏见动机的指控。"
    },
    "updates": [
-    {
-     "date": "2025-11-18",
-     "en": "Korea Daily reported that the man arrested was charged with second-degree murder and third-degree assault.",
-     "zh": "《韩国日报》报道，被捕男子被控二级谋杀和三级伤害。",
-     "stage": "background",
-     "src": {
-      "label": "Korea Daily",
-      "url": "https://en.koreadaily.com/?p=55136"
-     }
-    },
     {
      "date": "2025-01-06",
      "stage": "arraignment",
@@ -3952,6 +3942,18 @@ window.ASIAN_DATA = {
      "level": "state_trial"
     },
     {
+     "zh": "金县检方以一级谋杀罪、二级伤害罪和三级伤害罪起诉被告，并就谋杀指控提出使用致命武器的量刑加重主张。",
+     "en": "King County prosecutors charged the defendant with first-degree murder, second-degree assault and third-degree assault. They also sought a deadly weapon enhancement on the murder charge.",
+     "date": "2024-12-23",
+     "stage": "charges",
+     "src": {
+      "label": "KUOW",
+      "url": "https://www.kuow.org/crime/2024-12-23/man-charged-with-murder-assault-in-fatal-stabbing-of-seattle-bus-driver"
+     },
+     "court": "King County Superior Court, Washington",
+     "level": "state_trial"
+    },
+    {
      "date": "2024-12-23",
      "en": "Fellow drivers and union leaders remembered him; his death was the first on-duty killing of a Metro driver in 26 years.",
      "zh": "同事和工会领导追忆了他；这是 26 年来 Metro 司机首次在执勤时被杀。",
@@ -3959,6 +3961,16 @@ window.ASIAN_DATA = {
      "src": {
       "label": "KUOW",
       "url": "https://kuow.org/stories/veteran-metro-driver-it-s-not-that-busses-are-unsafe-seattle-is-unsafe"
+     }
+    },
+    {
+     "zh": "西雅图警方逮捕了一名 53 岁男子。",
+     "en": "Seattle police arrested a 53-year-old man.",
+     "date": "2024-12-21",
+     "stage": "arrest",
+     "src": {
+      "label": "Seattle Police Department",
+      "url": "https://spdblotter.seattle.gov/2024/12/18/detectives-investigating-homicide-in-the-university-district/"
      }
     }
    ],
@@ -4444,8 +4456,8 @@ window.ASIAN_DATA = {
     "zh": "Yasuomi Hashimura 七十九岁，是日裔美国摄影师，出生在大阪，1968 年移居美国。他以商业摄影闻名，拍过可口可乐、Absolut 和松下的广告，1974 年开设了 Hashi Studio。AsAmNews 说他帮助过许多日本移民。他 1945 年出生于大阪府茨木市，在战后的阴影里长大：两岁丧父，家里很穷。1974 年，他用积蓄和一笔 5000 美元的贷款在曼哈顿开了自己的影棚，拍过 Stuart Weitzman 等品牌的广告，并在 2006 年出版摄影集《Hashigraphy》。日本协会（Japan Society）说，纽约日本社群会永远珍视他的贡献。"
    },
    "what": {
-    "en": "On the evening of October 22, 2024, as Hashimura walked home in Manhattan, a stranger struck his cane and pushed him. He fell, hit his head and stayed unconscious for nearly three weeks. NextShark says he died on November 11; other outlets give a different date. Police arrested a man the next day and he was charged with manslaughter. Police said the two men did not know each other and a motive is unknown. No bias allegation was reported. The latest reports we found are from December 2024.",
-    "zh": "2024 年 10 月 22 日傍晚，Hashimura 在曼哈顿走路回家，一名陌生人击打他的手杖并推了他。他摔倒，头部受伤，昏迷了近三周。NextShark 说他于 11 月 11 日去世，其他媒体给出的日期不同。警方第二天逮捕了一名男子，以过失杀人罪起诉。警方说两人互不相识，动机不明。没有偏见方面的指控报道。我们找到的最新报道发表于 2024 年 12 月。"
+    "en": "On the evening of October 22, 2024, as Hashimura walked home in Manhattan, a stranger struck his cane and pushed him. He fell, hit his head and stayed unconscious for nearly three weeks. NextShark says he died on November 11; other outlets give a different date. Police arrested a man the next day and he was charged with manslaughter. Police said the two men did not know each other and a motive is unknown. No bias allegation was reported.",
+    "zh": "2024 年 10 月 22 日傍晚，Hashimura 在曼哈顿走路回家，一名陌生人击打他的手杖并推了他。他摔倒，头部受伤，昏迷了近三周。NextShark 说他于 11 月 11 日去世，其他媒体给出的日期不同。警方第二天逮捕了一名男子，以过失杀人罪起诉。警方说两人互不相识，动机不明。没有偏见方面的指控报道。"
    },
    "updates": [
     {
@@ -4545,8 +4557,8 @@ window.ASIAN_DATA = {
     "zh": "Rolando Yanga 六十岁，是菲裔美国人，在 Daly City 一家健身房做兼职清洁工。他是四个孩子的父亲，也是祖父。认识他的人说他善良慷慨，总想着别人。家人发起的筹款为丧葬费用和家庭开支筹得四万三千多美元。Daly City 市长谴责了这起杀害，并指出这是该市 2024 年的第一起凶案。在家人心中，他是挚爱的父亲。那辆卡车象征着他的勤劳与爱，家人希望把它留在家里。"
    },
    "what": {
-    "en": "On September 29, 2024, Yanga was shot after a dispute that began at the gym, in which he had told a member to follow the facility’s rules. Prosecutors called the killing an “execution murder.” A 21-year-old gym member was arrested and charged with murder with enhancements, and his mother was charged as an accessory. These are allegations. Neither source reports a bias motive. The latest reports we found are from October 2024.",
-    "zh": "2024 年 9 月 29 日，Yanga 在健身房里因一场争执被枪杀；起因是他让一名会员遵守场馆规定。检方称这是一起“处决式谋杀”。一名 21 岁的健身房会员被捕，被控带加重情节的谋杀罪，他的母亲被控为从犯。这些均为指控。两个来源都没有报道偏见动机。我们找到的最新报道发表于 2024 年 10 月。"
+    "en": "On September 29, 2024, Yanga was shot after a dispute that began at the gym, in which he had told a member to follow the facility’s rules. Prosecutors called the killing an “execution murder.” A 21-year-old gym member was arrested and charged with murder with enhancements, and his mother was charged as an accessory. These are allegations. Neither source reports a bias motive.",
+    "zh": "2024 年 9 月 29 日，Yanga 在健身房里因一场争执被枪杀；起因是他让一名会员遵守场馆规定。检方称这是一起“处决式谋杀”。一名 21 岁的健身房会员被捕，被控带加重情节的谋杀罪，他的母亲被控为从犯。这些均为指控。两个来源都没有报道偏见动机。"
    },
    "updates": [
     {
@@ -5097,8 +5109,8 @@ window.ASIAN_DATA = {
     "zh": "Joon Hee Han 十九岁，是韩裔美国人。他被袭击时正在去兼职的路上。父亲向社区求助，以支付医疗和丧葬费用。按照家人所说他生前表达过的心愿，他的器官被捐献。他活力四射、心地善良，性格明朗，热爱攀岩，坚持健身，也爱参加电音派对，在社区里很有存在感。"
    },
    "what": {
-    "en": "On July 18, 2024, in Koreatown, Los Angeles, a stranger who had passed him on the street returned, pushed him from behind and punched him, according to the Korea Times. He collapsed on July 23 while with friends and was taken to hospital. He was declared brain-dead on July 25, and his family later chose to end life support. The Los Angeles Police Department homicide unit is investigating and no suspect has been named. The Korea Times reported that an autopsy tied the brain damage to the assault. Neither article reports an official finding of bias. The latest reports we found are from August 2024.",
-    "zh": "据《韩国时报》报道，2024 年 7 月 18 日，在洛杉矶韩国城，一名在街上与他擦肩而过的陌生人折返，从背后推了他一把并击打。7 月 23 日他和朋友在一起时昏倒，被送往医院，7 月 25 日被宣告脑死亡，家人后来决定撤掉生命维持。洛杉矶警局凶案组正在调查，尚未公布嫌疑人。《韩国时报》报道，尸检将脑损伤与这次袭击联系起来。两篇报道都没有官方的偏见认定。我们找到的最新报道发表于 2024 年 8 月。"
+    "en": "On July 18, 2024, in Koreatown, Los Angeles, a stranger who had passed him on the street returned, pushed him from behind and punched him, according to the Korea Times. He collapsed on July 23 while with friends and was taken to hospital. He was declared brain-dead on July 25, and his family later chose to end life support. The Los Angeles Police Department homicide unit is investigating and no suspect has been named. The Korea Times reported that an autopsy tied the brain damage to the assault. Neither article reports an official finding of bias.",
+    "zh": "据《韩国时报》报道，2024 年 7 月 18 日，在洛杉矶韩国城，一名在街上与他擦肩而过的陌生人折返，从背后推了他一把并击打。7 月 23 日他和朋友在一起时昏倒，被送往医院，7 月 25 日被宣告脑死亡，家人后来决定撤掉生命维持。洛杉矶警局凶案组正在调查，尚未公布嫌疑人。《韩国时报》报道，尸检将脑损伤与这次袭击联系起来。两篇报道都没有官方的偏见认定。"
    },
    "updates": [
     {
@@ -5235,8 +5247,8 @@ window.ASIAN_DATA = {
     "zh": "Corazon Dandan 七十四岁，来自菲律宾，兄弟姐妹八人，住在 Daly City。她在旧金山市中心一家酒店做了几十年电话接线员，多年来下班晚归都乘同一班 BART。她的哥哥说她甜美、善良、有爱心。她的侄子说，她帮着带大了他，还帮他付医学院的学费。哥哥说她约 25 年里打两份工，攒钱想在菲律宾盖房子。"
    },
    "what": {
-    "en": "On the night of July 1, 2024, at Powell Street BART station in San Francisco, Dandan was pushed into an oncoming train as she waited on the platform after finishing her shift. She died of her injuries at the hospital. A 49-year-old man described as homeless was arrested at the station and charged with murder, according to the district attorney. These are allegations. The family’s nephew said he did not think the attack was racially motivated. No fetched source reports an official bias finding. The latest reports we found are from July 2024.",
-    "zh": "2024 年 7 月 1 日夜里，在旧金山 Powell Street 的 BART 站，Dandan 下班后在站台候车，被人推到进站的列车前。她在医院因伤去世。据地区检察官说，一名被描述为无家可归的 49 岁男子在车站被捕，被控谋杀。这些均为指控。她的侄子说他不认为这起袭击出于种族动机。没有已读来源报道官方的偏见认定。我们找到的最新报道发表于 2024 年 7 月。"
+    "en": "On the night of July 1, 2024, at Powell Street BART station in San Francisco, Dandan was pushed into an oncoming train as she waited on the platform after finishing her shift. She died of her injuries at the hospital. A 49-year-old man described as homeless was arrested at the station and charged with murder, according to the district attorney. These are allegations. The family’s nephew said he did not think the attack was racially motivated. The reports we reviewed did not mention any official finding of bias.",
+    "zh": "2024 年 7 月 1 日夜里，在旧金山 Powell Street 的 BART 站，Dandan 下班后在站台候车，被人推到进站的列车前。她在医院因伤去世。据地区检察官说，一名被描述为无家可归的 49 岁男子在车站被捕，被控谋杀。这些均为指控。她的侄子说他不认为这起袭击出于种族动机。在我们查阅的报道中，未见官方将这起袭击认定为出于偏见。"
    },
    "updates": [
     {
@@ -5414,8 +5426,8 @@ window.ASIAN_DATA = {
     "zh": "Expedito “X” De Leon 五十岁，出生在菲律宾奥尔莫克，14 岁搬到加州。他 1994 年到 1997 年在美国陆军担任炮兵，在 UPS 做了 27 年司机。他已婚，留下一个儿子、一个女儿和两个继子。他爱看突袭者队、湖人队和道奇队的比赛，爱办烧烤，也爱山地骑行。朋友记得他勤劳、爱家。他住在 Aliso Viejo，邻居说大家会很想念他；UPS 的同事们也为他的家人发起了筹款。"
    },
    "what": {
-    "en": "Prosecutors say that at about 3 p.m. on Thursday, May 16, 2024, De Leon was shot while in his UPS truck in Irvine by a man who was his co-worker and childhood friend. The man was charged with murder with special-circumstance allegations, had not entered a plea at his arraignment, and a hearing was set for June 10. These are allegations. Authorities had not released a motive and the source reports no bias allegation. The latest report we found is from May 2024.",
-    "zh": "据检方说法，2024 年 5 月 16 日（星期四）下午约三点，De Leon 在尔湾自己的 UPS 货车里，被他的同事兼儿时好友开枪杀害。该男子被以带特殊情节指控的谋杀罪起诉，在提审时没有做出答辩，听证定于 6 月 10 日。这些均为指控。当局没有公布动机，来源也没有报道偏见方面的指控。我们找到的最新报道发表于 2024 年 5 月。"
+    "en": "Prosecutors say that at about 3 p.m. on Thursday, May 16, 2024, De Leon was shot while in his UPS truck in Irvine by a man who was his co-worker and childhood friend. The man was charged with murder with special-circumstance allegations, had not entered a plea at his arraignment, and a hearing was set for June 10. These are allegations. Authorities had not released a motive and the source reports no bias allegation.",
+    "zh": "据检方说法，2024 年 5 月 16 日（星期四）下午约三点，De Leon 在尔湾自己的 UPS 货车里，被他的同事兼儿时好友开枪杀害。该男子被以带特殊情节指控的谋杀罪起诉，在提审时没有做出答辩，听证定于 6 月 10 日。这些均为指控。当局没有公布动机，来源也没有报道偏见方面的指控。"
    },
    "updates": [
     {
@@ -5544,8 +5556,8 @@ window.ASIAN_DATA = {
     "zh": "Yuping Jiao 四十五岁，从中国移民而来，在犹他州 Midvale 的一家按摩店工作。出事那天她一个人在店里。她联系不上时，哥哥去店里查看。公开报道对她的生平着墨不多。"
    },
    "what": {
-    "en": "Officials believe Jiao was attacked on January 4, 2024, at the spa where she worked. Police said she was stabbed multiple times and urged others in similar work to take precautions. On January 30, 2024, a 39-year-old California man was charged with first-degree felony murder. These are allegations, and he is presumed innocent. The district attorney said the two did not meet by accident and that the man had been texting Jiao before her death. Authorities had not stated a motive, and no source reports a bias finding. The latest reports we found are from January 2024.",
-    "zh": "官员认为，Jiao 是在 2024 年 1 月 4 日在她工作的按摩店里遭到袭击。警方说她被多次刺伤，并提醒从事类似工作的人注意防范。2024 年 1 月 30 日，一名 39 岁的加州男子被控一级重罪谋杀。这些均为指控，他被推定无罪。地区检察官说两人并非偶然相识，该男子在她遇害前一直在给她发短信。当局没有说明动机，也没有来源报道偏见方面的认定。我们找到的最新报道发表于 2024 年 1 月。"
+    "en": "Officials believe Jiao was attacked on January 4, 2024, at the spa where she worked. Police said she was stabbed multiple times and urged others in similar work to take precautions. On January 30, 2024, a 39-year-old California man was charged with first-degree felony murder. These are allegations, and he is presumed innocent. The district attorney said the two did not meet by accident and that the man had been texting Jiao before her death. Authorities had not stated a motive, and no source reports a bias finding.",
+    "zh": "官员认为，Jiao 是在 2024 年 1 月 4 日在她工作的按摩店里遭到袭击。警方说她被多次刺伤，并提醒从事类似工作的人注意防范。2024 年 1 月 30 日，一名 39 岁的加州男子被控一级重罪谋杀。这些均为指控，他被推定无罪。地区检察官说两人并非偶然相识，该男子在她遇害前一直在给她发短信。当局没有说明动机，也没有来源报道偏见方面的认定。"
    },
    "updates": [
     {
@@ -5791,8 +5803,8 @@ window.ASIAN_DATA = {
     "zh": "Andrei “Nico” Gianan 二十四岁，是五个兄弟姐妹中最小的。除夕那天他在圣佩德罗的一家 Wingstop 上完班，然后去参加聚会。姐姐 Nina 记得他有感染力的笑容和一颗大大的心，说他能让整个房间的人笑起来。家人捐出了他的器官。他有点傻气、随和，害羞但善于观察，敢闯却有时过于谨慎，想到什么、喜欢或不喜欢什么都坦率地说。他从来不只想着自己，总是想着别人。"
    },
    "what": {
-    "en": "Gianan was shot around 1 a.m. on January 1, 2024, in Manhattan Beach, California, while on his way to a party. In the January 2024 reports no suspect or arrest had been announced, and the Los Angeles County Sheriff’s Department homicide bureau had taken the case. NextShark reported that Manhattan Beach police believed the shooting was not random. No hate-crime allegation was reported. The latest reports we found are from January 2024.",
-    "zh": "2024 年 1 月 1 日凌晨约一点，Gianan 在去参加聚会的路上，在加州 Manhattan Beach 被枪杀。2024 年 1 月的报道中，尚未公布嫌疑人或逮捕，洛杉矶县警长办公室凶案组接手了此案。NextShark 报道，Manhattan Beach 警方认为这起枪击并非随机。没有仇恨犯罪指控的报道。我们找到的最新报道发表于 2024 年 1 月。"
+    "en": "Gianan was shot around 1 a.m. on January 1, 2024, in Manhattan Beach, California, while on his way to a party. In the January 2024 reports no suspect or arrest had been announced, and the Los Angeles County Sheriff’s Department homicide bureau had taken the case. NextShark reported that Manhattan Beach police believed the shooting was not random. No hate-crime allegation was reported.",
+    "zh": "2024 年 1 月 1 日凌晨约一点，Gianan 在去参加聚会的路上，在加州 Manhattan Beach 被枪杀。2024 年 1 月的报道中，尚未公布嫌疑人或逮捕，洛杉矶县警长办公室凶案组接手了此案。NextShark 报道，Manhattan Beach 警方认为这起枪击并非随机。没有仇恨犯罪指控的报道。"
    },
    "updates": [
     {
@@ -5911,13 +5923,13 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
-     "date": "2023-06-29",
+     "date": "2023-06-28",
      "en": "Police released video of an officer killing the gunman; reports said police had not announced a motive.",
      "zh": "警方公布了警察击毙枪手的视频；报道称警方尚未公布动机。",
      "stage": "police",
      "src": {
-      "label": "AP via PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/police-release-video-of-officer-killing-a-neo-nazi-gunman-at-allen-tx-mall-mass-shooting"
+      "label": "Associated Press via KIFI",
+      "url": "https://localnews8.com/news/2023/06/28/police-release-body-camera-video-of-an-officer-killing-the-gunman-who-killed-8-at-a-texas-mall/"
      }
     },
     {
@@ -6111,13 +6123,13 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
-     "date": "2023-06-29",
+     "date": "2023-06-28",
      "en": "Police released video of an officer killing the gunman; reports said police had not announced a motive.",
      "zh": "警方公布了警察击毙枪手的视频；报道称警方尚未公布动机。",
      "stage": "police",
      "src": {
-      "label": "AP via PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/police-release-video-of-officer-killing-a-neo-nazi-gunman-at-allen-tx-mall-mass-shooting"
+      "label": "Associated Press via KIFI",
+      "url": "https://localnews8.com/news/2023/06/28/police-release-body-camera-video-of-an-officer-killing-the-gunman-who-killed-8-at-a-texas-mall/"
      }
     },
     {
@@ -6311,13 +6323,13 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
-     "date": "2023-06-29",
+     "date": "2023-06-28",
      "en": "Police released video of an officer killing the gunman; reports said police had not announced a motive.",
      "zh": "警方公布了警察击毙枪手的视频；报道称警方尚未公布动机。",
      "stage": "police",
      "src": {
-      "label": "AP via PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/police-release-video-of-officer-killing-a-neo-nazi-gunman-at-allen-tx-mall-mass-shooting"
+      "label": "Associated Press via KIFI",
+      "url": "https://localnews8.com/news/2023/06/28/police-release-body-camera-video-of-an-officer-killing-the-gunman-who-killed-8-at-a-texas-mall/"
      }
     },
     {
@@ -6713,8 +6725,8 @@ window.ASIAN_DATA = {
     "zh": "Michelle Go 是一位四十岁的华裔，住在曼哈顿上西区。她在加州 Fremont 长大，毕业于 UCLA，后来就读于纽约大学斯特恩商学院，在德勤做咨询。朋友们说她乐于把时间给别人：她在纽约 Junior League 做志愿者，帮助无家可归的人，并为他们奔走了大约十年。她刚和朋友去马尔代夫旅行回来，庆祝自己的 40 岁生日。家人说，她热爱旅行，也热爱帮助别人。朋友们记得她风趣、爱笑、体贴，是深受喜爱的朋友、女儿、姐妹和同事，也是为公共议题发声的人。大家说她是有爱心的天生领导者，也是忠诚的朋友。"
    },
    "what": {
-    "en": "On Saturday morning, January 15, 2022, at the Times Square-42nd Street subway station, Go was pushed in front of an oncoming train and fatally struck. Police said the attack was unprovoked and that she did not appear to have interacted with the man they accused. He was charged with second-degree murder. He was found unfit to stand trial; by April 20, 2022 he had been remanded to the custody of the city’s Department of Mental Health and Hygiene, and the Manhattan District Attorney’s office said he would be sent to a psychiatric facility for an indefinite period. He has not been tried and no conviction has been entered. On the day of the attack, police said it was unclear whether she was targeted because of her race; in April 2022, ABC7 reported that unnamed officials said they do not believe it was a hate crime. No hate-crime charge has been reported. The most recent report we found is from April 2022.",
-    "zh": "2022 年 1 月 15 日（星期六）上午，在时报广场-42 街地铁站，Go 被人推到进站的列车前，当场被撞身亡。警方说这起袭击没有任何起因，她似乎没有和被指控的男子有过接触。该男子被控二级谋杀。他被认定无法出庭受审；至 2022 年 4 月 20 日，他已被移交纽约市心理健康与卫生局看管，曼哈顿地区检察官办公室说他将被送往精神病院，期限不定。他没有受审，也没有被定罪。袭击当天，警方说尚不清楚她是否因种族被盯上；2022 年 4 月，ABC7 报道称，匿名官员说他们不认为这是一起仇恨犯罪。目前没有关于仇恨犯罪指控的报道。我们找到的最新报道发表于 2022 年 4 月。"
+    "en": "On Saturday morning, January 15, 2022, at the Times Square-42nd Street subway station, Go was pushed in front of an oncoming train and fatally struck. Police said the attack was unprovoked and that she did not appear to have interacted with the man they accused. He was charged with second-degree murder. He was found unfit to stand trial; by April 20, 2022 he had been remanded to the custody of the city’s Department of Mental Health and Hygiene, and the Manhattan District Attorney’s office said he would be sent to a psychiatric facility for an indefinite period. He has not been tried and no conviction has been entered. On the day of the attack, police said it was unclear whether she was targeted because of her race; in April 2022, ABC7 reported that unnamed officials said they do not believe it was a hate crime. No hate-crime charge has been reported.",
+    "zh": "2022 年 1 月 15 日（星期六）上午，在时报广场-42 街地铁站，Go 被人推到进站的列车前，当场被撞身亡。警方说这起袭击没有任何起因，她似乎没有和被指控的男子有过接触。该男子被控二级谋杀。他被认定无法出庭受审；至 2022 年 4 月 20 日，他已被移交纽约市心理健康与卫生局看管，曼哈顿地区检察官办公室说他将被送往精神病院，期限不定。他没有受审，也没有被定罪。袭击当天，警方说尚不清楚她是否因种族被盯上；2022 年 4 月，ABC7 报道称，匿名官员说他们不认为这是一起仇恨犯罪。目前没有关于仇恨犯罪指控的报道。"
    },
    "updates": [
     {
