@@ -140,12 +140,12 @@
       heading.textContent = t("资料收集方法", "How we gather information");
       methods.appendChild(heading);
       const paragraphs = zh ? [
-        "本网站记录自 2021 年以来，在美国因暴力而离世的亚裔人士。",
+        "本网站记录自 2021 年以来，在美国因暴力而离世的亚裔人士。我们收录的案件有着不同的背景和动机，是否涉及种族仇恨并非收录条件。",
         "受限于我们能够使用的语言和接触到的资料，目前收录的人物主要来自东亚和东南亚社群。这些记录只能呈现美国亚裔群体中的一小部分；我们欢迎其他社群提供建议和线索。",
         "我们尽可能交叉核实不同来源的信息，参考新闻、社交媒体、政府及司法机关公开资料、筹款页面等，整理逝者的生平和案件进展。",
         "我们意识到这些记录中仍有许多缺失，也无法反映美国所有因暴力而离世的亚裔人数及其分布。随着新的资料出现，我们会持续补充和更正。"
       ] : [
-        "This site remembers Asian people who have lost their lives to violence in the United States since 2021.",
+        "This site remembers Asian people who have lost their lives to violence in the United States since 2021. The circumstances and motives behind these cases vary. We include cases regardless of whether they involve racial hatred.",
         "The languages we can work in and the sources we can access mean that the people documented here currently come mainly from East and Southeast Asian communities. These records represent only a small part of Asian communities in the United States, and we welcome suggestions and leads from other communities.",
         "We draw on news reports, social media, public records from government agencies and courts, fundraising pages and other sources to tell each person’s story and follow developments in their case. We cross-check sources whenever possible.",
         "We know there are many gaps. These records cannot tell us how many Asian people have died from violence in the United States or how those deaths are distributed. We will continue to add to and correct these records as new information becomes available."
