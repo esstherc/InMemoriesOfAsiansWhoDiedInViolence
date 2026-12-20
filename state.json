@@ -257,10 +257,10 @@
       "case_id": "2026-C02",
       "event_date": "2026-12-01",
       "event_key": "arraignment-no-bail-next-hearing-2027-01-04",
-      "summary": "本次检索只找到对已知事实的重复报道：两名被告12月1日首次出庭，被羁押不得保释。检方指控此案与帮派有关，且为预谋杀人。下次出庭日期为2027年1月4日，属于已排定、尚未发生。罪名条数各报道不一，以上均为检方指控，不是定罪。",
-      "signature": "835ea707a49c6a37d03b188cd98903e797dd6eb3f9ae8ec4e941c5759f3db2e2",
+      "summary": "本次检索只找到对已知事实的重复报道：两名被告12月1日首次出庭，被羁押不得保释，下次出庭为2027年1月4日（已排定、尚未发生）。罪名条数各报道不一（16项或18项），均为检方指控，不是定罪。12月16日至20日未发现新的法律进展、集会或追悼活动。",
+      "signature": "e3e6a541ff9577e3e2fd0b408b2512583a869c08a91b68dc812f959632a1d290",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     "7bea6207403e55620eaee0111621f735d01bf549593e8d2b4cc8e968714edf32": {
       "case_id": "P-2026-01",
@@ -374,10 +374,10 @@
       "case_id": "P-2026-01",
       "event_date": "",
       "event_key": "memorial-and-repeat-coverage-2026-12",
-      "summary": "纪念网站 rememberyu.org（余金花）和 Asian Lives Matter 的纪念页重复了已知的12月9日起诉信息。福克斯新闻12月14日的直播页提到她，是在报道另一起案件的抗议活动时顺带涉及。以上均未出现新的法律进展。",
-      "signature": "6a0ad31ae9f169e59024431e002e30baa10e19202e0b9b1934317b92f7f2ad76",
+      "summary": "Chelsea News 一篇关于唐人街监狱工地夜间施工的文章，提到余金花（Jin/Jinhua Yu）遇害，并称有“Justice for Jin Yu”募款。纪念网站 rememberyu.org 仍在线。均无新的法律进展，属重复或顺带提及。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-20"
     },
     "133bc42599be11b495697c0dd2e521e8f3d28ae554db0688289156816e351247": {
       "case_id": "2021-A01",
@@ -707,10 +707,10 @@
       "case_id": "P-2026-01",
       "event_date": "",
       "event_key": "community-donations-gofundme-2026-12",
-      "summary": "家属 GoFundMe 页面当前显示已筹 240,013 美元，目标 25 万美元，较此前报道的 23 万多美元略增。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实，也没有新的法律进展。",
-      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 248,910 美元，目标显示为 30 万美元；此前记录为 240,013 美元、目标 25 万美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
+      "signature": "0545efb6f859ffbe1c8ba52b69ffc39f28ec4d814ae6cf2b03532fa207ddd2a5",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-20"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -905,10 +905,10 @@
       "case_id": "2026-016",
       "event_date": "2026-12-18",
       "event_key": "funeral-brooklyn-2026-12-18",
-      "summary": "CNN 的 Facebook 页面显示，12月18日（周五）在布鲁克林殡仪馆为梁先生举行葬礼。纽约市长 Mamdani、纽约州总检察长 James 和康涅狄格州总检察长 Tong 到场。他11岁的儿子和家人出席，有亲友从中国赶来；家属律师在仪式上发言。登记册已有葬礼记录，这是重复的社区报道，不是新的法律进展。",
-      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "summary": "CBC（12月18日）和台北时报（12月20日）报道了布鲁克林葬礼：Mamdani 和 Hochul 出席，家属请纽约恩平同乡会协助安排仪式。台北时报称，较年长的男孩被控谋杀并作无罪答辩，较年幼的男孩在家事法庭受审。这些都是已记录事实的重复报道，没有新的法律进展。",
+      "signature": "5f4a93bb5c17f9ca5fae765e66d70f6c5300e4676255afe53c76a3a93f6b292a",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     "2528b8896cd610edd7db7e69ae801a761e3596cf406610f825051ee585da5b41": {
       "case_id": "2026-016",
@@ -999,6 +999,123 @@
       "signature": "3f9b3e058468817e11f778dda9843ae0727b092d0ca015f97282d315b54b74e1",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
+    },
+    "ab93eaf606146844fb0d29c79e7fa46b0758b88e23e1bc0e2b5ab9f8d25874f3": {
+      "case_id": "lead-1c470898a4991165",
+      "event_date": "",
+      "event_key": "uyghur-abduction-murder-chino-ca-july-29",
+      "summary": "The Diplomat 和 IANS 称，维吾尔人 Shukur Aikebaer 在 7 月 29 日晚约 10:15 于加州 Chino 住所外被两人绑架并杀害。来源称调查人员尚未确定动机，其中一名嫌疑人在绑架过程中被警方击毙。两篇文章发表于 2026 年 8 月，摘要未写明年份。登记册里是否已有此案，在本次提供的资料中无法确认。",
+      "signature": "cc01daad8d083acbbb1cfe8ef8e0421814f524dfdf1c376a3586e845e8617234",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "14ed71af18640efebe88b688f0db9bbd78843b996c394227276da423b08e07bd": {
+      "case_id": "lead-94fc1dcb683e995d",
+      "event_date": "2026-12-18",
+      "event_key": "family-homicide-son-charged-funeral-2026-12-18",
+      "summary": "AsAmNews 转述 FOX 5 DC 称，Michael Sang 在弗吉尼亚州 McLean 家中被刺伤，后在医院死亡；其 16 岁儿子被控二级谋杀。法官 12 月 18 日前后准许该少年参加父亲葬礼。报道只写“上周六”，具体日期未明确。来源未写族裔。以上为指控。",
+      "signature": "d1fdccf4484a23a8e88d7fe63e9eda454c6c3a21f86324f6bb09083e4fec9fec",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "1f5eeb39b9e4581f58fe09575254431226dded746fb2cbd6c7005c59349be4d1": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "2026-12-16",
+      "event_key": "charges-two-murder-attempted-murder-arson-announced",
+      "summary": "AsAmNews（12月17日）转述 ABC7：地区检察官 Jenkins 周三宣布，嫌犯被控两项谋杀、一项谋杀未遂和一项纵火。Wong 71 岁，Sue Brown 73 岁。世界日报称 Wong 为“華裔”，12月12日因钝器伤去世。这些都是已记录的事实，指控不等于定罪。",
+      "signature": "8f6d06dda6dd3d8fbb8c775e09a7d2e0b11702c78a90491f36373a41acd1830a",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "6ada53ede4bc29251ffad5b4477cad2488fe71e9997fa8abf7e8d7e2f43bf9fb": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-18",
+      "event_key": "asamnews-dashcam-coverage-2026-12-18",
+      "summary": "AsAmNews（12月18日）报道 SFPD 公布的行车记录仪画面，称警方说奎因曾威胁并撞击该官员的车；家属质疑其使用致命武力，要求以过失杀人起诉。检察官仍需判断是否属于正当防卫。这些是警方和家属各方的说法。页面标签含 Korean American。",
+      "signature": "001f0a809ae0b3e89d01f88f18ee774b08d23be639b6f7b28f1b174514e86abc",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "1ee79359c59041239a504a2b46eaec682301f1ac6fdf5441f2f635af4e9f2b0b": {
+      "case_id": "P-2026-01",
+      "event_date": "2026-12-09",
+      "event_key": "grand-jury-indictment-murder-first-degree-2026-12-09",
+      "summary": "世界日报称，62岁华裔女子余金上月在曼哈顿华埠住所遇害。被告经大陪审团起诉，12月9日出庭，最高罪名升为一级谋杀。同住的66岁男室友也被袭击，已出院。检方称被告面临19项控罪。以上为指控，尚无判决。",
+      "signature": "171e5ae985341ca24fa8c3f6dd8e7764c9956798dd03178760f96550f5a91dc6",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "587171c60f240fc279204671b21d4de5842d976492c21712d53d601f495ec979": {
+      "case_id": "lead-519f41c4622918c1",
+      "event_date": "2026-12-09",
+      "event_key": "hit-and-run-reckless-manslaughter-indictment-2026-12-09",
+      "summary": "AsAmNews 称，28岁护士 Jiayi Zheng 于8月29日在布鲁克林过人行横道时被撞身亡。检方称驾驶人闯红灯、超速后离开现场。被告被控过失杀人和离开事故现场，已作无罪答辩，其律师称抓错了人。文中称其为 AAPI，未写具体族裔。",
+      "signature": "3b1b50a544566d26ba8da17c5c15aa2f160a97534d5a49da75124dcaf903bfd4",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "e991847cd92fc63b6de4c559b801744104c55778966de7f1c7091704668a5f6d": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-17",
+      "event_key": "da-comment-federal-prosecution-2026-12-17",
+      "summary": "VOCO News（12月18日发布，12月20日更新）称，布鲁克林地区检察官 Eric Gonzalez 于12月17日回应要求联邦起诉的呼声，表示若走联邦程序，纽约东区联邦检察署较可能承办。他认为，把三名被告分散到州法院、家事法庭和联邦法院三套体系，会给家属造成困扰。这只是检察官的表态，没有联邦指控的报道。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "afb8162822097773be774e7f0ebee24e0e2e7d9beda9bfb09044096fb407c33b": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-18",
+      "event_key": "we-are-jacky-nonprofit-announced-2026-12-18",
+      "summary": "星岛日报和 cnyes 报道，在12月18日的葬礼上，表弟吳繼明宣布家属将成立非牟利组织「We Are Jacky」，为遭遇暴力的个人和家庭提供法律、医疗、语言、心理和经济等方面的援助。这属于家属声明和纪念类进展，不是法律进展。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "5c3c69c92b9c4b10460a709311180db66b32424eff98bfb41158fbcf6786d0e1": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-17",
+      "event_key": "family-court-15yo-request-excused-jan-11",
+      "summary": "NBC News 报道，12月17日释放听证中，15岁少女的律师请求免除她出席1月11日的庭审，理由是法院外的情况和“外部压力”。法官称将在收到她的行为和遵守情况报告后再决定。该日期已作为预定程序登记，此处是新增的请求，尚无裁定。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "f0025e880884b41ad1ea83207bfdd3ee6a17d40f5c2592fb57c1f62b087422bf": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-18",
+      "event_key": "witness-911-call-and-prior-incidents-detail-2026-12-18",
+      "summary": "NBC News（12月20日前后发布）转述12月18日 SFPD 副局长 Martin 的说法：警方共接到两通 911 报警。第一通来自开枪的非执勤 CBP 官员；约一分钟后，另一名目击者报警，称有女子跟车并喊着要杀司机，随后听到“砰”一声。警方还称，与她的车辆相关的记录显示2024年有两起、2026年2月有一起交通纠纷。开枪者尚未被起诉。这些是警方和律师的说法，不是法院认定。",
+      "signature": "3b7815bb7f86b4938a65cb35d3a31dde73e74e6101d3ad41b20baea07f7f18de",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "b8f1e817cc9f9ab6e8e6300844e873b80145b85199a6f109070e8cfc0d33bfc0": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-19",
+      "event_key": "license-suspension-lifted-chronicle-report",
+      "summary": "SF Chronicle 12月19日前后的报道引述加州机动车管理局（DMV）称，她的驾照在2023年12月至今年5月被吊销。这与此前 Nate 转述的“吊销已于5月解除”一致，只是补充了 DMV 出处，不是新的法律进展。页面只读到摘要，需人工核对原文。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "ee4c5b231aff7d9205de7f13eb8cc128270189bf59c3cf9d2308510bc44dbf53": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "",
+      "event_key": "suspect-prior-threat-convictions-background",
+      "summary": "ABC7（12月18日）依法庭记录报道，被控嫌犯此前有威胁杀人的定罪和联邦调查局调查记录。这是嫌犯背景，不是本案新的法律进展。同日报道重复辩护律师将申请精神评估一事，该事已记录。传讯仍定于12月21日（待发生）。指控不等于定罪。",
+      "signature": "4a48db4f39912350ee825d29bbe8b64f9cd5611bcbe4144d522283b7bdac72c3",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    "c6983980b3379481e911b4348fc26c47fdf698621abeaf4a7df1099659648577": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "",
+      "event_key": "report-second-blow-after-fall-2026-12-18",
+      "summary": "SBS 英文版（12月18日）称死者被击中面部倒地后，头部又被打了一次。多家韩文媒体也有类似说法。警方此前的说法只是一拳致其倒地、头撞水泥地，两者不一致。这是媒体转述，未见警方或检方对此的确认。",
+      "signature": "95802130736fb29b5243dc0f70b4eaf37c3e592b7efe16140e02ab2576b6e951",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
     }
   },
   "last_success": {
@@ -1017,22 +1134,22 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-19",
+    "2026-018": "2026-12-20",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-19",
-    "P-2026-01": "2026-12-19",
+    "2026-C02": "2026-12-20",
+    "P-2026-01": "2026-12-20",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-19",
-    "discovery-community": "2026-12-19",
-    "2026-016": "2026-12-19",
+    "discovery-news": "2026-12-20",
+    "discovery-community": "2026-12-20",
+    "2026-016": "2026-12-20",
     "discovery-social": "2026-12-18",
-    "2026-017": "2026-12-19",
-    "lead-d178baee9c998f5c": "2026-12-19",
-    "lead-e8cbeb3b8a361208": "2026-12-19"
+    "2026-017": "2026-12-20",
+    "lead-d178baee9c998f5c": "2026-12-20",
+    "lead-e8cbeb3b8a361208": "2026-12-20"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -1070,10 +1187,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事件在范围内；姓名次序和族裔均仅来自媒体及社区团体转述，警方未公布身份，需人工审核。",
+      "scope_note": "事件在范围内：2026-11-28发生于美国，非亲密伴侣或家庭案件，也无执法职务背景。姓名次序和族裔仍只来自媒体转述，没有官方或家属的直接说明，需人工审核。被告尚未被判有罪。",
       "seed_urls": [
-        "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/",
-        "https://www.wikitree.co.kr/articles/1184581"
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008898535",
+        "https://www.newsm.com/news/articleView.html?idxno=26937"
       ]
     },
     "lead-ed355ab54f649785": {
@@ -1114,10 +1231,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事件在美国、2021年之后，暴力致死，已被起诉；检方称嫌犯与死者之一相识，已排除亲密伴侣/家庭案件和执法致死。但仍无英文来源说明 Wong 的族裔；只有世界日报称其为华裔。按规则族裔须有来源明确说明，需人工复核。",
+      "scope_note": "事件在美国，发生于2021年之后，暴力致死；检方称嫌犯与死者之一相识，不属亲密伴侣或家庭案件，也不是执法致死。但英文来源均未说明 Wong 的族裔，仅世界日报称其为华裔，需人工复核。",
       "seed_urls": [
-        "https://www.newsbreak.com/news/5074854262961-attorney-for-suspect-in-deadly-sf-bible-study-attack-to-seek-mental-evaluation",
-        "https://www.sfchronicle.com/sf/article/haight-ashbury-killings-charges-22583966.php"
+        "https://abc7news.com/post/suspect-san-francisco-haight-ashbury-bible-study-killings-has-history-death-threats-court-records-show/20173757/",
+        "https://www.nbcbayarea.com/news/local/man-charged-deadly-attack-arson-san-francisco/4192189/"
       ]
     },
     "lead-dcd981c867b18f4c": {
@@ -1131,6 +1248,33 @@
       "scope_note": "据该来源，他是 Korean-American，事发日期在2021年之后，属抢劫伤害致死，可能在范围内。但这是来自更早年份的旧文线索；窗口期内没有新进展，原始 St. Louis Today 报道未核对，案件是否已在登记册中也未知。",
       "seed_urls": [
         "https://en.koreadaily.com/korean-american-storeowner-attacked-in-february-robbery-dies-from-his-injuries/"
+      ]
+    },
+    "lead-1c470898a4991165": {
+      "id": "lead-1c470898a4991165",
+      "name": "Shukur Aikebaer",
+      "place": "Chino, California（来源写作“Chino County”，待核）",
+      "incident": "",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "来源明确写他是维吾尔人，且描述为绑架谋杀，不属于亲密伴侣或家庭案件。但摘要没有写明年份，我只能从发表日期推断是 2026 年，所以事发日期留空。此外只有摘要，且只有评论性文章和转载，没有读到本地警方或检方报道。“Chino County”这一地名也有疑问。需要人工核对。",
+      "seed_urls": [
+        "https://thediplomat.com/2026/08/the-murder-of-a-uyghur-in-america-spotlights-the-dangers-for-the-diaspora/",
+        "https://ianslive.in/killing-of-uyghurs-outside-china-shows-physical-distance-from-xinjiang-no-longer-guarantees-safety-report--20260811153431"
+      ]
+    },
+    "lead-519f41c4622918c1": {
+      "id": "lead-519f41c4622918c1",
+      "name": "Jiayi Zheng",
+      "place": "Brooklyn, NY",
+      "incident": "2026-08-29",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "这是肇事逃逸的交通事故，被控过失杀人，不是典型的暴力致死，规则下可能属于事故，需要人工判断。来源没有写具体族裔，该缺口须注明。",
+      "seed_urls": [
+        "https://asamnews.com/2026/12/09/nurse-jiayi-zheng-killed-hit-and-run-justin-mercado/"
       ]
     }
   }
