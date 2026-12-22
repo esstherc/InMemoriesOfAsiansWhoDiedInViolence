@@ -173,7 +173,7 @@ window.ASIAN_DATA = {
     ],
     "total": 8
    },
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "archive": null,
    "caseStatus": "active",
    "caseSummary": {
@@ -206,6 +206,16 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-12-21",
+     "en": "San Francisco police held a public town hall and released 911 audio and body-camera footage from the December 11 attack. The police account described the rescue of a third victim. Their investigation remains open.",
+     "zh": "旧金山警方召开公开说明会，公布 12 月 11 日袭击案的 911 报警录音和警员随身摄像画面，并说明第三名受害者获救的经过。警方调查仍在继续。",
+     "stage": "police",
+     "src": {
+      "label": "San Francisco Police Department",
+      "url": "https://www.sanfranciscopolice.org/december-21-2026-officer-involved-shooting-ois-town-hall"
+     }
+    },
+    {
      "date": "2026-12-16",
      "en": "San Francisco prosecutors filed two murder counts, one attempted-murder count and an arson charge against a man in connection with the attack. An arraignment was scheduled for that afternoon; the district attorney did not report a verdict.",
      "zh": "旧金山检方就此次袭击对一名男子提出两项谋杀、一项谋杀未遂及纵火指控，并安排当天下午提审；检方没有公布判决。",
@@ -217,6 +227,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "San Francisco Police Department",
+     "kind": "official",
+     "title": "December 21, 2026, Officer-Involved Shooting Town Hall Remarks",
+     "url": "https://www.sanfranciscopolice.org/december-21-2026-officer-involved-shooting-ois-town-hall",
+     "date": "2026-12-21",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "San Francisco District Attorney",
      "kind": "official",
@@ -274,9 +295,9 @@ window.ASIAN_DATA = {
     "community": [
      "World Journal"
     ],
-    "total": 4
+    "total": 5
    },
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "archive": null,
    "caseStatus": "active",
    "caseSummary": {
@@ -422,7 +443,7 @@ window.ASIAN_DATA = {
     ],
     "total": 5
    },
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "archive": null,
    "caseStatus": "active",
    "caseSummary": {
@@ -454,6 +475,16 @@ window.ASIAN_DATA = {
     "zh": "2026 年 11 月 25 日夜里，感恩节前夜，据警方和家属说法，Liang 先生在结束 11 小时的班后，于约 9 点 20 分乘坐北行的 D 线地铁回家。一群青少年先在车厢里、随后在站台上袭击了他。他靠生命维持系统维持了几天，12 月 4 日去世。法医裁定他的死亡为他杀，死因是头部钝力损伤。"
    },
    "updates": [
+    {
+     "date": "2026-12-22",
+     "en": "The Asian American Foundation launched a New York safety fund with an initial $25 million commitment. It named Liang’s death among the cases prompting the effort. The fund is a community response, not a development in his criminal case.",
+     "zh": "美国亚裔基金会宣布设立纽约亚裔安全基金，首期承诺投入 2500 万美元，并将梁杰财遇害案列为推动这一行动的案件之一。这是社区回应，并非刑事案件的新进展。",
+     "stage": "community",
+     "src": {
+      "label": "The Asian American Foundation",
+      "url": "https://www.taaf.org/news/the-asian-american-foundation-launches-the-asian-american-safety-fund-to-protect-new-yorkers"
+     }
+    },
     {
      "date": "2026-12-20",
      "en": "Mourners held a vigil for Liang outside Queens Borough Hall, organized by local leaders to honor him and call for community unity and public safety.",
@@ -602,6 +633,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "The Asian American Foundation",
+     "kind": "community",
+     "title": "The Asian American Foundation Launches the Asian American Safety Fund to Protect New Yorkers",
+     "url": "https://www.taaf.org/news/the-asian-american-foundation-launches-the-asian-american-safety-fund-to-protect-new-yorkers",
+     "date": "2026-12-22",
+     "type": "community",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "SCMP",
      "kind": "international",
@@ -1775,11 +1817,12 @@ window.ASIAN_DATA = {
     ],
     "community": [
      "American Bazaar",
-     "World Journal"
+     "World Journal",
+     "The Asian American Foundation"
     ],
-    "total": 102
+    "total": 103
    },
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "archive": {
     "en": "A news archive indexed roughly 300 stories about this case from U.S. outlets between November 26 and December 11, 2026. This page links to the ones we could open on the web. The archive count is an estimate made from headlines. The archive also holds transcripts of roughly 30 more television and radio programs whose headlines mention the case; most are multi-topic show rundowns, and they are not listed one by one.",
     "zh": "2026 年 11 月 26 日至 12 月 11 日，一个新闻档案库收录了约 300 篇美国媒体关于此案的报道。本页只列出我们能在网上打开的部分。档案库的数字是根据标题估算的。档案库另收录约 30 档电视和广播节目的文字稿，标题提到了此案，多数是多话题节目的目录，这里没有逐条列出。"
@@ -1901,7 +1944,7 @@ window.ASIAN_DATA = {
     ],
     "total": 6
    },
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "archive": null,
    "caseStatus": "active",
    "caseSummary": {
@@ -1941,6 +1984,16 @@ window.ASIAN_DATA = {
      "src": {
       "label": "ABC7 New York",
       "url": "https://abc7ny.com/post/chinatown-murder-husband-jin-hua-yu-says-nyc-failed/20185711/"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "en": "The Asian American Foundation launched a New York safety fund with an initial $25 million commitment and named Jinhua Yu among the victims whose deaths prompted the effort. This is a community response, not a criminal-case development.",
+     "zh": "美国亚裔基金会宣布设立纽约亚裔安全基金，首期承诺投入 2500 万美元，并将余金花遇害案列为推动这一行动的案件之一。这是社区回应，并非刑事案件的新进展。",
+     "stage": "community",
+     "src": {
+      "label": "The Asian American Foundation",
+      "url": "https://www.taaf.org/news/the-asian-american-foundation-launches-the-asian-american-safety-fund-to-protect-new-yorkers"
      }
     },
     {
@@ -1987,6 +2040,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "The Asian American Foundation",
+     "kind": "community",
+     "title": "The Asian American Foundation Launches the Asian American Safety Fund to Protect New Yorkers",
+     "url": "https://www.taaf.org/news/the-asian-american-foundation-launches-the-asian-american-safety-fund-to-protect-new-yorkers",
+     "date": "2026-12-22",
+     "type": "community",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "ABC7 New York",
      "kind": "local_tv",
@@ -2351,11 +2415,12 @@ window.ASIAN_DATA = {
     ],
     "community": [
      "NextShark",
-     "World Journal"
+     "World Journal",
+     "The Asian American Foundation"
     ],
-    "total": 29
+    "total": 30
    },
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "archive": {
     "en": "This page links to the reports about this case that we could open on the web. It is a partial list; local and Chinese-language outlets may have covered it further.",
     "zh": "本页列出我们能在网上打开的、与此案相关的报道。这只是部分清单，本地媒体和中文媒体可能还有更多报道。"
@@ -2401,6 +2466,16 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-12-22",
+     "en": "The Asian American Foundation launched a New York safety fund with an initial $25 million commitment and named Shao Ling Huang among the victims whose deaths prompted the effort. This is a community response, not a criminal-case development.",
+     "zh": "美国亚裔基金会宣布设立纽约亚裔安全基金，首期承诺投入 2500 万美元，并将黄邵凌遇害案列为推动这一行动的案件之一。这是社区回应，并非刑事案件的新进展。",
+     "stage": "community",
+     "src": {
+      "label": "The Asian American Foundation",
+      "url": "https://www.taaf.org/news/the-asian-american-foundation-launches-the-asian-american-safety-fund-to-protect-new-yorkers"
+     }
+    },
+    {
      "date": "2026-12-04",
      "en": "The 54-year-old defendant was arraigned on a Queens grand jury indictment including murder, sexual abuse, robbery and burglary charges.",
      "zh": "皇后区大陪审团起诉了这名 54 岁的被告。他已就谋杀、性虐待、抢劫和入室盗窃等指控接受提审。",
@@ -2435,6 +2510,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "The Asian American Foundation",
+     "kind": "community",
+     "title": "The Asian American Foundation Launches the Asian American Safety Fund to Protect New Yorkers",
+     "url": "https://www.taaf.org/news/the-asian-american-foundation-launches-the-asian-american-safety-fund-to-protect-new-yorkers",
+     "date": "2026-12-22",
+     "type": "community",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "The Standard (Hong Kong)",
      "kind": "other",
@@ -2590,11 +2676,12 @@ window.ASIAN_DATA = {
     "community": [
      "AsAmNews",
      "Dim Sum Daily",
-     "World Journal"
+     "World Journal",
+     "The Asian American Foundation"
     ],
-    "total": 11
+    "total": 12
    },
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "archive": {
     "en": "This page links to the reports about this case that we could open on the web. It is a partial list; local and Chinese-language outlets may have covered it further.",
     "zh": "本页列出我们能在网上打开的、与此案相关的报道。这只是部分清单，本地媒体和中文媒体可能还有更多报道。"
@@ -7051,6 +7138,96 @@ window.ASIAN_DATA = {
    }
   },
   {
+   "id": "2022-B04",
+   "sex": "M",
+   "name": "Kim Nak-ho",
+   "age": 63,
+   "age_zh": null,
+   "heritage": "Korean",
+   "year": 2022,
+   "place": "St. Louis, MO",
+   "incident": "2022-02-09",
+   "died": "2022-12-12",
+   "how": {
+    "en": "He was assaulted during a robbery at the clothing store he operated in St. Louis and died from his injuries ten months later.",
+    "zh": "他在圣路易斯经营的服装店遭抢劫时被殴打，十个月后因伤去世。"
+   },
+   "life": {
+    "en": "Kim Nak-ho (김낙호) was 63 and ran a clothing store in St. Louis with his wife. He was a husband and father of two sons. A neighbor remembered him as kind and helpful.",
+    "zh": "Kim Nak-ho（김낙호）享年 63 岁，与妻子一起在圣路易斯经营服装店，是丈夫和两个儿子的父亲。一位邻居记得他待人友善、乐于助人。"
+   },
+   "what": {
+    "en": "On February 9, 2022, a robber assaulted Kim in his store. He suffered a severe head injury and never regained consciousness. He died on December 12 after about ten months of care. The St. Louis medical examiner ruled his death a homicide, according to The Korea Daily.",
+    "zh": "2022 年 2 月 9 日，一名劫匪在 Kim 经营的店内殴打了他。他头部严重受伤，此后一直没有恢复意识，经过约十个月的治疗，于 12 月 12 日去世。《美洲中央日报》报道，圣路易斯验尸官认定他的死亡为他杀。"
+   },
+   "updates": [
+    {
+     "date": "2022-12-20",
+     "en": "The Korea Daily reported that police had not identified or arrested a suspect in the robbery and killing as of its December 20 report. No later case outcome was confirmed in this review.",
+     "zh": "《美洲中央日报》12 月 20 日报道，警方当时尚未确认或逮捕涉案嫌疑人。本次复核未能确认此后案件的结果。",
+     "stage": "investigation",
+     "src": {
+      "label": "The Korea Daily",
+      "url": "https://www.koreadaily.com/article/20221220204140971"
+     }
+    },
+    {
+     "date": "2022-12-13",
+     "en": "The St. Louis medical examiner ruled Kim’s death a homicide caused by severe blunt-force head injuries, according to Korean-language reporting.",
+     "zh": "据韩文媒体报道，圣路易斯验尸官认定 Kim 因头部严重钝力损伤死亡，死亡性质为他杀。",
+     "stage": "forensic",
+     "src": {
+      "label": "The Korea Daily",
+      "url": "https://www.koreadaily.com/article/20221220204140971"
+     }
+    }
+   ],
+   "media": [
+    {
+     "outlet": "The Korea Daily",
+     "kind": "community",
+     "title": "강도 폭행당한 한인 끝내 숨져…세인트루이스서 옷가게 운영",
+     "url": "https://www.koreadaily.com/article/20221220204140971",
+     "date": "2022-12-20",
+     "type": "news",
+     "hl": true,
+     "us": true,
+     "lang": "ko"
+    },
+    {
+     "outlet": "The Chosun Daily",
+     "kind": "community",
+     "title": "한인 잇단 강도 피살… 업소에서 폭행 당해",
+     "url": "https://chosundaily.com/bbs/board.php?bo_table=hotclick&wr_id=10772",
+     "date": "2022-12-20",
+     "type": "victim",
+     "hl": true,
+     "us": true,
+     "lang": "ko"
+    }
+   ],
+   "photo": null,
+   "photos": [],
+   "ready": true,
+   "tally": {
+    "mainstream": 0,
+    "mainstream_outlets": [],
+    "tracked": [],
+    "community": [
+     "The Korea Daily",
+     "The Chosun Daily"
+    ],
+    "total": 2
+   },
+   "last_checked": "2026-12-23",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "截至 2022 年 12 月的报道，嫌疑人尚未确认",
+    "en": "Suspect unidentified as of December 2022 report"
+   }
+  },
+  {
    "id": "2022-B01",
    "sex": "F",
    "name": "Michelle Alyssa Go",
@@ -9839,8 +10016,8 @@ window.ASIAN_DATA = {
   }
  ],
  "overall": {
-  "people": 46,
-  "cases": 37,
+  "people": 47,
+  "cases": 38,
   "outlets": [
    {
     "outlet": "NBC News",
@@ -10577,7 +10754,7 @@ window.ASIAN_DATA = {
    {
     "outlet": "The Korea Daily",
     "kind": "community",
-    "cases": 1,
+    "cases": 2,
     "tracked": 0
    },
    {
@@ -10609,8 +10786,26 @@ window.ASIAN_DATA = {
     "kind": "local_tv",
     "cases": 1,
     "tracked": 0
+   },
+   {
+    "outlet": "San Francisco Police Department",
+    "kind": "official",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
+    "outlet": "The Asian American Foundation",
+    "kind": "community",
+    "cases": 3,
+    "tracked": 0
+   },
+   {
+    "outlet": "The Chosun Daily",
+    "kind": "community",
+    "cases": 1,
+    "tracked": 0
    }
   ]
  },
- "generated": "2026-12-22"
+ "generated": "2026-12-23"
 };
