@@ -197,7 +197,7 @@ window.ASIAN_DATA = {
     "zh": "他在旧金山家中的查经聚会上遭袭，因伤去世。"
    },
    "life": {
-    "en": "Eugene Wong was 71 and Chinese American, according to World Journal. A retired postal worker, he had long been active in his church and hosted weekly Bible study gatherings at his home. Friends and family remembered his generosity; he offered affordable housing to fellow church members and cared for his sister, who has dementia.",
+    "en": "Eugene Wong was 71 and of Chinese heritage, according to World Journal. A retired postal worker, he had long been active in his church and hosted weekly Bible study gatherings at his home. Friends and family remembered his generosity; he offered affordable housing to fellow church members and cared for his sister, who has dementia.",
     "zh": "《世界日报》报道，Eugene Wong（黄尤金）享年 71 岁，是华裔。他曾在邮政部门工作，退休后仍长期参与教会活动，每周在家举办查经聚会。亲友怀念他的慷慨：他曾以较低租金帮助教友居住，也照顾患有失智症的妹妹。"
    },
    "what": {
@@ -255,7 +255,7 @@ window.ASIAN_DATA = {
      "kind": "community",
      "title": "舊金山海特區住宅發生人質對峙與火警事件 華裔屋主不幸喪生",
      "url": "https://www.worldjournal.com/wj/story/121472/9940450",
-     "date": "2026-12-15",
+     "date": "2026-12-14",
      "type": "victim",
      "hl": true,
      "us": true,
