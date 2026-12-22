@@ -194,6 +194,21 @@ class CoreTests(unittest.TestCase):
         self.assertNotIn("<script>", report)
         self.assertNotIn("@someone", report)
 
+    def test_report_keeps_unpublished_candidate_visible_as_new_case_lead(self):
+        lead = self.clean()["findings"][0]
+        lead.update(kind="update", case_id="lead-example", name="Unpublished Person")
+        known = {**lead, "kind": "new_case", "case_id": "case-1", "name": "Published Person"}
+        report = render_report({"date": "2026-12-15", "status": "complete", "completed_tasks": 1,
+            "planned_tasks": 1, "findings": [lead, known], "tasks": [],
+            "unresolved_candidates": [{"id": "lead-example", "name": "Unpublished Person",
+                "scope_note": "Identity needs review", "seed_urls": ["https://example.org/story"]}]})
+        new_cases = report.split("## 新案件线索", 1)[1].split("## 已有案件新进展", 1)[0]
+        updates = report.split("## 已有案件新进展", 1)[1].split("## 新增报道", 1)[0]
+        self.assertIn("Unpublished Person", new_cases)
+        self.assertNotIn("Published Person", new_cases)
+        self.assertIn("Published Person", updates)
+        self.assertIn("持续待核线索", report)
+
 
 if __name__ == "__main__":
     unittest.main()
