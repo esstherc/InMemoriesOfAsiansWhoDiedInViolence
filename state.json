@@ -239,10 +239,10 @@
       "case_id": "2026-018",
       "event_date": "",
       "event_key": "ethnicity-reports-korea-daily",
-      "summary": "12月20日 Hankyung 及 Radio Korea、Korea Times 等韩文媒体（转述 AP、联合通讯社）称她是“韩国裔/韩人”，并重复已知事实：50岁，Lowell 高中特教助理；非执勤 CBP 官员开枪；家属准备提起诉讼；官员尚未被起诉。没有新的法律进展，也没有说明具体族裔或混血情况。",
-      "signature": "59d5ae22785e2ebe996ef97413a6a30d207e5c9e65b114c7771a896cabbb52bd",
+      "summary": "澎湃新闻称她为“亚裔”，JKN 中文版称她为“韩裔”，二者都没有说明族裔依据。族裔仍无明确来源，具体血统和混血问题未解决；没有新的法律进展。",
+      "signature": "46ca3a07d87b9489be07f504c682704bd1df96d66da016e5ae5806309a7ebd3d",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "4170e2a80ebda515611e724e1fa5d62c15fa15afab2bbc1ef268fdc651f59207": {
       "case_id": "2026-C01",
@@ -518,10 +518,10 @@
       "case_id": "2026-016",
       "event_date": "2026-12-17",
       "event_key": "family-court-15yo-released-2026-12-17",
-      "summary": "2026-12-17，布鲁克林家事法庭法官裁定，涉案的 15 岁少女释放到母亲监护下，附带定期报到、居家教学和电子监督等条件，并禁止其本人及家人联系死者家属。报道称，她被指控的是未遂袭击、威胁和逃票等轻罪，未被指控参与致命殴打；检方（市法务局）反对释放。这是家事法庭程序中的指控，不是定罪。",
-      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "summary": "美联社稿件（AsAmNews 12月21日转载）概述州法院的推进情况：17岁被告将在布鲁克林成人刑事法院按谋杀罪受审；15岁女孩12月17日获家事法庭释放。属于已登记事实的重复报道，无新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-23"
     },
     "63a66336dba4c930f9b9a7ce460556b90a02fcb6aa65bef18ba5cdd6e03ae60e": {
       "case_id": "2026-016",
@@ -1085,10 +1085,10 @@
       "case_id": "2026-018",
       "event_date": "2026-12-18",
       "event_key": "witness-911-call-and-prior-incidents-detail-2026-12-18",
-      "summary": "NBC News（12月20日前后发布）转述12月18日 SFPD 副局长 Martin 的说法：警方共接到两通 911 报警。第一通来自开枪的非执勤 CBP 官员；约一分钟后，另一名目击者报警，称有女子跟车并喊着要杀司机，随后听到“砰”一声。警方还称，与她的车辆相关的记录显示2024年有两起、2026年2月有一起交通纠纷。开枪者尚未被起诉。这些是警方和律师的说法，不是法院认定。",
-      "signature": "3b7815bb7f86b4938a65cb35d3a31dde73e74e6101d3ad41b20baea07f7f18de",
+      "summary": "NBC News 新报道重复警方12月18日的说法：另有目击者报警称听到她喊要杀人；警方称其被一枪击中肩部。律师 Burris 称警方披露意在影响潜在陪审员。开枪者尚未被起诉。这是警方和律师的说法，不是法院认定，没有新的法律进展。",
+      "signature": "5d12ea51b5411ef6df96a488eca13cd0a4d3bef637fc6ef1e9747c709b1dd637",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-23"
     },
     "b8f1e817cc9f9ab6e8e6300844e873b80145b85199a6f109070e8cfc0d33bfc0": {
       "case_id": "2026-018",
@@ -1247,10 +1247,10 @@
       "case_id": "2026-C02",
       "event_date": "",
       "event_key": "funeral-service-lodi",
-      "summary": "本次检索仅再次看到已登记的葬礼报道：ABC10转载称数百人在洛迪的Cherokee Memorial送别六岁的Jennily Srang。两名被告被指控谋杀，均未认罪，被羁押不得保释，1月初再次出庭（已排定、尚未发生）。这些均为指控，不是定罪。未发现新的法律进展、集会或抗议。",
-      "signature": "83fa2e6ea97dc4cb1432b6ebf88b21621a32256bfd930dec3c8bd504fb4d62d1",
+      "summary": "本次只看到已登记的葬礼报道（ABC10经Yahoo转载，12月20日）：数百人在洛迪的Cherokee Memorial送别六岁的Jennily Srang。两名被告被指控谋杀，均未答辩，被羁押不得保释，1月初再次出庭（已排定、尚未发生）。这些均为指控，不是定罪。窗口内没有新的法律进展、集会或抗议。",
+      "signature": "4f311f4d105959c364bb67ac68fee127eebd91e0d131c744c2fe606e00b08191",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     "7cc14301a7a4ad878a5786130813385f3e942930e52d62ba0113b51e52f7a329": {
       "case_id": "P-2026-01",
@@ -1404,6 +1404,168 @@
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
+    },
+    "3b267c4344627c68f39e78c94644225b193c6fbaadfd67385c48fc05a0ed6198": {
+      "case_id": "lead-522f8f415c7c40ed",
+      "event_date": "2026-11-20",
+      "event_key": "glen-ellyn-ex-boyfriend-shooting-2026-11-20",
+      "summary": "Korea Daily（11月24日）称，22岁韩裔女子 Kaitlyn Kim Lee 于11月20日在伊利诺伊州 Glen Ellyn 住宅被枪击身亡。报道转述 ABC7 Chicago、NBC5，称嫌疑人是她的前男友，在警方追捕中疑似自杀。报道称她8月曾获保护令，11月10日被撤回。属于亲密伴侣暴力，先作为排除线索保存。",
+      "signature": "07a19c6162ce5025a9334820b760cc6b60414fde91e9fa38656f0a6d073761b0",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "de8d59b416aed59121a7c4898138c38e8076abfbe325a1fdd976df4712d64b9c": {
+      "case_id": "2026-019",
+      "event_date": "2026-12-17",
+      "event_key": "koreatown-federation-statement-hate-crime-possibility-2026-12-17",
+      "summary": "Korea Daily（12月17日）称，LA 韩人会当天发表声明，要求彻查 Koreatown 85岁韩裔保安被殴致死案，指出可能是报警后的报复，也可能涉及仇恨犯罪，并要求增加警力。文章重复已知情况：11月28日他报警，警方约100分钟后到场，12月13日在医院去世。无新的法律进展，动机未确认。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "7084c66dace4161dfce771719fbaf2a02df52b83069be56c2104d503cde7dc53": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-17",
+      "event_key": "korea-daily-dashcam-family-statement-2026-12-17",
+      "summary": "Korea Daily 芝加哥版（12月17日）称，警方12月15日公布了4分25秒行车记录仪视频，旧金山检方正在审查开枪者是否有合理理由担心致命或重伤危险，开枪者尚未被捕或起诉。家属要求公正、彻底调查，并提到她可能有心理健康危机，也质疑开枪者之父是前警察。以上为媒体转述，没有新的法律进展。",
+      "signature": "03208e0ee12456bb4b18ea3975ad36122a9aa422a8fd3b156677b749345619fb",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "545cc7e42d91eb2138e6b9ddf6aa2d9dc8d444f0eae7892b8341d615c07ddc4a": {
+      "case_id": "2026-020",
+      "event_date": "",
+      "event_key": "youtube-commentary-says-suspect-charged-murder-2026-12",
+      "summary": "YouTube 一条评论类视频的搜索摘要称，嫌疑人已被控谋杀、谋杀未遂等罪名。此前登记未写明是否已起诉。这只是评论账号的说法，需要用旧金山地检或本地新闻核实。指控不等于定罪。视频发布日期不详（显示约4天前）。",
+      "signature": "4e87cae0b9fbfbb23123843cac453cd6e16848e55dbb7878ccb8d26b1ae23624",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "216bac6e6922825e871e29631c10c8005763240ac203ab329cca2c92475ebcae": {
+      "case_id": "2026-020",
+      "event_date": "",
+      "event_key": "youtube-news-videos-family-remembrance-2026-12",
+      "summary": "YouTube 上有两条新闻类视频（摘要）：一条是女儿回忆父亲 Eugene Wong 和朋友在查经聚会人质事件后遇害；另一条称 Sue Brown 在 Wong 家中被多次刺伤。均重复已知事实，没有新的法律进展。仅依据摘要，未打开原页面。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "20587331d050fed9380b17087a427075d07e81f60d048cf15943539f612cd99c": {
+      "case_id": "2026-019",
+      "event_date": "2026-12-21",
+      "event_key": "family-attorney-change-and-cause-of-death-withheld-2026-12-21",
+      "summary": "《美洲中央日报》12月21日称，民氏家属的法律代理已改由华裔律所 Liang Ly 接手，原代理人 Kenneth Yoo 律所对该报确认此事，未说明更换原因。同文称，验尸官办公室仍未公布确切死因。这是新增的细节，不同于已记录的姓名更正。",
+      "signature": "5d220a77188c08ffc5323b6d501f9649dfb6b124d4b08a95895724dc628f3a60",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "b4403bdee03cedbc23a9027c1eb3bdedc76ec41b21b7fd1fdf6279ac3d9e182f": {
+      "case_id": "2026-019",
+      "event_date": "2026-12-17",
+      "event_key": "charge-amended-to-murder-2026-12-15",
+      "summary": "《파이낸셜뉴스》12月17日称，洛杉矶县检方原以三项罪名起诉嫌疑人，12月15日因民氏死亡改为谋杀罪。该报还称，有商家说民氏是首位报警人，嫌疑人见其报警后离开又返回行凶；警方未确认被举报的是否同一人。这些均为指控或商家说法，与已知的LAPD通报重复，无新的法律进展。",
+      "signature": "7821ad17709d977254f1fd848304063586e95f6e0531bc6c5d0950e8a0192985",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "dad64ea5c8f5ef00ca6a8765e05ac68d2fb583da2d049f226ff5e46f441454c1": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-28",
+      "event_key": "church-memorial-service-scheduled-2026-12-28",
+      "summary": "People/Yahoo 的搜索摘要称，Vietnamese Alliance Church San Francisco 计划于12月28日为 Brown 和 Wong 举行追思会。该会尚未举行，应记为已安排。该日期未经原页面正文核实，也未找到教会自己的公告。",
+      "signature": "44a1df4f40afce59eed8e5f6328718b94bc99b67cac762a809e5ee76acd0a2d8",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "d3354aad856a4f7d5dbfed3569e8d876defe879e8453760624fdda43642c4283": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-21",
+      "event_key": "sfpd-town-hall-bodycam-2026-12-21",
+      "summary": "据 ABC7，旧金山警方12月21日（周一）召开社区 town hall，播放首个911报警录音并公布执法记录仪画面。警方称嫌疑人在起火的公寓内持刀架在第三名受害者颈部，警员开枪。这是警方通报，不是判决，没有新的法律裁决。",
+      "signature": "6adf4f0df6e93e118ae464f62a7dbc91addcba678bd8b1341ce7b47fe88c5e53",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "e3bdce636748f6135ada6bcf5309c101ffb14fca77ec25ad01213546b1ce4752": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-17",
+      "event_key": "arraignment-continued-2026-12-17",
+      "summary": "据 SF Chronicle 搜索摘要，被告因仍在医院观察而未能出庭，12月16日的提审延至12月17日上午9时。此前登记只写有当天下午提审。未找到12月17日提审结果；指控不等于定罪。",
+      "signature": "f50d4920380655d34bb3f5213e6f2fd3ee48c2bea342b11cf38836ddd00f2dba",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "f3e40b8e22efcbbe6281bbb1a04f4d1c5e7eb68ac64a6d5b56d82a2c8b25117b": {
+      "case_id": "2026-020",
+      "event_date": "",
+      "event_key": "world-journal-indictment-coverage-2026-12-17",
+      "summary": "World Journal 和星岛日报报道了旧金山检方起诉嫌疑人，重复已知的指控信息。World Journal 称死者为华裔，这是其报道，不是死者家属的说法。没有新的法律进展。",
+      "signature": "851bb44c806937f215452c936fd88ae36e7641c967c2f5a726edd6176c54d422",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "029fe8a359f291a777d05a8a87c9b1043413ad290bf672cefdc195a0348b485b": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-22",
+      "event_key": "taaf-asian-american-safety-fund-2026-12-22",
+      "summary": "世界新闻网报道，美国亚裔基金会（TAAF）于12月22日宣布成立“亚裔安全基金”，首笔投入2500万美元，用于加强巡逻、援助受害者、刑事司法改革和青少年暴力防治等。报道把该基金与梁杰财案及纽约近期亚裔遇袭事件联系起来。属于社区/政策回应，不是法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "26f16c1ea2e026935512a898cd1e20c617d02645261697b8ba9b8186ced18b1a": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-16",
+      "event_key": "fbi-operation-safe-passage-2026-12-16",
+      "summary": "世界新闻网的栏目页称，FBI 于12月16日联合纽约南区联邦检方和市警启动“安全通行行动”，今后逐案审查地铁暴力犯罪是否符合联邦起诉条件。华盛顿时报12月17日称，联邦检方已就另外两起地铁袭击案提出反恐法条指控。这与梁杰财案本身的被告无关，仅为政策背景，没有联邦起诉梁案被告的报道。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "db070f769133b1812d5c94c4faaaac91bea1f2e9b7810448843f1ea839c7791e": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-20",
+      "event_key": "vigil-queens-borough-hall-2026-12-20",
+      "summary": "明报12月22日报道，周日（12月20日）大批民众在皇后区出席烛光悼念会；CBS New York 12月20日也有报道，并重复已知法律事实。该守夜已在登记册中（amNY），属重复报道，无新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "5e237fbb982479ee92db30efeb5dabaea27390137c067c72f13023e1f381a050": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "asamnews-opinion-mention-2026-12-21",
+      "summary": "AsAmNews 于2026-12-21 发表评论文章，在悼念梁杰财时提到她的案件，称她是法拉盛的华人移民按摩工。这是评论，不含新的法律或案情进展，也不是事实性证据。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "f47ce452a68743c76527765c1db09287c7e314d03999f19bf2d3866aa8c26cd5": {
+      "case_id": "2026-017",
+      "event_date": "2026-12-11",
+      "event_key": "eileen-gu-gofundme-donation-2026-12-20",
+      "summary": "GSM Global News 称，2026-12-11 两个 GoFundMe 的捐款人名单上都出现了以“Eileen Gu”署名的1.1万美元捐款，其中一个是黄少玲家属的筹款。该来源称筹款当天约66万美元。这补充了此前文学城（2026-12-20）报道的捐款日期线索，仍属筹款动态；GSM 是聚合站，署名是否属实未核实。",
+      "signature": "b93c22b48c44ddcd2938f6a894f18120cc27ef9731f44037e427520a3632b5f1",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "85cb084469a0e8b7cb80345338db34272d4a7d31118edcd2c91db2c8f902d67e": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-18",
+      "event_key": "family-retains-attorney-burris-civil-suit",
+      "summary": "AsAmNews 12月20日重述家属聘请 John Burris、准备提起非正常死亡诉讼，并称这是谋杀或过失杀人。没有新的法律进展；未见诉讼已提起。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    "9a9f69dad4b697be3bd2996e398b8d1c26624bfde221e311d99ccbec067126a4": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "repeat-coverage-judge-release-husband-2026-12-22",
+      "summary": "没有新的法律进展。2026-12-22 前后的重复报道（IBTimes UK、Splitangle、Memesita、搜狐、Beloud）转述 ABC7 对其丈夫的采访、被告在案发前一天获释引发的对法官的批评，以及被告已作无罪答辩、无保释羁押。以上均为已记录事实的重复报道。指控不是定罪。下次出庭 2027-01-13 仍为已排定、尚未发生。",
+      "signature": "11f7f2ee2a10e3c42230fed593cbc02667d124c1289771e38be3baf1c4840556",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
     }
   },
   "last_success": {
@@ -1422,24 +1584,26 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-22",
+    "2026-018": "2026-12-23",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-22",
-    "P-2026-01": "2026-12-22",
+    "2026-C02": "2026-12-23",
+    "P-2026-01": "2026-12-23",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-22",
-    "discovery-community": "2026-12-22",
-    "2026-016": "2026-12-22",
-    "discovery-social": "2026-12-22",
-    "2026-017": "2026-12-22",
+    "discovery-news": "2026-12-23",
+    "discovery-community": "2026-12-23",
+    "2026-016": "2026-12-23",
+    "discovery-social": "2026-12-23",
+    "2026-017": "2026-12-23",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-22"
+    "lead-4db572dc70902114": "2026-12-23",
+    "2026-019": "2026-12-23",
+    "2026-020": "2026-12-23"
   },
   "candidates": {
     "lead-6053663c2c805469": {
