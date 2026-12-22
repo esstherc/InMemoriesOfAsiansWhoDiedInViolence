@@ -239,10 +239,10 @@
       "case_id": "2026-018",
       "event_date": "",
       "event_key": "ethnicity-reports-korea-daily",
-      "summary": "12月18至19日的韩文媒体（引用联合通讯社消息，含 Korea Times 和 Nate）称她是“韩国裔”（한국계）。与已记录的韩文说法一致，没有新信息，也没有说明具体族裔或混血来源。英文本地媒体仍未写明族裔，混血背景仍需人工复核。",
-      "signature": "dd418513d45bd41c94095943d09fe52c4e139eca35113dea04998064412ed7dd",
+      "summary": "12月20日 Hankyung 及 Radio Korea、Korea Times 等韩文媒体（转述 AP、联合通讯社）称她是“韩国裔/韩人”，并重复已知事实：50岁，Lowell 高中特教助理；非执勤 CBP 官员开枪；家属准备提起诉讼；官员尚未被起诉。没有新的法律进展，也没有说明具体族裔或混血情况。",
+      "signature": "59d5ae22785e2ebe996ef97413a6a30d207e5c9e65b114c7771a896cabbb52bd",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-22"
     },
     "4170e2a80ebda515611e724e1fa5d62c15fa15afab2bbc1ef268fdc651f59207": {
       "case_id": "2026-C01",
@@ -707,10 +707,10 @@
       "case_id": "P-2026-01",
       "event_date": "",
       "event_key": "community-donations-gofundme-2026-12",
-      "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 248,910 美元，目标显示为 30 万美元；此前记录为 240,013 美元、目标 25 万美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
-      "signature": "0545efb6f859ffbe1c8ba52b69ffc39f28ec4d814ae6cf2b03532fa207ddd2a5",
+      "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 260,164 美元，目标 30 万美元；此前记录为 248,910 美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-22"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -905,10 +905,10 @@
       "case_id": "2026-016",
       "event_date": "2026-12-18",
       "event_key": "funeral-brooklyn-2026-12-18",
-      "summary": "CBC（12月18日）和台北时报（12月20日）报道了布鲁克林葬礼：Mamdani 和 Hochul 出席，家属请纽约恩平同乡会协助安排仪式。台北时报称，较年长的男孩被控谋杀并作无罪答辩，较年幼的男孩在家事法庭受审。这些都是已记录事实的重复报道，没有新的法律进展。",
-      "signature": "5f4a93bb5c17f9ca5fae765e66d70f6c5300e4676255afe53c76a3a93f6b292a",
+      "summary": "YouTube 上有视频直播或转播，称12月18日在布鲁克林为梁杰财（Jacky）举行葬礼。这是此前登记中未记录的追悼活动，仅来自视频标题和摘要，没有读到原始页面。另有视频称12月11日在 Fort Hamilton Parkway 附近有社区守夜，旧金山也有声援守夜。以上均为社区回应，没有新的法律进展。",
+      "signature": "0f833fe8f6a22ddcd1b439bc22259ce87fafcdacdc2bab27f3f9590c7a20f358",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-22"
     },
     "2528b8896cd610edd7db7e69ae801a761e3596cf406610f825051ee585da5b41": {
       "case_id": "2026-016",
@@ -1232,7 +1232,7 @@
       "summary": "CBS New York（12月20日）报道，周日社区举行悼念梁杰财的守夜活动，呼吁他的死推动有意义的改变，市议员等人到场。文章重复已知的法律事实：17岁和13岁少年面临指控，15岁女孩被控轻罪并获释。无新的法律进展。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "d3572019a2511b38a372b8d3200ec9cac2afb7928ffb95b274890bf60dd4bd27": {
       "case_id": "2026-018",
@@ -1247,19 +1247,19 @@
       "case_id": "2026-C02",
       "event_date": "",
       "event_key": "funeral-service-lodi",
-      "summary": "一篇ABC10转载的报道称，数百名亲友和社区成员在洛迪的Cherokee Memorial为六岁的Jennily Srang送别，灵柩安葬时放飞了白鸽。这是此前登记中未记录的追悼活动。报道称两名被告已被控谋杀，这仍是指控，不是定罪。具体葬礼日期待核实。",
-      "signature": "285e68a1d094d765c720cb95fe369c46b3625176f46f0dada0088e300b0684d6",
+      "summary": "本次检索仅再次看到已登记的葬礼报道：ABC10转载称数百人在洛迪的Cherokee Memorial送别六岁的Jennily Srang。两名被告被指控谋杀，均未认罪，被羁押不得保释，1月初再次出庭（已排定、尚未发生）。这些均为指控，不是定罪。未发现新的法律进展、集会或抗议。",
+      "signature": "83fa2e6ea97dc4cb1432b6ebf88b21621a32256bfd930dec3c8bd504fb4d62d1",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "7cc14301a7a4ad878a5786130813385f3e942930e52d62ba0113b51e52f7a329": {
       "case_id": "P-2026-01",
       "event_date": "2026-12-08",
       "event_key": "family-wall-street-protest-2026-12",
-      "summary": "没有新的法律进展。《世界日报》（12月21日）和纽约邮报转载称，余金花35岁的儿子从佛州回到纽约，自12月8日起在华尔街金融区跪地、发传单，呼吁严惩凶手并收紧保释规则，并希望被告若定罪被判终身监禁、不得假释。这属于家属的个人抗议，转述自家属，不是法院事实。",
-      "signature": "cedcb1b348882fb26e7819c36e8c30919772c1ef97b02e1e45cd7e217e5fb11c",
+      "summary": "没有新的法律进展。世界日报（12月21日）、VOCO News 及 GSM Global News（12月20日）等转述称，余金花 35 岁的儿子自 12月8日起在华尔街跪地发传单，呼吁严惩凶手、检讨保释政策。GSM 称其丈夫被房东驱离、暂住收容所；GSM 还称被告已被起诉、无保释羁押并作无罪答辩。以上为转述，不是法院事实，与已记录内容重复。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "23d1abdca91d2c78197ef7549e336ad92d79b87050319e379788c74765b7a02b": {
       "case_id": "lead-e8cbeb3b8a361208",
@@ -1278,6 +1278,132 @@
       "signature": "74c91481c62d5f6cf638853bbe8e5a06332370e0cae429935a86a7b510af9030",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
+    },
+    "ce0030c1d83de802d2eb898317ff4f7f1767bc653411848c208631adf6765c67": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-16",
+      "event_key": "da-offduty-self-defense-standard-dashcam-video-2026-12-16",
+      "summary": "文学城（摘要）称，旧金山警方12月15日公布一段约4分25秒的行车记录仪视频，地区检察官 Jenkins 12月16日表示，因开枪的 CBP 人员当时休班，将按普通民众正当防卫标准评估案件。截至12月16日无人被捕或被起诉。警方定于12月18日举行公开会议。这是媒体转述，不是法院认定。",
+      "signature": "a0644d279a3a978ea6f6178a0c0b5125cb804dbd74680f87043e9b6b9f4d16e3",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "5c1c092c14646735fc6c3efba38b26525c7eb6d0e7fcad6396b1737437160cbb": {
+      "case_id": "P-2026-01",
+      "event_date": "2026-12-09",
+      "event_key": "indictment-19-counts-coverage-2026-12-09",
+      "summary": "网易（封面新闻）称，曼哈顿地区检察官办公室12月9日通报，大陪审团起诉一名25岁男子，最高罪名为一级谋杀，共19项。报道称余金11月20日在曼哈顿唐人街住所遇害，被告此前曾获无保释释放。这是已记录事实的重复报道，指控不等于定罪。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "3681fd52f38143322739ec3d8adac2d9f9041045dc94938c55f4c4b697591467": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "2026-12-12",
+      "event_key": "hostage-standoff-fire-haight-wong-died-2026-12-12",
+      "summary": "世界日报（12月14日，编译自旧金山纪事报）称，12月11日海特区公寓发生人质对峙与火警，华裔屋主黄尤金疑遭钝器重击，12月12日在医院不治；教友 Sue Brown 被刺身亡，嫌犯被警方开枪击中。报道称具体经过当时仍待厘清，也未写明嫌犯是否已被起诉。这是媒体转述，不是法院认定。",
+      "signature": "fe8cbe2a40f31b621f92c74864114ce6d44dfef9dc2ec3574206106238aae129",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "35d6710d0d0dc0d35fb19f26f4b6ee80c164fa854893d5868972f1cea319b370": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-15",
+      "event_key": "lapd-no-hate-crime-murder-charge-coroner-name-2026-12",
+      "summary": "韩文报道称，洛杉矶县检12月15日把原先的加重殴打等3项指控改为谋杀；NEWS M 称 LAPD 未按仇恨犯罪调查，并称县验尸官确认的姓名写作“홍민（Hong Min）”，韩文媒体称其为韩裔。fnnews称，LAPD未说明当天首次报警针对的是否为该嫌犯。这些均为指控和媒体转述。",
+      "signature": "e58b16770f926059e6a180d2f12c8ee8baeeceffc24a2d238a1e34caf7227221",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "893840e1143da25c13c958c1e5ec56eddc5bfa51873d0789b8cce8078230063c": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "munhwa-coverage-offduty-agent-911-timing-2026-12",
+      "summary": "韩国文化日报（Munhwa Ilbo）报道称，非执勤联邦人员开枪致她死亡，他被带走调查8小时后获释；其父为前旧金山警察，警方修正了911报警时间说法，称报警发生在枪击之后。这些与已登记事实重复，没有新的法律进展，也没有起诉。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "82638f5b1c5f69965cb49c60ba64d66e92c5511ad60b3384718093d042ecf53c": {
+      "case_id": "2026-C02",
+      "event_date": "2026-12-02",
+      "event_key": "x-posts-repeat-coverage-2026-12",
+      "summary": "X 上的帖子（ABC10 消息帖及两条非新闻账号的帖子）重复已知事实：6岁的 Jennily Srang 于11月24日在 Stockton 被枪击身亡，两名被告被捕。这些帖子只能说明账号说了什么。其中一条评论性帖子带有政治倾向，不作事实依据。没有新的法律进展、集会或追悼活动。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "184e0b85c8d51edb03325280db29e1e705bf3f20377438ea7e001c2f387d12c9": {
+      "case_id": "lead-4db572dc70902114",
+      "event_date": "2026-12-03",
+      "event_key": "neighbor-reports-cancer-custody-dispute-possible-murder-suicide-unconfirmed",
+      "summary": "世界日报12月3日称，据“多方了解”，母亲疑患第四期癌症，并与孩子的父亲有抚养权纠纷。有邻居推测母亲杀害女儿后自杀。警方表示暂无进一步消息，死因和死亡性质仍未公布。这些说法均未获官方证实。",
+      "signature": "43f2ed9d87a55d5f3778431bef14492e8706c5bf560d33a1e63a3e6561d625a2",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "675b8f21612f6157918dea9e524a23ec0f0d739f88faf28aa6a9300ba9e8f07d": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "eileen-gu-gofundme-donation-2026-12-20",
+      "summary": "文学城2026-12-20报道，网民发现谷爱凌通过GoFundMe向黄少玲和另一名遇害华裔女性各捐款1.1万美元。这属于社区/筹款动态，不是法律进展。捐款日期未明确，仅依据搜索摘要，需人工核对。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "3d4e30b9246264c01ef2889a42ce0c6324d19196dcbc1e652f4bf7b5dac42615": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-14",
+      "event_key": "plea-not-guilty-adult-court-2026-12-14",
+      "summary": "多家媒体报道，17 岁被告在布鲁克林最高法院（Kings Supreme Criminal Court）对 13 项指控（含两项二级谋杀）作无罪答辩。法官裁定案件留在成人法院青少年分庭审理，被告继续羁押，下次出庭 2027-02-08（预定）。检方当庭播放车厢监控视频。这些是指控，未定罪。无罪答辩细节此前登记中仅散见于背景报道。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "3c281c0fec03617386bf2fce8b47c039d752a48d66dd502cbe11e2a4df05a53a": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "apida-caucus-statement-jackie-liang-link",
+      "summary": "韩文报道称，加州教授协会（CFA）APIDA 核心小组发表声明，为 Quinn 与 Jackie Liang 的死亡要求正义，并说 Quinn 原计划12月12日与表亲参加 Liang 的追悼游行。报道还称 Stop AAPI Hate 呼吁对两案联合回应。这是社区回应，不是法律进展；声明发布日期未核实。",
+      "signature": "851bb44c806937f215452c936fd88ae36e7641c967c2f5a726edd6176c54d422",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "4455920676ce4a5c683a22db7adc022d396a5f64862f290f8663aef0c8996e02": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "2026-12-28",
+      "event_key": "church-memorial-service-scheduled-2026-12-28",
+      "summary": "据 People 经 Yahoo 转载的报道，Vietnamese Alliance Church San Francisco 宣布将于12月28日为 Sue Brown 和 Eugene Wong 举行追思会。该日期尚未发生，属于预定安排。教会官方公告尚未找到。此前已记录的是邻居在住宅台阶前设立的悼念处，这是新的社区层面信息。",
+      "signature": "7ea6a9509b0d6e0e9b820e66c413a4d043d8c5640010eb81190639f2a290dd3b",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "ba8c1657aac5e00325c91c93ed29a1c68af497e246840af6bdeb07de6bbff15b": {
+      "case_id": "lead-d178baee9c998f5c",
+      "event_date": "",
+      "event_key": "bodycam-video-released-hostage-rescue",
+      "summary": "KTVU 报道，警方公布了12月11日人质救援和开枪事件的随身摄像头视频。报道称 Wong 头部遭钝器重伤，送医后死亡；第三名女性受害者吸入浓烟，情况稳定，仍在住院。这是警方公开的新材料，不是新的法律进展。",
+      "signature": "f706d2563c5b26b1421503503fe5bb7694763f9b17ba66ac516125b156533aed",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "3dfa30c950e983a769f734c09670948e82ba9e5b0a604cf02a9c0a4052f05a17": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-21",
+      "event_key": "coroner-name-corrected-min-hong-gi-and-family-counsel-change-2026-12-21",
+      "summary": "Korea Daily（12月21日经其确认，12月22日刊出）称，LA县验尸官已把原记为“홍 민（Hong Min）”的死者姓名更正为“민홍기”，死因仍未公布。同文称家属代理律师改为 Liang Ly 律所，Kenneth Yoo 律师办公室证实。此前的姓名次序疑问因此有了新说法，仍待人工核对。均为媒体转述。",
+      "signature": "ba4f8e868797bf9f4e8aef696519f795b6b1a4a464b259abdfc5fb8e25bc1161",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    "88d91037143a79bf02a9d18a0841b5135b049d24aa951011227a97528d8e3258": {
+      "case_id": "lead-e8cbeb3b8a361208",
+      "event_date": "2026-12-19",
+      "event_key": "consulate-safety-notice-cites-koreatown-guard-death-2026-12-19",
+      "summary": "Radio Korea 报道，韩国驻LA总领事馆12月19日在外交部安全公告栏发布人身安全提示，以科里亚城保安被殴致死为近期案例，并说明如何拨打911。报道称公告没有把此案认定为仇恨犯罪，当地警方也未表示按仇恨犯罪调查。属于对已知事实的后续报道，没有新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     }
   },
   "last_success": {
@@ -1296,22 +1422,22 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-21",
+    "2026-018": "2026-12-22",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-21",
-    "P-2026-01": "2026-12-21",
+    "2026-C02": "2026-12-22",
+    "P-2026-01": "2026-12-22",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-21",
-    "discovery-community": "2026-12-21",
-    "2026-016": "2026-12-21",
-    "discovery-social": "2026-12-18",
-    "2026-017": "2026-12-20",
-    "lead-d178baee9c998f5c": "2026-12-21",
-    "lead-e8cbeb3b8a361208": "2026-12-21",
+    "discovery-news": "2026-12-22",
+    "discovery-community": "2026-12-22",
+    "2026-016": "2026-12-22",
+    "discovery-social": "2026-12-22",
+    "2026-017": "2026-12-22",
+    "lead-d178baee9c998f5c": "2026-12-22",
+    "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21"
   },
   "candidates": {
@@ -1350,10 +1476,9 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事件在范围内：2026-11-28发生于美国，非亲密伴侣或家庭案件，也无执法职务背景。族裔仅来自韩文媒体转述，姓名次序未定，需人工审核。被告未定罪。",
+      "scope_note": "同一事件在范围内；本条只是领事馆安全公告类的相关报道，不改变案件状态。",
       "seed_urls": [
-        "https://radiokorea.com/news/article.php?uid=512979",
-        "https://news.koreaportal.com/articles/108018/20261218/85%EC%84%B8-%ED%95%9C%EC%9D%B8-%EA%B2%BD%EB%B9%84%EC%9B%90-%ED%8F%AD%ED%96%89-%EC%82%AC%EB%A7%9D%E2%80%A6-la%ED%95%9C%EC%9D%B8%ED%9A%8C-%ED%95%9C%EC%9D%B8%ED%83%80%EC%9A%B4.htm"
+        "https://www.radiokorea.com/news/article.php?uid=513162"
       ]
     },
     "lead-ed355ab54f649785": {
@@ -1394,10 +1519,9 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事件在美国，发生于2021年之后，暴力致死；检方称嫌犯与死者之一相识，不属亲密伴侣或家庭案件，也不是执法致死。但英文来源均未说明 Wong 的族裔，仅世界日报称其为华裔，需人工复核。",
+      "scope_note": "案件发生在美国，2026年，暴力致死；不属伴侣、家庭或执法致死。警员开枪针对的是嫌犯，不是死者。英文来源未说明 Wong 的族裔，需人工复核。",
       "seed_urls": [
-        "https://abc7news.com/post/suspect-san-francisco-haight-ashbury-bible-study-killings-has-history-death-threats-court-records-show/20173757/",
-        "https://www.nbcbayarea.com/news/local/man-charged-deadly-attack-arson-san-francisco/4192189/"
+        "https://ktvu.com/news/bodycam-video-captures-chaotic-hostage-rescue-police-shooting-san-franciscos-haight-ashbury"
       ]
     },
     "lead-dcd981c867b18f4c": {
@@ -1444,13 +1568,14 @@
       "id": "lead-4db572dc70902114",
       "name": "Yan Lin 与 Grace Lin（母女）",
       "place": "Levittown, Nassau County, NY",
-      "incident": "",
+      "incident": "2026-11-27",
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "来源称为“華裔”，族裔有出处。但警方未公布死因，暴力致死未确认，是否属家庭内部凶杀不明。保留为线索待后续报道，不可直接收录或排除。",
+      "scope_note": "死因和死亡性质仍未公布。邻居的说法若属实，可能是家庭内部凶杀，属排除范围，但目前只是传闻，不能据此排除或收录。请人工复核，等待警方或验尸官的正式结论。",
       "seed_urls": [
-        "https://www.worldjournal.com/wj/story/121381/9914832"
+        "https://www.worldjournal.com/wj/story/121390/9917097",
+        "https://www.pdcn.org/CivicAlerts.aspx?AID=15442"
       ]
     },
     "lead-5aa17c1799d2282e": {
