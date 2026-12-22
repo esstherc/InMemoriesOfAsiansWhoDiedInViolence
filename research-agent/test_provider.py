@@ -63,6 +63,20 @@ class ProviderTests(unittest.TestCase):
         self.response["output"][1]["action"]["queries"] = ['"Eugene Wong" San Francisco']
         self.assertEqual(parse_response(self.response, self.task)["result"]["checked_case_ids"], ["case-1"])
 
+    def test_multi_victim_legacy_lead_requires_both_names_in_query(self):
+        self.task["people"][0]["name"] = "Yan Lin 与 Grace Lin（母女）"
+        self.response["output"][1]["action"]["queries"] = ['"Yan Lin" "Grace Lin" Levittown']
+        self.assertEqual(parse_response(self.response, self.task)["result"]["checked_case_ids"], ["case-1"])
+
+    def test_discovery_claims_do_not_mark_people_checked_or_fail_scan(self):
+        task = {"id": "discovery-social", "people": []}
+        result = {**self.result, "checked_case_ids": ["case-1"], "findings": []}
+        self.response["output"][1]["action"]["queries"] = ["one", "two", "three", "four"]
+        self.response["output"][-1]["content"][0]["text"] = json.dumps(result)
+        parsed = parse_response(self.response, task)["result"]
+        self.assertEqual(parsed["checked_case_ids"], [])
+        self.assertTrue(parsed["task_complete"])
+
     def test_discovery_requires_multiple_distinct_queries(self):
         task = {"id": "discovery-news", "people": []}
         self.result["checked_case_ids"] = []
@@ -140,6 +154,33 @@ class ProviderTests(unittest.TestCase):
         response = {"stop_reason": "end_turn", "content": [{"type": "text", "text": json.dumps(self.result)}]}
         with self.assertRaises(ProviderConfigurationError):
             parse_claude_response(response, self.task)
+
+    def test_claude_discovery_drops_unverified_checked_people(self):
+        task = {"id": "discovery-social", "people": []}
+        result = {**self.result, "checked_case_ids": ["case-1"], "findings": []}
+        content = []
+        for index in range(4):
+            key = f"search-{index}"
+            content.extend([
+                {"type": "server_tool_use", "id": key, "name": "web_search", "input": {"query": f"site:example.org case {index}"}},
+                {"type": "web_search_tool_result", "tool_use_id": key, "content": []},
+            ])
+        content.append({"type": "text", "text": json.dumps(result)})
+        parsed = parse_claude_response({"stop_reason": "end_turn", "content": content}, task)["result"]
+        self.assertEqual(parsed["checked_case_ids"], [])
+        self.assertTrue(parsed["task_complete"])
+
+    def test_claude_audits_both_names_in_composite_lead(self):
+        task = {"id": "followup-01", "people": [{"id": "lead-1", "name": "Yan Lin 与 Grace Lin（母女）"}]}
+        result = {**self.result, "checked_case_ids": ["lead-1"], "findings": []}
+        response = {"stop_reason": "end_turn", "content": [
+            {"type": "server_tool_use", "id": "search-1", "name": "web_search", "input": {"query": '"Yan Lin" "Grace Lin" Levittown'}},
+            {"type": "web_search_tool_result", "tool_use_id": "search-1", "content": []},
+            {"type": "text", "text": json.dumps(result)},
+        ]}
+        parsed = parse_claude_response(response, task)["result"]
+        self.assertEqual(parsed["checked_case_ids"], ["lead-1"])
+        self.assertTrue(parsed["task_complete"])
 
     def test_html_error_is_distinguished_from_model_permission(self):
         error = HTTPError("https://example.org/v1/responses", 403, "Forbidden",

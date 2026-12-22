@@ -117,6 +117,9 @@ def normalize(value):
 def searchable_names(person):
     # Research leads may append a parenthetical attribution to the actual name.
     primary = re.split(r"[（(]", person["name"], maxsplit=1)[0].strip()
+    # A legacy lead can contain two victims joined by a connector. Require both
+    # names in the query, while allowing quotation marks between them.
+    primary = re.sub(r"\s+(?:与|和|and|&)\s+", " ", primary, flags=re.IGNORECASE)
     return list(dict.fromkeys([primary, *person.get("aliases", [])]))
 
 
@@ -175,7 +178,10 @@ def parse_response(response, task):
                for name in names for query in normalized_queries):
             audited.add(person["id"])
     claimed = set(result["checked_case_ids"])
-    if claimed - audited:
+    if not task["people"] and claimed:
+        result["checked_case_ids"] = []
+        result["limitations"].append("发现任务不计入逐人核查；已忽略模型声称的个人检查记录。")
+    elif claimed - audited:
         result["checked_case_ids"] = sorted(claimed & audited)
         result["task_complete"] = False
         result["limitations"].append("部分人物缺少可审计的姓名检索记录，未记为已查。")
@@ -263,7 +269,10 @@ def parse_claude_response(response, task):
         normalize(name) and f" {normalize(name)} " in f" {query} "
         for name in searchable_names(person) for query in normalized_queries)}
     claimed = set(result["checked_case_ids"])
-    if claimed - audited:
+    if not task["people"] and claimed:
+        result["checked_case_ids"] = []
+        result["limitations"].append("发现任务不计入逐人核查；已忽略模型声称的个人检查记录。")
+    elif claimed - audited:
         result["checked_case_ids"] = sorted(claimed & audited)
         result["task_complete"] = False
         result["limitations"].append("部分人物缺少可审计的姓名检索记录，未记为已查。")
