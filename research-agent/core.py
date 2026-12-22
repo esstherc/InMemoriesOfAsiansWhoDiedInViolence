@@ -30,6 +30,10 @@ def canonical_url(url):
     return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path or "/", urlencode(query), ""))
 
 
+def normalized_place(value):
+    return re.sub(r"\s+", " ", re.sub(r"\([^)]*\)", "", value).replace(" ,", ",")).strip().casefold()
+
+
 def load_registry(repo, config, state):
     text = (Path(repo) / "data.js").read_text(encoding="utf-8")
     prefix = "window.ASIAN_DATA = "
@@ -52,7 +56,7 @@ def load_registry(repo, config, state):
             # A prior model run may have saved a known victim under a new lead ID.
             # Match only a name/alias plus place and incident to avoid merging namesakes.
             duplicate = any(
-                person.get("place", "").split("(", 1)[0].strip().casefold() == known.get("place", "").split("(", 1)[0].strip().casefold()
+                normalized_place(person.get("place", "")) == normalized_place(known.get("place", ""))
                 and person.get("incident", "") == known.get("incident", "")
                 and any(len(alias) >= 5 and alias.casefold() in person.get("name", "").casefold()
                         for alias in [known["name"], *known.get("aliases", [])])
@@ -203,9 +207,12 @@ def validate_result(result, task, registry, observed_urls, read_urls):
             raise ValueError("Unknown case_id")
         if not item["case_id"]:
             # Exact name/alias + place prevents a known watchlist item becoming a duplicate lead.
-            matches = [p for p in registry if item["name"].casefold() in
-                       [s.casefold() for s in [p["name"], *p.get("aliases", [])]]
-                       and item["place"].casefold() == p["place"].casefold()]
+            matches = [p for p in registry if
+                       any(len(name) >= 5 and name.casefold() in item["name"].casefold()
+                           for name in [p["name"], *p.get("aliases", [])])
+                       and normalized_place(item["place"]) == normalized_place(p["place"])
+                       and (not item["incident_date"] or not p.get("incident")
+                            or item["incident_date"] == p["incident"])]
             if len(matches) == 1:
                 item["case_id"] = matches[0]["id"]
             else:

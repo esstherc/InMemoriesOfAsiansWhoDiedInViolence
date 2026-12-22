@@ -113,6 +113,26 @@ class CoreTests(unittest.TestCase):
                       "place": "Brooklyn, NY (D train station)", "incident": "2026-11-25"}}}
             self.assertEqual(len(load_registry(directory, {}, state)), 1)
 
+    def test_registry_omits_renamed_lead_with_parenthetical_neighborhood(self):
+        with tempfile.TemporaryDirectory() as directory:
+            known = {"id": "2026-019", "name": "Min Hong-gi (민홍기)", "place": "Los Angeles, CA",
+                     "incident": "2026-11-28"}
+            Path(directory, "data.js").write_text("window.ASIAN_DATA = " + json.dumps({"people": [known]}) + ";")
+            state = {"candidates": {"lead-1": {"id": "lead-1", "name": "Hong Min（姓名次序待核）",
+                     "place": "Los Angeles (Koreatown), CA", "incident": "2026-11-28"}}}
+            config = {"aliases": {"2026-019": ["Hong Min"]}}
+            self.assertEqual(len(load_registry(directory, config, state)), 1)
+
+    def test_renamed_lead_finding_resolves_to_known_person(self):
+        known = {"id": "2026-019", "name": "Min Hong-gi (민홍기)", "place": "Los Angeles, CA",
+                 "incident": "2026-11-28", "aliases": ["Hong Min"]}
+        task = {"id": "discovery-news", "people": []}
+        result = {"task_complete": True, "checked_case_ids": [], "limitations": [], "findings": [
+            finding(case_id="", name="Hong Min（旧记录）", place="Los Angeles (Koreatown), CA",
+                    incident_date="2026-11-28") ]}
+        clean = validate_result(result, task, [known], ["https://example.org/story"], [])
+        self.assertEqual(clean["findings"][0]["case_id"], "2026-019")
+
     def test_recent_daily_and_older_monthly(self):
         people = [{"id": str(i), "name": f"Person {i}", "place": "US", "incident": "2021-03-16"} for i in range(43)]
         people.append(self.person)

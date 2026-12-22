@@ -161,6 +161,152 @@ window.ASIAN_DATA = {
    }
   },
   {
+   "id": "2026-019",
+   "sex": "M",
+   "name": "Min Hong-gi (민홍기)",
+   "age": 85,
+   "age_zh": null,
+   "heritage": "Korean",
+   "year": 2026,
+   "place": "Los Angeles, CA",
+   "incident": "2026-11-28",
+   "died": "2026-12-13",
+   "how": {
+    "en": "While working as a security guard at a Koreatown shopping center, he was punched, fell backward and struck his head on concrete.",
+    "zh": "他在洛杉矶韩人城一处商场担任保安时遭人挥拳击中，向后跌倒，头部撞上混凝土地面。"
+   },
+   "life": {
+    "en": "Min Hong-gi (민홍기) was 85, a Korean security guard in Los Angeles. His family described him as a loving husband, father of three and grandfather who chose part-time security work because he wanted to remain useful to his community. Coworkers remembered his kindness. An early medical-examiner listing rendered his name as “Hong Min”; The Korea Daily reported on December 21 that the office corrected it to 민홍기. The English romanization here follows his Korean name and has not been independently confirmed as his preferred spelling.",
+    "zh": "Min Hong-gi（韩文：민홍기）享年 85 岁，是在洛杉矶工作的韩裔保安。家属称他是一位慈爱的丈夫、三个孩子的父亲和祖父；他选择兼职保安工作，是因为希望继续为社区出力。同事记得他的善良。验尸官办公室早期将姓名列为 “Hong Min”；《美洲中央日报》12 月 21 日报道，该办公室已将姓名更正为“민홍기”。此处英文拼写由韩文音译，尚未核实是否为他本人惯用的拼写。"
+   },
+   "what": {
+    "en": "On November 28, 2026, he was working security at a shopping center on Olympic Boulevard in Los Angeles when he tried to intervene with a man causing a disturbance. Police say the man punched him, causing him to fall and hit his head. He was hospitalized in critical condition. The LAPD says he died on December 13 and announced that the case would be amended to murder; an earlier medical-examiner record cited by The LA Local gave December 12 as the death date. The case remains under investigation. Police said they were not investigating it as a hate crime; a Korean American community organization has called for that possibility to be examined.",
+    "zh": "2026 年 11 月 28 日，他在洛杉矶 Olympic Boulevard 一处商场工作，试图制止一名正在制造骚乱的男子。警方称该男子挥拳击中他，致他跌倒并撞伤头部；他伤势危重，被送往医院。洛杉矶警方称他于 12 月 13 日去世，并宣布将把案件改按谋杀处理；《The LA Local》援引验尸官办公室早期记录称死亡日期为 12 月 12 日。案件仍在调查。警方表示没有按仇恨犯罪调查；当地韩裔社团则要求调查这种可能性。"
+   },
+   "updates": [
+    {
+     "date": "2026-12-21",
+     "en": "The Korea Daily reported that the Los Angeles County medical examiner corrected an earlier “Hong Min” listing to 민홍기.",
+     "zh": "《美洲中央日报》报道，洛杉矶县验尸官办公室把早期的“Hong Min”姓名记录更正为“민홍기”。",
+     "stage": "correction",
+     "src": {
+      "label": "The Korea Daily",
+      "url": "https://www.koreadaily.com/article/20261221203921187"
+     }
+    },
+    {
+     "date": "2026-12-17",
+     "en": "The Korean American Federation of Los Angeles called for a thorough investigation and raised the possibility of a hate crime. This is the organization’s concern, not an official finding.",
+     "zh": "洛杉矶韩人会呼吁彻查，并提出可能涉及仇恨动机。这是社团的疑虑，并非官方认定。",
+     "stage": "statement",
+     "src": {
+      "label": "Yonhap News Agency",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261218052500075"
+     }
+    },
+    {
+     "date": "2026-12-16",
+     "en": "The LA Local reported that jail records listed January 13, 2027 as the next court date. This is a scheduled date, not a completed hearing.",
+     "zh": "《The LA Local》援引羁押记录称，下次出庭安排在 2027 年 1 月 13 日；该日期尚未到来。",
+     "stage": "reported",
+     "scheduled": "2027-01-13",
+     "src": {
+      "label": "The LA Local",
+      "url": "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/"
+     }
+    },
+    {
+     "date": "2026-12-15",
+     "en": "The LAPD announced that the man arrested after the assault had initially faced battery, assault and elder-abuse charges and that the case would be amended to murder following Min’s death. These are allegations, not a conviction.",
+     "zh": "洛杉矶警方宣布，袭击后被捕的男子最初面临殴打、伤害及虐待老人等指控；他去世后，案件将改按谋杀处理。这些仍是指控，尚未定罪。",
+     "stage": "charges",
+     "src": {
+      "label": "Los Angeles Police Department",
+      "url": "https://www.lapdonline.org/newsroom/man-dies-from-his-injuries-days-later-suspect-arrested-nr26329rc/"
+     }
+    }
+   ],
+   "media": [
+    {
+     "outlet": "The Korea Daily",
+     "kind": "community",
+     "title": "숨진 경비는 민홍기…LA카운티검시소 이름 공개",
+     "url": "https://www.koreadaily.com/article/20261221203921187",
+     "date": "2026-12-21",
+     "type": "victim",
+     "hl": true,
+     "us": true,
+     "lang": "ko"
+    },
+    {
+     "outlet": "Yonhap News Agency",
+     "kind": "national",
+     "title": "LA한인회, 한인경비원 사망에 “증오사건 의심돼…강력처벌 촉구”",
+     "url": "https://www.yna.co.kr/amp/view/AKR20261218052500075",
+     "date": "2026-12-18",
+     "type": "community",
+     "hl": true,
+     "us": false,
+     "lang": "ko"
+    },
+    {
+     "outlet": "The LA Local",
+     "kind": "local_news",
+     "title": "85-year-old security guard dies after police say he was attacked at Koreatown shopping center",
+     "url": "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/",
+     "date": "2026-12-16",
+     "type": "news",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "CBS Los Angeles",
+     "kind": "local_tv",
+     "title": "85-year-old Koreatown security guard dies after punch from 27-year-old man",
+     "url": "https://www.cbsnews.com/losangeles/news/85-year-old-koreatown-security-guard-dies-punch/",
+     "date": "2026-12-15",
+     "type": "news",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "Los Angeles Police Department",
+     "kind": "official",
+     "title": "Man Dies from his Injuries Days Later; Suspect Arrested NR26329rc",
+     "url": "https://www.lapdonline.org/newsroom/man-dies-from-his-injuries-days-later-suspect-arrested-nr26329rc/",
+     "date": "2026-12-15",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    }
+   ],
+   "photo": null,
+   "photos": [],
+   "ready": true,
+   "tally": {
+    "mainstream": 2,
+    "mainstream_outlets": [
+     "CBS Los Angeles",
+     "The LA Local"
+    ],
+    "tracked": [],
+    "community": [
+     "The Korea Daily"
+    ],
+    "total": 5
+   },
+   "last_checked": "2026-12-22",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "按谋杀案调查",
+    "en": "Murder investigation"
+   }
+  },
+  {
    "id": "2026-016",
    "sex": "M",
    "name": "Jacky Jie Cai Liang",
@@ -9494,8 +9640,8 @@ window.ASIAN_DATA = {
   }
  ],
  "overall": {
-  "people": 44,
-  "cases": 35,
+  "people": 45,
+  "cases": 36,
   "outlets": [
    {
     "outlet": "NBC News",
@@ -9608,7 +9754,7 @@ window.ASIAN_DATA = {
    {
     "outlet": "CBS Los Angeles",
     "kind": "local_tv",
-    "cases": 3,
+    "cases": 4,
     "tracked": 1
    },
    {
@@ -10222,8 +10368,32 @@ window.ASIAN_DATA = {
     "kind": "local_news",
     "cases": 1,
     "tracked": 0
+   },
+   {
+    "outlet": "The LA Local",
+    "kind": "local_news",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
+    "outlet": "The Korea Daily",
+    "kind": "community",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
+    "outlet": "Yonhap News Agency",
+    "kind": "national",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
+    "outlet": "Los Angeles Police Department",
+    "kind": "official",
+    "cases": 1,
+    "tracked": 0
    }
   ]
  },
- "generated": "2026-12-18"
+ "generated": "2026-12-22"
 };
