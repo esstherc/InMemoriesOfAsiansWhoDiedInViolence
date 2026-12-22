@@ -6,7 +6,7 @@ import os
 import sys
 from pathlib import Path
 
-from core import (apply_result, incomplete_tasks, load_registry, local_today, plan_tasks, read_json,
+from core import (apply_result, incomplete_tasks, known_person_match, load_registry, local_today, plan_tasks, read_json,
                   render_report, validate_result, write_json)
 from provider import ProviderConfigurationError, ProviderResponseError
 
@@ -30,8 +30,12 @@ def main(argv=None, research=None):
     if state.get("version") != 1:
         raise ValueError("Unsupported state version")
     registry = load_registry(repo, config, state)
+    published = [person for person in registry if not person["id"].startswith("lead-")]
+    unresolved = [person for person in state.get("candidates", {}).values()
+                  if not known_person_match(person.get("name", ""),
+                      person.get("incident", ""), person.get("place", ""), published)]
     tasks = plan_tasks(registry, config, state, today, monthly=args.monthly)
-    if args.retry_incomplete:
+    if not args.smoke:
         tasks = incomplete_tasks(tasks, state, today)
     if args.smoke:
         person = next((p for p in registry if p["id"] == "watch-olivia-kim-quinn"), registry[0])
@@ -51,7 +55,8 @@ def main(argv=None, research=None):
         from provider import research
     policy = (repo / "research-agent/policy.md").read_text(encoding="utf-8")
     run = {"date": today.isoformat(), "status": "partial", "planned_tasks": len(tasks),
-           "completed_tasks": 0, "findings": [], "tasks": [], "usage": []}
+           "completed_tasks": 0, "findings": [], "tasks": [], "usage": [],
+           "unresolved_candidates": unresolved}
 
     def persist():
         write_json(output / "report.json", run)

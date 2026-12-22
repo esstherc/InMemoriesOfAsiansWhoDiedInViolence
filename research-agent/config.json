@@ -9,6 +9,7 @@
   "timezone": "Asia/Shanghai",
   "overlap_days": 3,
   "initial_lookback_days": 7,
+  "discovery_rolling_days": 14,
   "recent_case_days": 90,
   "monthly_lookback_days": 35,
   "batch_size": 5,

@@ -25,6 +25,16 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-12-18",
+     "en": "At a San Francisco City Hall news conference, Olivia Kim Quinn’s husband and attorney John Burris called for criminal charges against the off-duty officer who shot her. Burris said the family intends to bring a wrongful-death or civil-rights lawsuit after further investigation; no suit had been filed at that point. Prosecutors had not decided whether to charge the officer.",
+     "zh": "在旧金山市政厅外的记者会上，Olivia Kim Quinn 的丈夫和律师 John Burris 要求对开枪的休班执法人员提出刑事指控。Burris 表示，家属将在进一步调查后考虑提起过失致死或民权诉讼；当时尚未起诉。检方也尚未决定是否提出刑事指控。",
+     "stage": "family",
+     "src": {
+      "label": "KQED",
+      "url": "https://www.kqed.org/news/12114901/civil-rights-attorney-john-burris-to-represent-olivia-kim-quinn-family-in-lawsuit"
+     }
+    },
+    {
      "date": "2026-12-16",
      "en": "California Attorney General Rob Bonta said San Francisco police and prosecutors were still investigating the fatal shooting, and that opening a state investigation before the local inquiry concluded would be premature. Local prosecutors had not decided whether to file criminal charges.",
      "zh": "加州总检察长 Rob Bonta 表示，旧金山警方和检方仍在调查这起致命枪击，在当地调查结束前启动州级调查为时过早；当地检方尚未决定是否提出刑事指控。",
@@ -56,6 +66,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "KQED",
+     "kind": "local_news",
+     "title": "Civil Rights Attorney John Burris to Represent Olivia Kim Quinn Family in Lawsuit",
+     "url": "https://www.kqed.org/news/12114901/civil-rights-attorney-john-burris-to-represent-olivia-kim-quinn-family-in-lawsuit",
+     "date": "2026-12-18",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "KQED",
      "kind": "local_news",
@@ -150,14 +171,117 @@ window.ASIAN_DATA = {
     "community": [
      "AsAmNews"
     ],
-    "total": 7
+    "total": 8
    },
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-22",
    "archive": null,
    "caseStatus": "active",
    "caseSummary": {
     "zh": "警方正在调查",
     "en": "Under investigation"
+   }
+  },
+  {
+   "id": "2026-020",
+   "sex": "M",
+   "name": "Eugene Wong",
+   "age": 71,
+   "age_zh": null,
+   "heritage": "Chinese",
+   "year": 2026,
+   "place": "San Francisco, CA",
+   "incident": "2026-12-11",
+   "died": "2026-12-12",
+   "how": {
+    "en": "He was fatally injured during a violent attack at a Bible study gathering in his San Francisco home.",
+    "zh": "他在旧金山家中的查经聚会上遭袭，因伤去世。"
+   },
+   "life": {
+    "en": "Eugene Wong was 71 and Chinese American, according to World Journal. A retired postal worker, he had long been active in his church and hosted weekly Bible study gatherings at his home. Friends and family remembered his generosity; he offered affordable housing to fellow church members and cared for his sister, who has dementia.",
+    "zh": "《世界日报》报道，Eugene Wong（黄尤金）享年 71 岁，是华裔。他曾在邮政部门工作，退休后仍长期参与教会活动，每周在家举办查经聚会。亲友怀念他的慷慨：他曾以较低租金帮助教友居住，也照顾患有失智症的妹妹。"
+   },
+   "what": {
+    "en": "On December 11, 2026, Wong and others were gathered for a Bible study at his Haight-Ashbury home when an attacker assaulted them. Wong suffered severe injuries and died the next day. Another attendee, Sue Brown, was also killed. The district attorney later charged one man with two murders, attempted murder and arson. The charges are allegations, and no conviction has been reported.",
+    "zh": "2026 年 12 月 11 日，Wong 与其他人在旧金山海特—阿什伯里区的家中查经时遭人袭击。他伤势严重，次日去世；另一名参与者 Sue Brown 也遇害。地区检察官随后以两项谋杀、谋杀未遂及纵火等罪名起诉一名男子。这些仍是指控，目前没有定罪报道。"
+   },
+   "updates": [
+    {
+     "date": "2026-12-16",
+     "en": "San Francisco prosecutors filed two murder counts, one attempted-murder count and an arson charge against a man in connection with the attack. An arraignment was scheduled for that afternoon; the district attorney did not report a verdict.",
+     "zh": "旧金山检方就此次袭击对一名男子提出两项谋杀、一项谋杀未遂及纵火指控，并安排当天下午提审；检方没有公布判决。",
+     "stage": "charges",
+     "src": {
+      "label": "San Francisco District Attorney",
+      "url": "https://sfdistrictattorney.org/man-charged-with-murder-attempted-murder-and-arson-following-deadly-incident-in-haight-ashbury-neighborhood/"
+     }
+    }
+   ],
+   "media": [
+    {
+     "outlet": "San Francisco District Attorney",
+     "kind": "official",
+     "title": "Man Charged with Murder, Attempted Murder, and Arson Following Deadly Incident in Haight-Ashbury Neighborhood",
+     "url": "https://sfdistrictattorney.org/man-charged-with-murder-attempted-murder-and-arson-following-deadly-incident-in-haight-ashbury-neighborhood/",
+     "date": "2026-12-16",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "ABC7 San Francisco",
+     "kind": "local_tv",
+     "title": "Suspect in SF Bible study hostage attack that killed 2 charged with murder, had manifesto, DA says",
+     "url": "https://abc7news.com/post/eugene-wong-sue-brown-san-francisco-district-attorney-announce-charges-haight-ashbury-bible-study-attack-killed-2/20169283/",
+     "date": "2026-12-17",
+     "type": "legal",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "ABC7 San Francisco",
+     "kind": "local_tv",
+     "title": "Family, friends remember 2 killed after Bible study turns into tragedy at San Francisco home",
+     "url": "https://abc7news.com/amp/post/eugene-wong-sue-brown-2-killed-bible-study-turns-tragedy-hostage-situation-fire-san-francisco-home/20163576/",
+     "date": "2026-12-15",
+     "type": "victim",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "World Journal",
+     "kind": "community",
+     "title": "舊金山海特區住宅發生人質對峙與火警事件 華裔屋主不幸喪生",
+     "url": "https://www.worldjournal.com/wj/story/121472/9940450",
+     "date": "2026-12-15",
+     "type": "victim",
+     "hl": true,
+     "us": true,
+     "lang": "zh"
+    }
+   ],
+   "photo": null,
+   "photos": [],
+   "ready": true,
+   "tally": {
+    "mainstream": 1,
+    "mainstream_outlets": [
+     "ABC7 San Francisco"
+    ],
+    "tracked": [],
+    "community": [
+     "World Journal"
+    ],
+    "total": 4
+   },
+   "last_checked": "2026-12-22",
+   "archive": null,
+   "caseStatus": "active",
+   "caseSummary": {
+    "zh": "已提出谋杀指控",
+    "en": "Murder charges filed"
    }
   },
   {
@@ -331,6 +455,26 @@ window.ASIAN_DATA = {
    },
    "updates": [
     {
+     "date": "2026-12-20",
+     "en": "Mourners held a vigil for Liang outside Queens Borough Hall, organized by local leaders to honor him and call for community unity and public safety.",
+     "zh": "悼念者在皇后区区政厅外为梁杰财举行守夜活动。当地社区领袖组织活动，纪念他并呼吁社区团结和公共安全。",
+     "stage": "memorial",
+     "src": {
+      "label": "amNY",
+      "url": "https://www.amny.com/new-york/queens/queens-vigil-for-unity-jacky-liang-murder/"
+     }
+    },
+    {
+     "date": "2026-12-18",
+     "en": "Family members, friends and community members gathered in Brooklyn for Liang’s funeral. His son and relatives who traveled from China attended, along with city and state officials.",
+     "zh": "梁杰财的家人、朋友和社区成员在布鲁克林参加他的葬礼。他的儿子和从中国赶来的亲属出席，纽约市及州官员也到场悼念。",
+     "stage": "memorial",
+     "src": {
+      "label": "AP",
+      "url": "https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-8f98c423241c581129faa9a6b0bb52b4"
+     }
+    },
+    {
      "date": "2026-12-17",
      "en": "A Brooklyn Family Court judge allowed a 15-year-old girl charged with misdemeanors in connection with the confrontation to live with her mother in Connecticut under home restrictions while the case continues. She is not accused of taking part in the fatal beating. Her next court date is January 11, 2027.",
      "zh": "布鲁克林家事法庭准许一名因事发前冲突而面临轻罪指控的 15 岁女孩，在限制外出等条件下回康涅狄格州母亲家居住，案件继续审理。她未被指控参与致命殴打；下次出庭日期为 2027 年 1 月 11 日。",
@@ -458,6 +602,39 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "SCMP",
+     "kind": "international",
+     "title": "Money pours in for Jacky Liang’s family and Asian-American safety after fatal attack",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378913/money-pours-jacky-liangs-family-and-asian-american-safety-after-fatal-attack",
+     "date": "2026-12-22",
+     "type": "community",
+     "hl": true,
+     "us": false,
+     "lang": "en"
+    },
+    {
+     "outlet": "amNY",
+     "kind": "local_news",
+     "title": "Queens vigil for unity amid racial divide following Jacky Liang murder",
+     "url": "https://www.amny.com/new-york/queens/queens-vigil-for-unity-jacky-liang-murder/",
+     "date": "2026-12-20",
+     "type": "community",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
+    {
+     "outlet": "AP",
+     "kind": "national",
+     "title": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream",
+     "url": "https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-8f98c423241c581129faa9a6b0bb52b4",
+     "date": "2026-12-18",
+     "type": "community",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "AP",
      "kind": "national",
@@ -1600,9 +1777,9 @@ window.ASIAN_DATA = {
      "American Bazaar",
      "World Journal"
     ],
-    "total": 97
+    "total": 102
    },
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-22",
    "archive": {
     "en": "A news archive indexed roughly 300 stories about this case from U.S. outlets between November 26 and December 11, 2026. This page links to the ones we could open on the web. The archive count is an estimate made from headlines. The archive also holds transcripts of roughly 30 more television and radio programs whose headlines mention the case; most are multi-topic show rundowns, and they are not listed one by one.",
     "zh": "2026 年 11 月 26 日至 12 月 11 日，一个新闻档案库收录了约 300 篇美国媒体关于此案的报道。本页只列出我们能在网上打开的部分。档案库的数字是根据标题估算的。档案库另收录约 30 档电视和广播节目的文字稿，标题提到了此案，多数是多话题节目的目录，这里没有逐条列出。"
@@ -1724,7 +1901,7 @@ window.ASIAN_DATA = {
     ],
     "total": 6
    },
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-22",
    "archive": null,
    "caseStatus": "active",
    "caseSummary": {
@@ -1756,6 +1933,16 @@ window.ASIAN_DATA = {
     "zh": "2026 年 11 月 20 日（星期五）下午，警方接报赶到曼哈顿唐人街 Catherine Street 她的公寓，发现她已失去意识，脸部和颈部有创伤。她在 Bellevue 医院被宣告死亡。刑事控告书描述她疑似被绳索勒颈致死，与她同住的 66 岁室友也受了伤。检方称，闯入公寓的男子对她实施了性侵并将她勒死。"
    },
    "updates": [
+    {
+     "date": "2026-12-22",
+     "en": "ABC7 New York reported that her husband said he struggled to obtain information and assistance after her death, and spent the first night in a McDonald’s and later on the subway. His attorney said victim services began about three weeks after the killing. He said he was grateful for support later provided by the district attorney’s office and police.",
+     "zh": "ABC7 New York 报道，余金花的丈夫说，妻子遇害后，他一度难以获得案件信息与协助，第一晚在麦当劳过夜，后来也在地铁里过夜。其律师称，遇害约三周后才开始获得受害者服务。他表示，后来得到检方和警方的帮助，对此心怀感激。",
+     "stage": "family",
+     "src": {
+      "label": "ABC7 New York",
+      "url": "https://abc7ny.com/post/chinatown-murder-husband-jin-hua-yu-says-nyc-failed/20185711/"
+     }
+    },
     {
      "date": "2026-12-09",
      "en": "The Manhattan District Attorney announced that a grand jury had indicted the 25-year-old defendant on charges including first-degree murder.",
@@ -1800,6 +1987,17 @@ window.ASIAN_DATA = {
     }
    ],
    "media": [
+    {
+     "outlet": "ABC7 New York",
+     "kind": "local_tv",
+     "title": "Husband says he slept in subway after wife's murder in Chinatown apartment",
+     "url": "https://abc7ny.com/post/chinatown-murder-husband-jin-hua-yu-says-nyc-failed/20185711/",
+     "date": "2026-12-22",
+     "type": "victim",
+     "hl": true,
+     "us": true,
+     "lang": "en"
+    },
     {
      "outlet": "New York Daily News",
      "kind": "local_news",
@@ -2135,8 +2333,9 @@ window.ASIAN_DATA = {
    ],
    "ready": true,
    "tally": {
-    "mainstream": 8,
+    "mainstream": 9,
     "mainstream_outlets": [
+     "ABC7 New York",
      "FOX 5 New York",
      "NBC New York",
      "New York Daily News",
@@ -2154,9 +2353,9 @@ window.ASIAN_DATA = {
      "NextShark",
      "World Journal"
     ],
-    "total": 28
+    "total": 29
    },
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-22",
    "archive": {
     "en": "This page links to the reports about this case that we could open on the web. It is a partial list; local and Chinese-language outlets may have covered it further.",
     "zh": "本页列出我们能在网上打开的、与此案相关的报道。这只是部分清单，本地媒体和中文媒体可能还有更多报道。"
@@ -2395,7 +2594,7 @@ window.ASIAN_DATA = {
     ],
     "total": 11
    },
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-22",
    "archive": {
     "en": "This page links to the reports about this case that we could open on the web. It is a partial list; local and Chinese-language outlets may have covered it further.",
     "zh": "本页列出我们能在网上打开的、与此案相关的报道。这只是部分清单，本地媒体和中文媒体可能还有更多报道。"
@@ -9640,8 +9839,8 @@ window.ASIAN_DATA = {
   }
  ],
  "overall": {
-  "people": 45,
-  "cases": 36,
+  "people": 46,
+  "cases": 37,
   "outlets": [
    {
     "outlet": "NBC News",
@@ -9748,7 +9947,7 @@ window.ASIAN_DATA = {
    {
     "outlet": "ABC7 San Francisco",
     "kind": "local_tv",
-    "cases": 3,
+    "cases": 4,
     "tracked": 2
    },
    {
@@ -10390,6 +10589,24 @@ window.ASIAN_DATA = {
    {
     "outlet": "Los Angeles Police Department",
     "kind": "official",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
+    "outlet": "World Journal",
+    "kind": "community",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
+    "outlet": "San Francisco District Attorney",
+    "kind": "official",
+    "cases": 1,
+    "tracked": 0
+   },
+   {
+    "outlet": "ABC7 New York",
+    "kind": "local_tv",
     "cases": 1,
     "tracked": 0
    }

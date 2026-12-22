@@ -133,6 +133,36 @@ class CoreTests(unittest.TestCase):
         clean = validate_result(result, task, [known], ["https://example.org/story"], [])
         self.assertEqual(clean["findings"][0]["case_id"], "2026-019")
 
+    def test_exact_name_matches_known_case_despite_location_wording(self):
+        known = {"id": "2026-006", "name": "Bang Cho", "place": "Los Angeles, CA",
+                 "incident": "2026-04-19", "aliases": []}
+        task = {"id": "discovery-news", "people": []}
+        result = {"task_complete": True, "checked_case_ids": [], "limitations": [], "findings": [
+            finding(case_id="", name="Bang Cho", place="Downtown Los Angeles, CA",
+                    incident_date="2026-04-19") ]}
+        clean = validate_result(result, task, [known], ["https://example.org/story"], [])
+        self.assertEqual(clean["findings"][0]["case_id"], "2026-006")
+
+    def test_exact_name_with_conflicting_date_does_not_merge(self):
+        known = {"id": "2026-006", "name": "Bang Cho", "place": "Los Angeles, CA",
+                 "incident": "2026-04-19", "aliases": []}
+        task = {"id": "discovery-news", "people": []}
+        result = {"task_complete": True, "checked_case_ids": [], "limitations": [], "findings": [
+            finding(case_id="", name="Bang Cho", place="Downtown Los Angeles, CA",
+                    incident_date="2025-04-19") ]}
+        clean = validate_result(result, task, [known], ["https://example.org/story"], [])
+        self.assertTrue(clean["findings"][0]["case_id"].startswith("lead-"))
+
+    def test_previous_lead_id_resolves_after_person_is_published(self):
+        known = {"id": "2026-020", "name": "Eugene Wong", "place": "San Francisco, CA",
+                 "incident": "2026-12-11", "aliases": []}
+        task = {"id": "discovery-community", "people": []}
+        result = {"task_complete": True, "checked_case_ids": [], "limitations": [], "findings": [
+            finding(case_id="lead-previous", name="Eugene Wong（黃尤金，据世界日报）",
+                    place="San Francisco (Haight-Ashbury), CA", incident_date="2026-12-11") ]}
+        clean = validate_result(result, task, [known], ["https://example.org/story"], [])
+        self.assertEqual(clean["findings"][0]["case_id"], "2026-020")
+
     def test_recent_daily_and_older_monthly(self):
         people = [{"id": str(i), "name": f"Person {i}", "place": "US", "incident": "2021-03-16"} for i in range(43)]
         people.append(self.person)

@@ -91,6 +91,7 @@ jobs:
           RESEARCH_MODE: ${{ inputs.mode || 'daily' }}
         shell: bash
         run: |
+          set -euo pipefail
           if [ "$RESEARCH_MODE" = "smoke" ]; then
             python research-agent/run.py --smoke --state .research-output/smoke-state.json --output .research-output
           elif [ "$RESEARCH_MODE" = "monthly" ]; then
@@ -98,7 +99,12 @@ jobs:
           elif [ "$RESEARCH_MODE" = "retry" ]; then
             python research-agent/run.py --retry-incomplete --state .research-state/state.json --output .research-output
           else
-            python research-agent/run.py --state .research-state/state.json --output .research-output
+            if python research-agent/run.py --state .research-state/state.json --output .research-output; then
+              echo 'Daily research complete on first pass.'
+            else
+              echo 'Retrying unfinished tasks once; completed cases will not be charged again.'
+              python research-agent/run.py --retry-incomplete --state .research-state/state.json --output .research-output/retry
+            fi
           fi
       - name: Save completed work, including partial runs
         if: always() && steps.restore.outcome == 'success'

@@ -34,6 +34,24 @@ def normalized_place(value):
     return re.sub(r"\s+", " ", re.sub(r"\([^)]*\)", "", value).replace(" ,", ",")).strip().casefold()
 
 
+def known_person_match(name, incident, place, registry):
+    """Return one known person for a distinctive exact name, or a strict alias match."""
+    name = name.strip().casefold()
+    exact = [person for person in registry
+             if any((name == alias.casefold() or name.startswith(alias.casefold() + "（")
+                     or name.startswith(alias.casefold() + " ("))
+                    for alias in [person["name"], *person.get("aliases", [])])
+             and (not incident or not person.get("incident") or incident == person["incident"])]
+    if len(exact) == 1 and len(name.split()) >= 2:
+        return exact[0]
+    strict = [person for person in registry
+              if normalized_place(place) == normalized_place(person.get("place", ""))
+              and (not incident or not person.get("incident") or incident == person["incident"])
+              and any(len(alias) >= 5 and alias.casefold() in name
+                      for alias in [person["name"], *person.get("aliases", [])])]
+    return strict[0] if len(strict) == 1 else None
+
+
 def load_registry(repo, config, state):
     text = (Path(repo) / "data.js").read_text(encoding="utf-8")
     prefix = "window.ASIAN_DATA = "
@@ -54,13 +72,8 @@ def load_registry(repo, config, state):
     for person in config.get("watchlist", []) + list(state.get("candidates", {}).values()):
         if person["id"] not in ids:
             # A prior model run may have saved a known victim under a new lead ID.
-            # Match only a name/alias plus place and incident to avoid merging namesakes.
-            duplicate = any(
-                normalized_place(person.get("place", "")) == normalized_place(known.get("place", ""))
-                and person.get("incident", "") == known.get("incident", "")
-                and any(len(alias) >= 5 and alias.casefold() in person.get("name", "").casefold()
-                        for alias in [known["name"], *known.get("aliases", [])])
-                for known in registry)
+            duplicate = known_person_match(person.get("name", ""), person.get("incident", ""),
+                                           person.get("place", ""), registry)
             if duplicate:
                 continue
             registry.append(dict(person))
@@ -95,6 +108,7 @@ def plan_tasks(registry, config, state, today, monthly=False):
         (recent if age <= recent_days else older).append(person)
     for spec in config["discovery_tasks"]:
         start = search_start(today, watermarks.get(spec["id"]), config["initial_lookback_days"], config["overlap_days"])
+        start = min(start, today - timedelta(days=config.get("discovery_rolling_days", 14)))
         if today.weekday() == 0:
             start = min(start, today - timedelta(days=30))
         tasks.append({**spec, "since": start.isoformat(), "until": today.isoformat(), "people": [],
@@ -204,17 +218,16 @@ def validate_result(result, task, registry, observed_urls, read_urls):
         if not item["name"].strip() or not item["event_key"].strip() or not item["summary"].strip():
             raise ValueError("Finding missing identity, event key or summary")
         if item["case_id"] and item["case_id"] not in known:
-            raise ValueError("Unknown case_id")
+            match = known_person_match(item["name"], item["incident_date"], item["place"], registry)
+            if item["case_id"].startswith("lead-") and match:
+                item["case_id"] = match["id"]
+            else:
+                raise ValueError("Unknown case_id")
         if not item["case_id"]:
-            # Exact name/alias + place prevents a known watchlist item becoming a duplicate lead.
-            matches = [p for p in registry if
-                       any(len(name) >= 5 and name.casefold() in item["name"].casefold()
-                           for name in [p["name"], *p.get("aliases", [])])
-                       and normalized_place(item["place"]) == normalized_place(p["place"])
-                       and (not item["incident_date"] or not p.get("incident")
-                            or item["incident_date"] == p["incident"])]
-            if len(matches) == 1:
-                item["case_id"] = matches[0]["id"]
+            # Resolve distinctive exact names even if a model varies the city wording.
+            match = known_person_match(item["name"], item["incident_date"], item["place"], registry)
+            if match:
+                item["case_id"] = match["id"]
             else:
                 item["case_id"] = candidate_id(item)
         sources = []
@@ -282,7 +295,14 @@ def render_report(run):
            "", "以下为待核验研究材料，不自动写入纪念网站。公开社媒检索不涵盖私密、登录限定或未被索引的内容。", ""]
     for kind, title in (("new_case", "新案件线索"), ("update", "已有案件新进展"), ("coverage_only", "新增报道（无新进展）"), ("excluded_lead", "范围外／暂存线索")):
         out += [f"## {title}", ""]
-        items = [f for f in run["findings"] if f["kind"] == kind]
+        if kind == "new_case":
+            items = [f for f in run["findings"] if f["kind"] in ("new_case", "update")
+                     and f["case_id"].startswith("lead-")]
+        elif kind == "update":
+            items = [f for f in run["findings"] if f["kind"] in ("new_case", "update")
+                     and not f["case_id"].startswith("lead-")]
+        else:
+            items = [f for f in run["findings"] if f["kind"] == kind]
         if not items:
             out += ["本轮覆盖范围内未发现新的可报告条目；不代表没有事件或进展。", ""]
         for f in items:
@@ -296,6 +316,15 @@ def render_report(run):
             if f["conflicts"]:
                 out += ["", "待核实：" + "；".join(markdown_text(c) for c in f["conflicts"])]
             out.append("")
+    out += ["## 持续待核线索", ""]
+    if not run.get("unresolved_candidates"):
+        out += ["暂无未归并的线索。", ""]
+    for person in run.get("unresolved_candidates", []):
+        out += [f"- {markdown_text(person['name'])} · {markdown_text(person['id'])}："
+                f"{markdown_text(person.get('scope_note', '尚待核实。'))}"]
+        for url in person.get("seed_urls", []):
+            out.append(f"  - {canonical_url(url)}")
+    out.append("")
     out += ["## 覆盖与失败记录", ""]
     for task in run["tasks"]:
         out.append(f"- {task['id']}: {task['status']}；{markdown_text(task.get('detail', ''))}")
