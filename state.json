@@ -1139,10 +1139,10 @@
       "case_id": "lead-4db572dc70902114",
       "event_date": "2026-11-30",
       "event_key": "levittown-mother-daughter-found-dead-cause-undisclosed",
-      "summary": "世界日报称，华裔母女（44岁、10岁）在感恩节后被发现死于家中，警方11月30日公布身份，由纳苏郡凶杀组调查，死因未公布，警方称对公众安全无威胁。发现日期约为11月27日。尚未确认属暴力致死，也不知是否家庭内部案件。",
-      "signature": "4cc829c0b362feb2bf4c88adda5fcabadf600540da5390ce70633c290939088c",
+      "summary": "本期未发现新进展。纳苏郡警方官方通告及多家本地媒体（如 Long Island Press）仍称两人于11月27日在 Sugar Maple Road 住宅被发现死亡，凶杀组调查中，称为孤立事件，对公众无威胁，死因及死亡方式未公布。12月22日 Long Island Press 仅以相关链接形式重提该案。",
+      "signature": "7df18de0a1739232e7efb105166e554b07db8a3e807f30c2e2ac035cdfb1a936",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     "74cf99e1bd2dbb1f1d4965fb631bbc8375a8787850982d962a488edadbe92074": {
       "case_id": "lead-30a2ebf0d4f11589",
@@ -1438,7 +1438,8 @@
     "2026-017": "2026-12-22",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
-    "lead-1c470898a4991165": "2026-12-21"
+    "lead-1c470898a4991165": "2026-12-21",
+    "lead-4db572dc70902114": "2026-12-22"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -1572,10 +1573,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "死因和死亡性质仍未公布。邻居的说法若属实，可能是家庭内部凶杀，属排除范围，但目前只是传闻，不能据此排除或收录。请人工复核，等待警方或验尸官的正式结论。",
+      "scope_note": "死因和死亡性质仍未公布，不能确认属暴力致死，也不能确认是否家庭内部案件（排除范围）；邻居传闻未获官方证实。族裔仅见于中文媒体报道，需人工复核。",
       "seed_urls": [
-        "https://www.worldjournal.com/wj/story/121390/9917097",
-        "https://www.pdcn.org/CivicAlerts.aspx?AID=15442"
+        "https://www.pdcn.org/CivicAlerts.aspx?AID=15442",
+        "https://www.longislandpress.com/2026/11/30/levittown-victims-identified/"
       ]
     },
     "lead-5aa17c1799d2282e": {
