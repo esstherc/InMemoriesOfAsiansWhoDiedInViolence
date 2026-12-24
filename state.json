@@ -710,7 +710,7 @@
       "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 260,164 美元，目标 30 万美元；此前记录为 248,910 美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-24"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -896,19 +896,19 @@
       "case_id": "2026-018",
       "event_date": "2026-12-12",
       "event_key": "vigil-sunset-district-2026-12-12",
-      "summary": "旧金山纪事报和 Mission Local 的 X 帖子称，12月12日（周六）晚约100人在 Sunset District 参加奎因悼念晚会。她50岁，是 Lowell 高中的特教助理和两个孩子的母亲；旧金山联合学区校长致信家长表示哀悼。12月16日纪事报又发布了其丈夫和同事在晚会上讲话的视频。帖子未写明她的族裔，也无新的法律进展。",
-      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "summary": "Mission Local 和 SF Chronicle 的 X 帖文（搜索摘要）称，周六（12月12日）晚在旧金山 Sunset District 为她举行烛光悼念会，约100人参加。Mission Local 称她为50岁的 Lowell High 教育工作者、两个孩子的母亲，并引述其17岁女儿的话。这是此前未登记的悼念活动线索，仅为社交帖摘要，需追到两家媒体的原文核实。",
+      "signature": "f2913dd4cb5a55e013a563ef61df08980396248efa5b99ac14aeb63559046603",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-24"
     },
     "d919e20787f9d16359658c14e5c3c4a558f092079fea075fb694995dc99c72b3": {
       "case_id": "2026-016",
       "event_date": "2026-12-18",
       "event_key": "funeral-brooklyn-2026-12-18",
-      "summary": "YouTube 上有视频直播或转播，称12月18日在布鲁克林为梁杰财（Jacky）举行葬礼。这是此前登记中未记录的追悼活动，仅来自视频标题和摘要，没有读到原始页面。另有视频称12月11日在 Fort Hamilton Parkway 附近有社区守夜，旧金山也有声援守夜。以上均为社区回应，没有新的法律进展。",
-      "signature": "0f833fe8f6a22ddcd1b439bc22259ce87fafcdacdc2bab27f3f9590c7a20f358",
+      "summary": "ABC News 证实12月18日在布鲁克林 Wan Shou Funeral Home 为42岁的梁杰财举行葬礼，家属、社区成员和官员到场。这是此前仅凭 YouTube 摘要登记的追悼活动的原始新闻来源，没有新的法律进展。",
+      "signature": "eae44d2944d30abfbbb47956363a964874bb7496c2881050f6a3712c79fdb33e",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-24"
     },
     "2528b8896cd610edd7db7e69ae801a761e3596cf406610f825051ee585da5b41": {
       "case_id": "2026-016",
@@ -1139,10 +1139,10 @@
       "case_id": "lead-4db572dc70902114",
       "event_date": "2026-11-30",
       "event_key": "levittown-mother-daughter-found-dead-cause-undisclosed",
-      "summary": "本期未发现新进展。纳苏郡警方官方通告及多家本地媒体（如 Long Island Press）仍称两人于11月27日在 Sugar Maple Road 住宅被发现死亡，凶杀组调查中，称为孤立事件，对公众无威胁，死因及死亡方式未公布。12月22日 Long Island Press 仅以相关链接形式重提该案。",
-      "signature": "7df18de0a1739232e7efb105166e554b07db8a3e807f30c2e2ac035cdfb1a936",
+      "summary": "本期未发现新进展。纳苏郡警方和本地媒体仍称，两人于11月27日在 Sugar Maple Road 住宅被发现死亡，凶杀组调查中，称为孤立事件，对公众无威胁，死因和死亡性质未公布。世界日报称两人为华裔，英文警方通告未提族裔。",
+      "signature": "8deeb4e3a7af40bfebaebd3a1714d7bb3929b302e992bcf53b3b7b38ab4ad021",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-24"
     },
     "74cf99e1bd2dbb1f1d4965fb631bbc8375a8787850982d962a488edadbe92074": {
       "case_id": "lead-30a2ebf0d4f11589",
@@ -1566,6 +1566,150 @@
       "signature": "11f7f2ee2a10e3c42230fed593cbc02667d124c1289771e38be3baf1c4840556",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23"
+    },
+    "987114557977c6c527bcd9500323833d248dce841bd84eda270239811d754342": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-20",
+      "event_key": "sbs-english-off-duty-officer-autopsy-2026-12-20",
+      "summary": "SBS 英文版（12月20日）称她为在旧金山遇害的“韩裔美国教师”，并转述副局长 Luke Martin 的话：当天下午5:52确认死亡，初步尸检显示左肩一处枪伤。搜索摘录称开枪的 CBP 警员当时不在执勤、未执行移民执法。Korea Daily 英文版（12月17日）拼写为“Queen”，称其50岁。这些是媒体转述，开枪者尚未被起诉。",
+      "signature": "cb4fc1a4638228d523611e669f669336846e0162e608d2e97eb6c8479a04a06b",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "b936645f037c36e41ddc3a9f453c9fd042af7d09fb930266f60674c83622d641": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-10",
+      "event_key": "trump-executive-order-crime-compact-2026-12-10",
+      "summary": "半岛电视台称，特朗普于12月10日在 Quantico 签署行政令，要求司法部与各州推进打击暴力犯罪的全国性协议，并以梁杰财遇害案为例。该报道称纽约州长扩大了地铁国民警卫队巡逻。这是政策和政治回应，不是该案的法律进展。",
+      "signature": "dbb7dd1d1fc7d6315e68c466a4df5dad0acd92f6a8198ff7456e4bc97ba3aedb",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "1523f2bf766d59d96a6cec3e490d4f682508207b398e4145b3e9798d76baf308": {
+      "case_id": "lead-ea68a0ec591b8b15",
+      "event_date": "2026-12-07",
+      "event_key": "anchorage-choi-murder-verdict-2026-12-07",
+      "summary": "Korea Daily（12月11日）转述 KTUU：安克雷奇陪审团12月7日裁定被告一级谋杀1项、二级谋杀2项罪名成立，涉及2023年5月29日在 Chelsea Inn 酒店停车场枪杀34岁的 Shannon Choi。报道称两人相识、争吵时开枪；量刑排定2027-04-09，尚未发生。报道只称死者为“推定韩裔”。",
+      "signature": "a6e37577eec1b764ee7740e3c6fc5607a3b39256da20d2ef6eeb04915b5f987e",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "867ec67382f88edb683ae22cab063b043982cd02fed7d041312810a79b9ec90b": {
+      "case_id": "2026-019",
+      "event_date": "2026-12-21",
+      "event_key": "world-journal-incident-date-discrepancy-2026-12-21",
+      "summary": "世界新闻网12月21日编译每日邮报，称85岁韩裔保安“11月8日”在工作时遇袭，同文又写警方离开后嫌犯返回行凶、他12月13日不治、指控已升级为谋杀。登记册记录的报警日为11月28日。这篇文章内部日期有出入，疑为笔误，需人工核对。",
+      "signature": "b2fe5b171b1787500f1a08177f188ff016e4d9dc6d640e9bf1caca2f131ce633",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "afd92b8242633e90a74bbbedd052f672fa5f69e89377a0b39c133c9f6b795970": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-23",
+      "event_key": "get-home-safe-federal-initiative-2026-12-23",
+      "summary": "12月23日，联邦众议员孟昭文（Grace Meng）与纽约市长曼达尼等人在皇后区法拉盛公布联邦层面的“Get Home Safe”地铁安全倡议，称梁杰财之死暴露体系失灵。内容包括青少年暴力预防、地铁安全等。这是政策回应，不是刑事案件的法律进展。",
+      "signature": "d3bcc2f813c31386045fb3561cb6fa7e869c86419c8df37070692f6aa7dad2d2",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "f24b4275c9cf2d624b85801bc20d28ada8cdacddb71b40f77a5a163e590c432d": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-16",
+      "event_key": "fbi-barnacle-feds-looking-into-case-2026-12-16",
+      "summary": "纽约联邦调查局负责人 James Barnacle 在电台访谈中说，联邦政府正在审视该案的各种途径，但不愿说明联邦是否会接手对三名少年的起诉。报道称，州和联邦法院内部人士尚未听说联邦接手。没有联邦指控，这是官员表态，不是法律进展。",
+      "signature": "f0e5b0f60ae2252c7d3aa15820004c726e3dc78a7331b52d3c254ffdacb7f8c5",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "c56b6623220f66f367a0bd36f6d0fa2387e8c60feeb8e72b550abcf3e54b13d5": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "death-certificate-homicide-ruling",
+      "summary": "新浪（转引封面新闻）称，纽约市卫生部门的死亡证明将她的死亡方式认定为“他杀”，直接死因为多处锐器伤。该说法此前未记录，来源仅为搜索摘要，需人工核对原始出处。证明签发日期未知。",
+      "signature": "b464989a75b437393abbe157df8c252f5449e6bef89c8ed0f83fd63c311fec22",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "b7a6040d36100ab6cab52b0054aebcbee5261e38fa02e145809347eddc88f06e": {
+      "case_id": "2026-017",
+      "event_date": "2026-12-18",
+      "event_key": "indictment-arraignment-2026-12-04",
+      "summary": "Yahoo 转载的报道（2026-12-18 发布）和 Sohu（约 12-22）重复了已知案情：12-04 起诉和提审、他曾有按摩店袭击前科。没有新的法律进展。下次出庭 2027-01-15，已安排、尚未发生。以上均为指控，未判决。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "4fce7781afcba7967274f067881fa794f5dfbc0e0bd60397d11314be7b6041a0": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-18",
+      "event_key": "lowell-high-school-vigil-2026-12-18",
+      "summary": "KQED 报道，周五（12月18日，枪击一周后）Lowell 高中同事和学生举行悼念活动，称她耐心、关怀学生。家属向 Mission Local 说，行车记录仪影像只是“更复杂故事的片段”。KQED 重述 Burris 将视事实提起非正常死亡或民权诉讼。这是社区悼念，没有新的法律进展；未见诉讼已提起。",
+      "signature": "6513ad479117d13e1a7becef2440f23d8f56ded09571e18646f53dfed6427c3d",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "69d9ae2a01090c2731761e5ade5b9f025cef2cb04a00ea82982f6bdef8a5d84a": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "husband-interview-family-doxxed-threats-2026-12",
+      "summary": "SFGATE 摘要称，丈夫 Fred Quinn 在周二发布的电视独家专访中说，警方公布行车记录仪影像后，家人的个人信息被公开并收到死亡威胁；他不认同官员正当防卫的说法。家属聘请两名律师调查可能的非正常死亡诉讼。这是家属说法，页面未能打开，仅为摘要；没有新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "a02021eeabc95f8156c48c0eec4f0a9907bbd7c1e9ab45968ef1ebe4e58b1ac1": {
+      "case_id": "2026-019",
+      "event_date": "2026-12-16",
+      "event_key": "lapd-not-investigating-as-hate-crime-2026-12-16",
+      "summary": "《라디오코리아》12月16日援引 LA Local 称，LAPD 表示目前不按仇恨犯罪调查此案；嫌疑人在押，保释金10.5万美元，下次出庭日为2027年1月13日（尚未发生）。这与洛杉矶韩人会的仇恨动机疑虑并存，动机未经官方认定。该报道此前未列入已记录进展。",
+      "signature": "b7f187c39f7698c0f99d6add4fccfda66facb9feb93364246a0447f050d78c90",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "286c331e3891a36740c8697e8278159219fce9cb1311f7e4dc376cbf1c9fada8": {
+      "case_id": "2026-019",
+      "event_date": "2026-12-19",
+      "event_key": "la-consulate-safety-notice-mentions-case-2026-12-19",
+      "summary": "《라디오코리아》12月19日称，LA 总领事馆等驻美机构的安全公告提及此案，提醒韩国公民注意人身安全并说明如何报警（911）。该报道称，公告和当地警方均未将此案认定为仇恨犯罪。这是社区与官方层面的反应，没有新的案件事实。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "514f606b36451f80b07d4b3f5fa05ae7719d8a08e72f01d55d1608a4572be843": {
+      "case_id": "2026-020",
+      "event_date": "2027-01-06",
+      "event_key": "next-arraignment-scheduled-2027-01-06",
+      "summary": "据 SF Chronicle 搜索摘要，被告预计于2027年1月6日提审；Total News 称其下次出庭为2027年1月6日，并仍在医院、由警方看管。该日期为已安排，尚未发生。有聚合站称提审定于12月21日，与此不一致。指控不等于定罪。",
+      "signature": "c7ec9e0950b74a7efc22258d1abe639a53b07efc9484631ebc8b3ba59f6b2f6a",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "ad1330cdbae6f596087708b7429fe5461f7cf61a3235ce07aafe545cc6b90e69": {
+      "case_id": "2026-020",
+      "event_date": "",
+      "event_key": "detention-motion-court-documents-2026-12",
+      "summary": "据 SF Chronicle 搜索摘要，检方的审前羁押动议称，被告写有两页针对 Brown 的不满；Brown 曾向执法部门举报其威胁。文件还含种族主义和恐同辱骂内容。这是检方文件中的指控，未证明种族动机，也未涉及 Wong 个人。指控不等于定罪。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "d10cc8bb37d1cb21355e75c5a8d79fc7029c004b95456051a7c7a5df1dd269dc": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "worldjournal-column-community-aid-2026-12",
+      "summary": "世界日报专栏《紐約客談／社區服務 雪中送炭比錦上添花重要》（约12月22日前后）以余金花案为例，称其丈夫被房东驱逐、儿子在华尔街跪地求助，并呼吁社区提供更及时的实际援助。属评论性重复报道，没有新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    "65dd023263731aebd78658843221c7f4d47efab26d8f0f866d790ac039cef2bc": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-22",
+      "event_key": "sunset-district-community-gathering-2026-12-22",
+      "summary": "ABC7（12月23日发布）报道，周二（12月22日）晚，亲友和社区成员在旧金山 Sunset District 聚会悼念 Quinn。其丈夫感谢社区支持，并称家属正准备提起非正常死亡诉讼。报道称该官员仍未被起诉。未见诉讼已提起，也无逮捕或检方决定；这是社区悼念，没有新的法律进展。",
+      "signature": "4ed9fb249b6ca192a32881218ce89ca32d6855c9fbf23f00b472d222bee44788",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     }
   },
   "last_success": {
@@ -1584,26 +1728,26 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-23",
+    "2026-018": "2026-12-24",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-23",
-    "P-2026-01": "2026-12-23",
+    "2026-C02": "2026-12-24",
+    "P-2026-01": "2026-12-24",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-23",
-    "discovery-community": "2026-12-23",
-    "2026-016": "2026-12-23",
-    "discovery-social": "2026-12-23",
-    "2026-017": "2026-12-23",
+    "discovery-news": "2026-12-24",
+    "discovery-community": "2026-12-24",
+    "2026-016": "2026-12-24",
+    "discovery-social": "2026-12-24",
+    "2026-017": "2026-12-24",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-23",
-    "2026-019": "2026-12-23",
-    "2026-020": "2026-12-23"
+    "lead-4db572dc70902114": "2026-12-24",
+    "2026-019": "2026-12-24",
+    "2026-020": "2026-12-24"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -1737,10 +1881,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "死因和死亡性质仍未公布，不能确认属暴力致死，也不能确认是否家庭内部案件（排除范围）；邻居传闻未获官方证实。族裔仅见于中文媒体报道，需人工复核。",
+      "scope_note": "死因和死亡性质未公布，不能确认属暴力致死，也不能排除家庭内部案件。族裔仅见于世界日报，需人工复核。",
       "seed_urls": [
         "https://www.pdcn.org/CivicAlerts.aspx?AID=15442",
-        "https://www.longislandpress.com/2026/11/30/levittown-victims-identified/"
+        "https://www.worldjournal.com/wj/story/121381/9914832"
       ]
     },
     "lead-5aa17c1799d2282e": {
@@ -1755,6 +1899,19 @@
       "seed_urls": [
         "https://abc7.com/post/84-year-old-man-dementia-dies-he-was-beaten-set-fire-dtla-suspect-charged-murder/18952808/",
         "https://www.cbsnews.com/losangeles/news/downtown-los-angeles-man-set-on-fire-murder-charges/"
+      ]
+    },
+    "lead-ea68a0ec591b8b15": {
+      "id": "lead-ea68a0ec591b8b15",
+      "name": "Shannon Choi（샤논 최）",
+      "place": "Anchorage, AK",
+      "incident": "2023-05-29",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "事件发生在美国且在2021年之后，是持枪杀人，起因为熟人间争吵；没有任何来源明确说明死者族裔，报道只写“한인으로 추정”（推定为韩裔）。族裔未经来源确认，按规则仍为线索，需人工核对 KTUU 等原始报道。",
+      "seed_urls": [
+        "https://www.koreadaily.com/article/20261211133415032"
       ]
     }
   }
