@@ -710,7 +710,7 @@
       "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 260,164 美元，目标 30 万美元；此前记录为 248,910 美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -1710,6 +1710,123 @@
       "signature": "4ed9fb249b6ca192a32881218ce89ca32d6855c9fbf23f00b472d222bee44788",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24"
+    },
+    "b55f96e1fe39be76edc6520f07c0978b46ba6eda4634c9b3c7a7605b1ddeb635": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-21",
+      "event_key": "sfpd-bodycam-release-2026-12-21",
+      "summary": "世界新闻网（12月23日）称，旧金山警方12月21日公布执法记录仪画面，涉及 Haight-Ashbury 公寓的双人死亡案。画面显示嫌疑人挟持人质，随后被警员开枪制伏。该报道称，71岁华裔屋主 Eugene Wong 在袭击后次日不治，另一名受害者 Suzanne Brown 当场死亡。检方已提出多项指控，这些均为指控，不是定罪。",
+      "signature": "7f1f1adebfb7b80599b6566393810c7a26e961bc97e50cbec25f3627764e44cf",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "db68f8a81940988cf6dd40d70fbf2b54397d7c6fe83bb1616bef45128865564e": {
+      "case_id": "2026-011",
+      "event_date": "2026-07-29",
+      "event_key": "chino-hills-kidnap-shooting-2026-07-29",
+      "summary": "NBC Los Angeles（8月3日）称，60岁的 Shukur Aikebaer 于7月29日在 Chino Hills 家中被绑架，并在随后追捕结束时被枪杀于车尾箱内。涉案的一名兄弟被副警长击毙，另一名兄弟已被圣贝纳迪诺县检方起诉。该报道没有说明受害人的族裔。腾讯转载的中国侨网只称“华人男子”，也没有明确族裔。",
+      "signature": "85a6203a32cd2e0a52254d471095d4f0d2cb144914900b6a3fd74e5485d9719f",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "1d856ae39a370ef4ca54673f81d82a6ee3cb71a61da7c03f23b903acde5b9235": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-14",
+      "event_key": "sfusd-confirms-korean-korea-daily-2026-12-14",
+      "summary": "Korea Daily 英文版（12月14日）称，旧金山联合学区向该报确认她是韩裔，在 Lowell 高中担任特教助理约10年。这是目前第一个有具体信息来源的族裔说法，此前仅有“亚裔”和“韩裔”的泛称。开枪者是休班的 CBP 官员，尚未被起诉。",
+      "signature": "25e7c834ff093a9c6487eb75d35abd2faab204e60faa1a975baa290d5ffd4c1f",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "0908e1a0d37ee7948b99c2ab1b4607cd5e8563b7df136b273acb3104db69f072": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-12",
+      "event_key": "nationwide-rallies-2026-12-12",
+      "summary": "NPR（12月12日）称，12月12日周六，全国100多个城市举行集会纪念梁杰财，由 United Chinese Americans 协调。报道称警方说目前没有证据显示这是仇恨犯罪。这是社区悼念活动，不是法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "3d666987026c98a257944a4c5d95a45c8260d15a4f4a228e51c41b9b87abe233": {
+      "case_id": "lead-befb0aa312d96daa",
+      "event_date": "2026-12-16",
+      "event_key": "long-beach-hit-and-run-murder-charge-2026-12-16",
+      "summary": "Korea Daily（12月21日发布）转述 Long Beach Post：72岁的韩裔女性于9月5日在 Long Beach 过马路时被车撞死后逃逸。LA县检方12月16日把指控升级为谋杀，此前为重罪过失杀人和肇事逃逸。被告此前保释，未出庭，法院提高保释金并发出拘捕令。这些是指控，不是定罪。",
+      "signature": "851bb44c806937f215452c936fd88ae36e7641c967c2f5a726edd6176c54d422",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "279731467727805bb05f07e78f623f0bc4841fcca8afffaf5bcb294b922bee8d": {
+      "case_id": "lead-4ccbd613c9631e44",
+      "event_date": "2026-12-12",
+      "event_key": "mclean-father-stabbed-by-son-excluded-family-2026-12-12",
+      "summary": "Korea Daily（12月17日发布）称，45岁的 Michael Sang 于12月12日在 McLean 住宅被刺伤，送医后死亡。警方称他与儿子争吵时被刺。他的16岁儿子被控二级谋杀，在押。验尸官称死亡方式为他杀。下次聆讯排定2027年1月4日，尚未发生。这是指控，不是定罪。",
+      "signature": "914bee66e675dd069ccb82b59aa5f9c579d192f9e5ee0ff58bb015fcb13585ba",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "63990ddd25c469295e71dbc6c047276c5c920820e9971618103eb96bd940c1af": {
+      "case_id": "lead-6ee570cb8fd1d4ae",
+      "event_date": "2026-11-24",
+      "event_key": "glen-ellyn-ex-boyfriend-shooting-excluded-ipv-2026-11-20",
+      "summary": "Korea Daily（11月24日）称，22岁的韩裔女性 Kaitlyn Kim Lee 于11月20日在 Glen Ellyn 住宅内被枪杀。警方称嫌疑人是她的前男友，在被追捕时死亡，推测为自杀。报道称她8月曾获得限制令，11月10日被撤回。",
+      "signature": "07a19c6162ce5025a9334820b760cc6b60414fde91e9fa38656f0a6d073761b0",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "14435fda7587337bd4d1f9add8eb6d9e4b127c76b5e7ec65734f10c78f8f2699": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-22",
+      "event_key": "husband-interview-family-doxxed-threats-2026-12",
+      "summary": "Korea Daily（12月23日）转述 KRON4：丈夫 Fred Quinn 在12月22日的首次电视访谈中说，家人在行车记录仪影像公布后被公开个人信息并收到大量死亡威胁。家属对正当防卫说法提出质疑，称开枪的官员仍未被逮捕或公开身份。这与已记录的该事件重复，无新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "2a963d94f68f833498d949c312aa060c81381d9b2846d60837a0969e56d7f193": {
+      "case_id": "2026-016",
+      "event_date": "",
+      "event_key": "aaany-facebook-honoring-post-2026-12-07",
+      "summary": "Arab American Association of New York 的 Facebook 页面（搜索摘要，12月7日）称，该组织与社区成员、倡导者和民选官员一起悼念梁杰财，并谴责夺去他生命的暴力。这是社区悼念的社交帖线索，没有新的法律进展，也未说明具体活动形式。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "7f77114f58f68d50703408d393134c1d3a93572d729be7b5aaeb7bcccf15bd68": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-24",
+      "event_key": "family-civil-counsel-hugh-mo-2026-12-24",
+      "summary": "世界新闻网报道，家属12月24日发表声明，称正筹设以梁杰财命名的非营利基金会，并委托律师莫虎（Hugh H. Mo）牵头新的法律团队，评估民事追责及包括联邦层面在内的其他法律途径。其他转述称，家属将回广东恩平老家，并在圣诞夜信中说要推动司法改革。这是家属声明，尚无已提起的民事诉讼或联邦指控的报道。",
+      "signature": "ff051fb9dd1622913a647ebcfdd8a8bd5c78b977c551ae5c385c7633bad99210",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "e5847ddcdf895585f53e7f9ceda940cdd3ebb8a85a4efe4460627c084c7474fe": {
+      "case_id": "2026-017",
+      "event_date": "2026-12-13",
+      "event_key": "asiancivic-memorial-page-joint-remembrances-2026-12-13",
+      "summary": "asiancivic.org 纪念页（Archipelago of Memory）收录了她的档案，列出官方记录、Red Canary Song 悼念和世界新闻网等来源。页面称 2026-12-13 在西雅图和柏林有“联合悼念”。这些活动是否针对她，尚未核实。这是社区汇编，不是法律进展，也不是新事实。",
+      "signature": "e7d4f5a758e45d98c1b83a557d35c36ef268477ba70090be0caf373f193dd5d1",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "3cb550d02fde08e01e33cff1ffa0bc93dab8f16903005d8f6c5b5bb6c99a3678": {
+      "case_id": "2026-019",
+      "event_date": "",
+      "event_key": "family-statement-via-attorney-seeks-maximum-penalty",
+      "summary": "MBC 报道称，民氏家属通过律师发表声明，称他是有孙辈的祖父，希望嫌疑人被判法定最高刑。同类内容也见于 IBTimes UK，称律师 Kenneth K. Yoo 表示家属希望公众发声反对针对亚裔老人的暴力。这是家属表态，不是新的法律进展；嫌疑人仅受指控，未定罪。",
+      "signature": "d3c9f5c59d833e841fbf7732c184eded5d652ea9d0e84cd7df2ef8fc0cdbf995",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
+    "b228b912c495afbe9d93aec5f007d6e5befa3f90ee495889fa90f6366b474701": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-18",
+      "event_key": "suspect-prior-threat-convictions-court-records-2026-12-18",
+      "summary": "ABC7 报道（12月18日），据法庭和FBI记录，被控嫌疑人此前有死亡威胁前科：2004年、2019年均有重罪定罪，2019年案件涉及对一名前国会议员办公室职员的威胁；FBI称其在狱中还寄出过威胁信。这是嫌疑人背景，不是本案判决；本案指控尚未定罪。该报道未涉及 Wong 的族裔。",
+      "signature": "4bcf02e037a1ec71fb7826962f2d1567ee2785d01312fada991f30baa6a8f56c",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
     }
   },
   "last_success": {
@@ -1728,26 +1845,26 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-24",
+    "2026-018": "2026-12-25",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-24",
-    "P-2026-01": "2026-12-24",
+    "2026-C02": "2026-12-25",
+    "P-2026-01": "2026-12-25",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-24",
-    "discovery-community": "2026-12-24",
-    "2026-016": "2026-12-24",
-    "discovery-social": "2026-12-24",
-    "2026-017": "2026-12-24",
+    "discovery-news": "2026-12-25",
+    "discovery-community": "2026-12-25",
+    "2026-016": "2026-12-25",
+    "discovery-social": "2026-12-25",
+    "2026-017": "2026-12-25",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-24",
-    "2026-019": "2026-12-24",
-    "2026-020": "2026-12-24"
+    "lead-4db572dc70902114": "2026-12-25",
+    "2026-019": "2026-12-25",
+    "2026-020": "2026-12-25"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -1912,6 +2029,19 @@
       "scope_note": "事件发生在美国且在2021年之后，是持枪杀人，起因为熟人间争吵；没有任何来源明确说明死者族裔，报道只写“한인으로 추정”（推定为韩裔）。族裔未经来源确认，按规则仍为线索，需人工核对 KTUU 等原始报道。",
       "seed_urls": [
         "https://www.koreadaily.com/article/20261211133415032"
+      ]
+    },
+    "lead-befb0aa312d96daa": {
+      "id": "lead-befb0aa312d96daa",
+      "name": "송 테이트（정성옥，Song Tate）",
+      "place": "Long Beach, CA",
+      "incident": "2026-09-05",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "事发日期在范围内，来源称死者为“한인”（韩裔），但未说明依据。这是车辆撞人逃逸案，检方已按谋杀起诉。需人工判断是否属于“暴力致死”。",
+      "seed_urls": [
+        "https://www.koreadaily.com/article/20261220205528060"
       ]
     }
   }
