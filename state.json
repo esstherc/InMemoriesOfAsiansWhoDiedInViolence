@@ -1562,10 +1562,10 @@
       "case_id": "P-2026-01",
       "event_date": "",
       "event_key": "repeat-coverage-judge-release-husband-2026-12-22",
-      "summary": "没有新的法律进展。2026-12-22 前后的重复报道（IBTimes UK、Splitangle、Memesita、搜狐、Beloud）转述 ABC7 对其丈夫的采访、被告在案发前一天获释引发的对法官的批评，以及被告已作无罪答辩、无保释羁押。以上均为已记录事实的重复报道。指控不是定罪。下次出庭 2027-01-13 仍为已排定、尚未发生。",
-      "signature": "11f7f2ee2a10e3c42230fed593cbc02667d124c1289771e38be3baf1c4840556",
+      "summary": "amNY 和 UNE 新闻速递等转述 ABC7 对其丈夫的采访：他说妻子遇害后无处可去，在麦当劳和地铁过夜，其律师称约三周后才获得受害者服务。这些内容与已记录的 12 月 22 日更新重复，没有新的法律进展。2027-01-13 的下次庭审仍是已排定、尚未发生。检方指控不等于定罪。",
+      "signature": "75d0f85425e8731c7cfff74dc0e753ab004c5be16ae84cc3ce2437f3816e7b99",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-26"
     },
     "987114557977c6c527bcd9500323833d248dce841bd84eda270239811d754342": {
       "case_id": "2026-018",
@@ -1706,10 +1706,10 @@
       "case_id": "2026-018",
       "event_date": "2026-12-22",
       "event_key": "sunset-district-community-gathering-2026-12-22",
-      "summary": "ABC7（12月23日发布）报道，周二（12月22日）晚，亲友和社区成员在旧金山 Sunset District 聚会悼念 Quinn。其丈夫感谢社区支持，并称家属正准备提起非正常死亡诉讼。报道称该官员仍未被起诉。未见诉讼已提起，也无逮捕或检方决定；这是社区悼念，没有新的法律进展。",
-      "signature": "4ed9fb249b6ca192a32881218ce89ca32d6855c9fbf23f00b472d222bee44788",
+      "summary": "ABC7 摘要重述12月22日（周二）晚 Sunset District 的社区悼念，丈夫感谢社区支持，家属正准备提起非正常死亡诉讼。页面写明该官员未被起诉。这与已登记事件重复，没有新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     "b55f96e1fe39be76edc6520f07c0978b46ba6eda4634c9b3c7a7605b1ddeb635": {
       "case_id": "2026-020",
@@ -1796,10 +1796,10 @@
       "case_id": "2026-016",
       "event_date": "2026-12-24",
       "event_key": "family-civil-counsel-hugh-mo-2026-12-24",
-      "summary": "世界新闻网报道，家属12月24日发表声明，称正筹设以梁杰财命名的非营利基金会，并委托律师莫虎（Hugh H. Mo）牵头新的法律团队，评估民事追责及包括联邦层面在内的其他法律途径。其他转述称，家属将回广东恩平老家，并在圣诞夜信中说要推动司法改革。这是家属声明，尚无已提起的民事诉讼或联邦指控的报道。",
-      "signature": "ff051fb9dd1622913a647ebcfdd8a8bd5c78b977c551ae5c385c7633bad99210",
+      "summary": "世界新闻网、点点新闻和 News Minimalist 等再次报道家属12月24日的声明：筹设以梁杰财命名的基金会，委托 Hugh Mo 团队评估民事追责及联邦层面等法律途径，并称“We Are Jacky”将提供援助。这与登记的同名事件重复。News Minimalist 称，家属还聘请了两名 Charles Russell Speechlys 律师设立基金会，并称两家律所均免费服务，来源是聚合站，仅作线索。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "e5847ddcdf895585f53e7f9ceda940cdd3ebb8a85a4efe4460627c084c7474fe": {
       "case_id": "2026-017",
@@ -1827,6 +1827,123 @@
       "signature": "4bcf02e037a1ec71fb7826962f2d1567ee2785d01312fada991f30baa6a8f56c",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25"
+    },
+    "e9b36ef3b09d9e8c49465feef8a20f1d6fcbb5bfaff2a1d63d6b025621dfbb21": {
+      "case_id": "2026-019",
+      "event_date": "",
+      "event_key": "me-vs-police-death-date-discrepancy-2026-12",
+      "summary": "ATV News 的中文报道称，洛杉矶韩国城85岁韩裔保安被击倒后昏迷约两周去世。报道称法医办公室登记死亡日期为12月12日，警方称为12月13日。这是此前未记录的死亡日期出入，需人工核对。报道称27岁嫌犯被控谋杀，这只是指控。LAPD 称目前未按仇恨犯罪调查。",
+      "signature": "f64057fa0c469bb22d49ccf97b100160406efbca0cdc1b2903ad19640e08c9f3",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "9ad421792d9f6269d6df45aedd6725bfeb47d9d332c64ad79f08fedf7281f35f": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-14",
+      "event_key": "teen-17-ruled-tried-as-adult-2026-12-14",
+      "summary": "AsAmNews（12月14日）称，法官裁定17岁被告将作为成年人受审。该报道称其不认罪、在押且不得保释。检方称15岁少女是攻击的教唆者，但当局认为她未参与致死行为。这些均为指控或法庭程序，不是定罪；登记册此前事件键中未见此项，需核对是否已有记录。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "fde520285c0a8df9e3d99418ef1288b3a5b665cb2e40a9107084679835e0162a": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-22",
+      "event_key": "taaf-25-million-safety-fund-2026-12-22",
+      "summary": "AsAmNews（12月22日）称，The Asian American Foundation 宣布首批投入2500万美元，用于纽约市亚裔安全，包括快速响应网络和安全大使。报道把梁杰财、Jin Yu、Shao Ling Huang 的遇害并列为背景，还提到 Qin Angel Liang 在美甲店遭袭。这是社区和政策层面的回应，不是法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "30c7641eb92d371aba6c4da9c968780778a12949e287ea3ad6fb7bc045635f8e": {
+      "case_id": "2026-016",
+      "event_date": "",
+      "event_key": "ap-safety-fears-murder-rate-2026-12-25",
+      "summary": "AsAmNews 转载美联社（12月25日）称，纽约今年凶杀总数有望创二战以来最低，但梁杰财在地铁被殴打致死，仍令亚裔居民担忧安全。报道重复了已知案情：他42岁，遭三名青少年围攻。这是转载和背景报道，没有新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "456bdd40f2044044b55b7fd80a75ce053ac3d2c8b9af35dfc46cfaeaf321a96d": {
+      "case_id": "lead-5f0cfc5bee84859f",
+      "event_date": "",
+      "event_key": "nail-salon-attack-lead-2026-12",
+      "summary": "AsAmNews（12月22日）称，在 TAAF 基金公布之际，Qin Angel Liang 在她的美甲店遭袭。摘要没有说明袭击日期、地点、伤情、是否死亡或族裔。目前只是线索，暂按伤害事件停放，需查找原始报道。",
+      "signature": "0eb80d6b321d8dd7b836c680144ce4e341981bd0dad34c7dd846448c2f1556e4",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "2e4576e515c72cd7c4a3f940c56d27784bbbf03d170d28b9458abe3910073341": {
+      "case_id": "2026-016",
+      "event_date": "",
+      "event_key": "family-candlelight-vigil-44th-st-fort-hamilton-2026-12",
+      "summary": "Threads 帖文（搜索摘要）称，家属在布鲁克林44街与 Fort Hamilton Parkway 路口、靠近他遇袭的地铁站举行烛光悼念会，当天下午4点开始。帖文还称他42岁、2022年从中国来美、是厨师，11月25日在D线列车上遇袭，12月4日去世。帖文日期和活动日期都不明，需追到新闻原文核实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "cb93423449311d7b94744d106bc5016bcdad8a22d4f4d72e67cbeba5a70a9cf9": {
+      "case_id": "2026-020",
+      "event_date": "",
+      "event_key": "youtube-family-remembrance-2026-12",
+      "summary": "YouTube 视频（搜索摘要，约10天前）称，Haight-Ashbury 住宅里的查经聚会变成悲剧，Eugene Wong 和 Sue Brown 死亡，并有女儿追忆父亲的报道。另一视频称 Brown 在 Wong 家中被多次刺伤，是长期志愿者、退休的新西兰教师。这是家属和朋友追忆，没有新的法律进展，也未说明 Wong 的族裔。",
+      "signature": "851bb44c806937f215452c936fd88ae36e7641c967c2f5a726edd6176c54d422",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "c9d707c2fce05999a88dbab0c257a03a1146f19c16802faec3ac66a575a96742": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-25",
+      "event_key": "family-travel-to-china-enping-2026-12-25",
+      "summary": "Daily News（经 Seattle Times 转载）称，家属律师 Hugh Mo 说，表亲吴继明等家属原定周五（12月25日）晚从 JFK 机场飞往中国，赴广东恩平老家，当面向75岁的梁母告知死讯，并将其牌位安放在祖先牌位旁。航班是否已成行，摘要未写明。这是家属行程，不是法律进展。",
+      "signature": "ad49adb1b2e5b4aa148a111bcee49a882960a4992423e89bf7176ab23676b191",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "d57c5af2a129b79292d726971b470b26ffc57c57d545781a4bb1099e3050080d": {
+      "case_id": "2026-017",
+      "event_date": "2026-12-12",
+      "event_key": "a4-artmaking-vigil-event-names-victim-2026-12-12",
+      "summary": "亚洲艺术联盟（A4）的活动页面称，社区因 Jacky Jie Cai Liang、Jin Yu 和 Shao Ling Huang 的遇害而悲痛。页面列出 2026-12-12 的创作聚会，并安排参加当天下午的 Jacky 烛光悼念会。该悼念会由 Jacky 家属组织，并非专为她举行。这是社区回应，不是法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "51efe4dd026154983e772b8d9f95f8099c78f34a349175d92c7d42e9492dac05": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-14",
+      "event_key": "san-mateo-vigil-2026-12-14",
+      "summary": "Focal News（12月15日发布）称，周一晚（据发布日期推算为12月14日）约50人在圣马特奥 Central Park 点烛悼念 Quinn，并要求透明调查。这是此前未登记的社区悼念，不是法律进展。仍未见逮捕或起诉。",
+      "signature": "e85aae741946b1b4d884d0a66a91823b0dfceae98800923ccca2ba42908d2d92",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "30321b98d46faace6be9e63378b35bb3f2630697b128ddd39876e18856ad9a5e": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "husband-interview-trigger-words-2026-12",
+      "summary": "Yahoo 转载的纽约邮报报道称，丈夫 Fred Quinn 讲述了某些侮辱性言语会触发妻子的深层创伤。该报道重申家属正准备提起非正常死亡诉讼，检察官称案件尚未提交。这是家属说法的转述，没有新的法律进展；未见起诉已提起，也无逮捕。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "93c17183b115901653801b921008ceea6f760b99a82e99a338d622359289b6c9": {
+      "case_id": "2026-019",
+      "event_date": "2026-12-18",
+      "event_key": "korea-mofa-safety-response-mentions-case-2026-12-18",
+      "summary": "NEWS M 12月19日报道，韩国外交部12月18日召开会议，指示驻美使领馆加强安全警示并加强与当地执法部门的合作。报道把 Koreatown 保安之死列为背景案例。这是韩国政府层面的反应，不是案件的新事实或法律进展。与已记录的12月19日领事馆公告相关，但不是同一条。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    "436cab99fc8971675c8c655cfa87d6bec7af9da5b93e925bc376e0ac88f20a5f": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-17",
+      "event_key": "defense-mental-health-evaluation-request-2026-12-17",
+      "summary": "据 NBC Bay Area（Bay City News），被告的公设辩护律师12月17日（周四）在庭上表示，打算申请法院下令对其进行精神健康评估，并称其为有长期精神病史的海军退伍军人。ABC7 也引述该律师的说法。这是辩方表态，尚未见法院裁定。指控不等于定罪。",
+      "signature": "0f7c985170cd195c13151aefdde6e5e0a40ce2369028737b75808e0c452f2aa8",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     }
   },
   "last_success": {
@@ -1845,26 +1962,26 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-25",
+    "2026-018": "2026-12-26",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-25",
-    "P-2026-01": "2026-12-25",
+    "2026-C02": "2026-12-26",
+    "P-2026-01": "2026-12-26",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-25",
-    "discovery-community": "2026-12-25",
-    "2026-016": "2026-12-25",
-    "discovery-social": "2026-12-25",
-    "2026-017": "2026-12-25",
+    "discovery-news": "2026-12-26",
+    "discovery-community": "2026-12-26",
+    "2026-016": "2026-12-26",
+    "discovery-social": "2026-12-26",
+    "2026-017": "2026-12-26",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-25",
-    "2026-019": "2026-12-25",
-    "2026-020": "2026-12-25"
+    "lead-4db572dc70902114": "2026-12-26",
+    "2026-019": "2026-12-26",
+    "2026-020": "2026-12-26"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -2042,6 +2159,19 @@
       "scope_note": "事发日期在范围内，来源称死者为“한인”（韩裔），但未说明依据。这是车辆撞人逃逸案，检方已按谋杀起诉。需人工判断是否属于“暴力致死”。",
       "seed_urls": [
         "https://www.koreadaily.com/article/20261220205528060"
+      ]
+    },
+    "lead-5f0cfc5bee84859f": {
+      "id": "lead-5f0cfc5bee84859f",
+      "name": "Qin Angel Liang",
+      "place": "New York, NY（具体行政区未说明）",
+      "incident": "",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "摘要只提到遭袭，没有说明是否死亡，也没有说明族裔。若后续确认死亡且属暴力致死，再重新评估。",
+      "seed_urls": [
+        "https://asamnews.com/2026/12/22/taaf-25-million-asian-american-safety-fund-nyc/"
       ]
     }
   }
