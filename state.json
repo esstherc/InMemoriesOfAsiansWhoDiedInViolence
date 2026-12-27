@@ -581,10 +581,10 @@
       "case_id": "2026-017",
       "event_date": "2026-12-04",
       "event_key": "indictment-arraignment-2026-12-04",
-      "summary": "未发现新的法律进展。新报道（Fox News 评论、Substack 评论、GSM 等聚合站）仅重复已知事实：2026-12-04 的起诉和提审，下次出庭 2027-01-15。Queens DA 新闻稿的摘要没有写明她的族裔；称她是华人的来源有 The Standard、World Journal（華女）、Fox News 评论文章。GSM 称善款超过 38 万美元，属于聚合站和筹款信息，不能单独证实案件。",
-      "signature": "439b949550f598ab0860108c2a12c59623152de17d0e5c0a0d6a9841ee2f23f7",
+      "summary": "本次检索到的新旧报道（Queens DA、QNS、World Journal、新浪等）重复已知事实：2026-12-04 大陪审团起诉并提审，被告被无保释羁押，下次出庭 2027-01-15（已安排、尚未发生）。以上均为指控，未判决。未发现新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-27"
     },
     "67eb6e670ff3cf0ee3b0d52388c42c9bae05c0ee339e76382c3325e1c3d1c7fd": {
       "case_id": "lead-e8cbeb3b8a361208",
@@ -1944,6 +1944,96 @@
       "signature": "0f7c985170cd195c13151aefdde6e5e0a40ce2369028737b75808e0c452f2aa8",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26"
+    },
+    "d84f222372ad2baaeaac5f00467828f96573d7d70451ee90d2744b289a395c3e": {
+      "case_id": "lead-2cb89326a673b724",
+      "event_date": "2026-12-24",
+      "event_key": "queens-plaza-woman-punched-injury-lead-2026-12-24",
+      "summary": "世界新闻网（搜索摘要）称，12月24日下午，一名华裔女子下班后在皇后区长岛市皇后广场地铁站出口附近被人从背后击打，左眼一度失明，已就医。摘要未提姓名，也未提及死亡。仅作伤害事件停放，若日后死亡再升级。",
+      "signature": "d3ef47c1353b13d19e1371baef5503171794415ad4ca335f4d7fb5758a9604ba",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "9f9ecaf2c2c0064462f0186cf48dd3c123ffe25c83d01a43bad5a1ba653b48ca": {
+      "case_id": "2026-019",
+      "event_date": "2026-11-28",
+      "event_key": "youtube-police-100-minute-response-earlier-call-2026-11",
+      "summary": "两个 YouTube 视频（搜索摘要，约6至8天前）称，洛杉矶韩国城85岁保安“Hong Min”在遭殴打死亡前，曾于2026-11-28打电话报警。视频称警方向 Korea Daily 表示，警员在100分钟后才到。这是此前登记中没有的警方响应延迟说法，来源是 YouTube 摘要，需要追到 Korea Daily 原文核实。",
+      "signature": "b5a1858141736f548a50b98661ed16b2dc56b7ff79d6dd6e1d0f505f441474b7",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "8956cb64dd636257565c68855b6676b2a8aa764f0485329153e89fa34be9c200": {
+      "case_id": "lead-5f0cfc5bee84859f",
+      "event_date": "2026-12-05",
+      "event_key": "survived-assault-hate-crime-classified-2026-12",
+      "summary": "多家主流媒体称 Qin \"Angel\" Liang（43岁）于2026-12-05在其下东城美甲店遭殴打，送医时情况稳定，之后带伤复工，并未死亡。其律师称她是来自福州的中国移民。NYPD 与市长称此案属仇恨犯罪。此为非致命伤害，按伤害事件停放，目前不属于死亡案件。",
+      "signature": "33c2ee3267fa2b2f3abc84edfff14b9fd84b1444116c4f34bc80ddd67f63c760",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "508f0307128f9ae99f0fb8baf825c0f2f247c32f6b7d1e489a6a585effd8ec4b": {
+      "case_id": "lead-5f0cfc5bee84859f",
+      "event_date": "2026-12-22",
+      "event_key": "da-confirms-indictment-seeks-hate-crime-charge-2026-12-22",
+      "summary": "星岛日报（2026-12-23）称，曼哈顿地检办公室12月22日回应查询，证实嫌疑人已被起诉，并重申仍寻求提出仇恨犯罪指控，否认检方停止寻求该指控的传闻。检方未透露更多细节。指控尚未经审判证明。",
+      "signature": "60e039383b6646e6ed0a6e4f74728277ac980d16724db732421254e3a9ce7e1f",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "2f9c4739110da6bc20c8e5ebcbb16ca5a3fac62248765664e70be6641239a0fc": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-27",
+      "event_key": "family-arrives-guangzhou-2026-12-27",
+      "summary": "家属一行七人于12月25日晚乘中国南方航空班机自 JFK 机场出发，据澎湃新闻/《新民周刊》，北京时间12月27日凌晨3:50抵达广州白云机场。家属律师莫虎（Hugh Mo）称，表弟吴继明将与家人前往广东恩平，送回牌位并告知75岁梁母死讯。此前登记的只是计划中的行程，这是后续的家属和纪念类进展。恩平之行尚未见报道，也不是法律进展。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "cd77c018f7548e27beadf89993cc57cc1a2260194fb93f0aa477a7089469c2c3": {
+      "case_id": "2026-017",
+      "event_date": "2026-11-09",
+      "event_key": "doccs-parole-status-timeline-deadlyrevolvingdoor",
+      "summary": "一个倡导网站的纪念页，称其依据纽约州惩教与社区监督部门（DOCCS）的假释人员查询记录，列出被告的假释时间线：2026-09-11 起社区监管，2026-11-09 状态为“在押—违反假释”。页面承认无法核实 2024-10 出狱与 2026-09 之间的羁押经过。这是第二手整理的指控背景，不是新的刑事程序进展，需人工核对 DOCCS 原始记录。",
+      "signature": "1ed908fc0630e8e1081b5c33608637d33d503fd3c4778106c8545f0d94a52f5a",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "e1a78dd90d567af3954de40e1c358af8a461fc49aa0cc9b1cee7d0e9f4081461": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-24",
+      "event_key": "mission-local-obituary-2026-12-24",
+      "summary": "Mission Local 于12月24日发布讣告式报道，标题称亲友在行车记录仪影像之外怀念她，描述她为风趣、关怀他人的 Lowell 高中教育工作者和日落区本地人。页面正文未能读取，仅见元数据。属社区悼念，无新的法律进展；搜索结果仍显示开枪官员未被逮捕或起诉。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "5f0881a3502503a69f1ba7171f9018ebe396a94981e756f173f8b94cb8a55caa": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "policy-wire-civil-suit-claim-unverified",
+      "summary": "Policy Wire 的摘要称家属“已提起”民事诉讼，但同一文章正文称律师团队仅“计划”提起民权诉讼。ABC7（12月22日前后）、Yahoo/纽约邮报和 Bay Area Brief（12月26日）仍称家属正准备提起诉讼，官员未被起诉。未见诉讼已提起的可靠来源；以家属“准备中”为准。",
+      "signature": "88b54f8acfe19195fbf9072644ebfcbb52bac9e1ac7dfd3da6e6c537f9619641",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "1c084fbf41bc7dd750bdbe356859e9799f45136a190f6dd33975cc6768a60e52": {
+      "case_id": "2026-C02",
+      "event_date": "2026-12-24",
+      "event_key": "christmas-eve-family-police-visit",
+      "summary": "ABC10 报道（经 Yahoo，12月25日发布）：Jennily 的家人在失去她后度过第一个圣诞节，设法让她“留在”庆祝中。斯托克顿警方12月24日上门探望，送去礼物和给她哥哥们的自行车。报道重申 Troy Latin 和 Aaron Wilbon 被起诉；其兄表示家人前路仍长。这是家属与社区层面的新动态，不是新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
+    },
+    "8ae98c8ac50591d47fc07877ea510b0c1de379b304847814ef86b84f9ad8b2ca": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "st-petersburg-fl-christmas-eve-vigil-mention-2026-12",
+      "summary": "WMNF 的报道（经 NewsBreak 转载）称，佛罗里达州圣彼得堡的亚裔社区在平安夜举行烛光悼念，组织者提到 62 岁的 Jin Yu 遇害令他格外难过。这是社区纪念层面的提及，没有新的法律进展。报道里的聚会日期只写“平安夜”，故不填日期。2027-01-13 的下次庭审仍是已排定、尚未发生。检方指控不等于定罪。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     }
   },
   "last_success": {
@@ -1962,26 +2052,27 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-26",
+    "2026-018": "2026-12-27",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-26",
-    "P-2026-01": "2026-12-26",
+    "2026-C02": "2026-12-27",
+    "P-2026-01": "2026-12-27",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-26",
-    "discovery-community": "2026-12-26",
-    "2026-016": "2026-12-26",
-    "discovery-social": "2026-12-26",
-    "2026-017": "2026-12-26",
+    "discovery-news": "2026-12-27",
+    "discovery-community": "2026-12-27",
+    "2026-016": "2026-12-27",
+    "discovery-social": "2026-12-27",
+    "2026-017": "2026-12-27",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-26",
-    "2026-019": "2026-12-26",
-    "2026-020": "2026-12-26"
+    "lead-4db572dc70902114": "2026-12-27",
+    "2026-019": "2026-12-27",
+    "2026-020": "2026-12-27",
+    "lead-5f0cfc5bee84859f": "2026-12-27"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -2164,14 +2255,27 @@
     "lead-5f0cfc5bee84859f": {
       "id": "lead-5f0cfc5bee84859f",
       "name": "Qin Angel Liang",
-      "place": "New York, NY（具体行政区未说明）",
-      "incident": "",
+      "place": "纽约曼哈顿下东城",
+      "incident": "2026-12-05",
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "摘要只提到遭袭，没有说明是否死亡，也没有说明族裔。若后续确认死亡且属暴力致死，再重新评估。",
+      "scope_note": "受害人存活，此为伤害案件的法律进展，不属于死亡案件。",
       "seed_urls": [
-        "https://asamnews.com/2026/12/22/taaf-25-million-asian-american-safety-fund-nyc/"
+        "https://www.singtaousa.com/2026/12/23/news/usa/nail-salon-attack-hate-crime/"
+      ]
+    },
+    "lead-2cb89326a673b724": {
+      "id": "lead-2cb89326a673b724",
+      "name": "未具名华裔女子（Queens Plaza 地铁站附近遇袭）",
+      "place": "Long Island City, Queens, NY",
+      "incident": "2026-12-24",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "受伤、未见死亡；摘要称受害者为华裔，需读原文确认族裔表述。",
+      "seed_urls": [
+        "https://worldjournal.com/wj/story/121382/9964569"
       ]
     }
   }
