@@ -599,10 +599,10 @@
       "case_id": "P-2026-01",
       "event_date": "2026-12-09",
       "event_key": "grand-jury-indictment-first-degree-murder-2026-12-09",
-      "summary": "曼哈顿地检12月9日宣布，大陪审团起诉被告，新增一级谋杀罪，另有二级谋杀、未遂谋杀、一级入室盗窃等指控。CBS New York 报道被告当天作无罪答辩，继续羁押，下次出庭为1月13日（报道未写年份，已安排、尚未发生）。以上为指控，不是定罪。",
-      "signature": "a21194d3f1cabfdff78722dcce7007ae2b1fbab1721812075e520e62e512211e",
+      "summary": "Gothamist（2026-12-09）称，曼哈顿地检办公室表示，大陪审团已就2026-11-20 的致死袭击起诉被告，罪名升级为一级谋杀及其他多项指控。报道称被告无保释羁押。以上均为指控，未经审判证明。登记册是否已有此条需人工核对。",
+      "signature": "7b9124dbc48d9d3ed519471c75170594dcbb5922beff2da5106090d60fa596bf",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-28"
     },
     "7be06806b20e9f4f4f704f6276dfee7416cb786bc09efcfec11aea15695a99ca": {
       "case_id": "2026-017",
@@ -710,7 +710,7 @@
       "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 260,164 美元，目标 30 万美元；此前记录为 248,910 美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-28"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -1472,10 +1472,10 @@
       "case_id": "2026-020",
       "event_date": "2026-12-28",
       "event_key": "church-memorial-service-scheduled-2026-12-28",
-      "summary": "People/Yahoo 的搜索摘要称，Vietnamese Alliance Church San Francisco 计划于12月28日为 Brown 和 Wong 举行追思会。该会尚未举行，应记为已安排。该日期未经原页面正文核实，也未找到教会自己的公告。",
-      "signature": "44a1df4f40afce59eed8e5f6328718b94bc99b67cac762a809e5ee76acd0a2d8",
+      "summary": "Everloved 纪念页的搜索摘要列出 Eugene Wong 的追思活动：2026-12-28（周一）下午2点，地点为旧金山 Vermont St 1332 号，并有视频直播。这与此前媒体所称教会12月28日追思会的安排一致，并补充了时间和地点。该页面由谁创建未核实。活动应记为已安排，不能视为已举行。",
+      "signature": "6467faf351e9de0d576ff55259ca645dd1220a8a1862d200809ea35220c021aa",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-28"
     },
     "d3354aad856a4f7d5dbfed3569e8d876defe879e8453760624fdda43642c4283": {
       "case_id": "2026-020",
@@ -1952,7 +1952,7 @@
       "summary": "世界新闻网（搜索摘要）称，12月24日下午，一名华裔女子下班后在皇后区长岛市皇后广场地铁站出口附近被人从背后击打，左眼一度失明，已就医。摘要未提姓名，也未提及死亡。仅作伤害事件停放，若日后死亡再升级。",
       "signature": "d3ef47c1353b13d19e1371baef5503171794415ad4ca335f4d7fb5758a9604ba",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-28"
     },
     "9f9ecaf2c2c0064462f0186cf48dd3c123ffe25c83d01a43bad5a1ba653b48ca": {
       "case_id": "2026-019",
@@ -2034,6 +2034,123 @@
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27"
+    },
+    "e7fb689ed5ff410e75560aa01d2735b2849f4d16c95c74c9e34215ca7f7dd5c5": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-21",
+      "event_key": "sf-police-release-bodycam-wong-brown-2026-12-21",
+      "summary": "世界新闻网（2026-12-23）称，旧金山警方12月21日公布海特区公寓事件的警员随身摄像机画面。该报道称死者为71岁“华裔”屋主 Eugene Wong 和73岁友人 Suzanne Brown。其称 Brown 当场死亡，Wong 次日不治，检方已提出多项指控。这些仅是指控，未经审判证明。此前登记缺少族裔来源。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "28aee9a5aa9dc294c169a2f1b80684585af4d61d0e84caa0e4deaada76f68468": {
+      "case_id": "lead-4db572dc70902114",
+      "event_date": "2026-11-30",
+      "event_key": "police-identify-victims-cause-undisclosed-2026-11-30",
+      "summary": "世界新闻网（2026-12-02）称，11月27日纳苏郡警方到 Levittown 一处住宅，发现44岁 Yan Lin 和10岁 Grace Lin 已死亡。警方11月30日公布身份，凶杀组负责调查，但未公布死因和死亡性质，称对公众无威胁。报道称母女为“华裔”。是否属暴力致死、是否属家庭案件，目前均无法确认。",
+      "signature": "e2e379c0ded24254480482b379b1545b5b761411e4e2f8bcf05df68aff589c0d",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "633b247e92a10a502e3b34e5d87ffbe76590d8461ea944005e6be6c840a3c0a0": {
+      "case_id": "lead-519f41c4622918c1",
+      "event_date": "2026-12-09",
+      "event_key": "hit-and-run-indictment-2026-12-09",
+      "summary": "AsAmNews（2026-12-09）称，28岁护士 Jiayi Zheng 于8月29日在布鲁克林人行横道被车撞死，一名被告因鲁莽过失杀人和逃逸被起诉。检方指该车闯红灯并严重超速。这是交通肇事案，报道称她为“AAPI”，未写明具体族裔。以上均为指控，被告已作无罪答辩。",
+      "signature": "4494e1bb29e555704d3b0a2e7610d8a8b355a8f0bc997d0f6d645cd4bf25ba73",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "2d628fcd427dec7f8da196a6407ce1a303a6d932fafb20542349ef668ca31a20": {
+      "case_id": "lead-37c13a84988313fd",
+      "event_date": "",
+      "event_key": "chino-hills-kidnap-shooting-lead",
+      "summary": "世界新闻网（搜索摘要）称，一名华裔男子在 Chino Hills 自家门前遭两名嫌犯开枪并被掳走，塞入后车厢。警方拦截车辆后，嫌犯向车内被害人开枪，被害人死亡，嫌犯随后向警员开火并被击毙，另一人被捕。摘要未给姓名，年份和具体日期需核对，案发原因仍在调查。",
+      "signature": "b6415c363f5e2f6f712d80eae0a12332a96578ed2b57440fce1ee191a4522f93",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "7dc96196909a4ae3604600a416db82b82058ab64539cf6fec8b8a5e4ebaa423d": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "family-city-hall-rally-demand-charges-2026-12",
+      "summary": "YouTube 摘要称，家属、朋友和同事在周五于旧金山市政厅台阶集会，要求地检官提出指控。标题注明视频约发布于9天前，具体集会日期未写明。这是此前登记中未见的社区行动，来源仅为摘要，需追到新闻原文核实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "f77c67845e7cf6fc4e4f196acde80ee8a9b4fce561d7737ca017e27f05473911": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "2023-road-rage-dashcam-surfaces-2026-12",
+      "summary": "YouTube 摘要称，一段2023年旧金山路怒事件的行车记录仪画面浮出水面，涉及 Quinn。其中一条视频称，警方认为该画面与当前调查有关。这在此前登记中没有。该说法的含义和真实性均未核实，需追到新闻或 SFPD 原始声明。",
+      "signature": "3fc53278b0d9b0706e227922b167fb0b40d11f894a03c238feaa4b37b4083d7f",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "6757162dcff7744608f7ad3accba8e8b5b281a0dcc5226976f3c78d38230534f": {
+      "case_id": "2026-019",
+      "event_date": "",
+      "event_key": "x-posts-repeat-coverage-charges-prior-bookings-2026-12",
+      "summary": "多个 X 帖文复述已知案情：85岁保安“Mr. Min”于11月28日在洛杉矶韩国城购物广场被打，12月13日死亡。帖文称被告已被改控谋杀，并称其有5次前科。这些只是账号的说法，被告指控未经审判证明。帖文还称商家多次报警，与此前登记的警方响应延迟说法相关，需核实。",
+      "signature": "8e855ba3a06e3a6798feaafa01890e2ea98c58f1bbc9c78e12140195acaf404e",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "b1224a3b6bed59059dc7c1f56d269a4b8e1bfa13b9d504c8d5ca83ee4e046a4b": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-27",
+      "event_key": "family-informs-mother-enping-2026-12-27",
+      "summary": "2026-12-27，家属抵达广东恩平圣堂镇老家。The Standard、星岛日报、Voco 等引述红星新闻采访的村民称，表弟吴继明一行当天上午到梁母家，她当日才得知儿子死讯，随后被接走。此前登记只有抵达广州，恩平之行至此有报道。属家属与纪念类进展，不是法律进展；牌位安放尚未见确认。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "57caf2739864b2f3bffaa3d30e423ddb4dda044159cfc727aecb3c21cc585796": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "initium-feature-massage-worker-death-2026-12-28",
+      "summary": "端传媒在2026-12-28发表专题，写到黄少灵遇害，并提到她的朋友和 Red Canary Song 在案发按摩店外悼念。悼念日期未说明。文章重复已知案情，目前没有新的法律进展。只读到摘要，需人工核对全文。",
+      "signature": "113d27b7f1cc90ab2502012b08f9a4d094530d0c04d821168df73e2bb0ea8ceb",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "e61bcfe0bb466d6f2216860c92c7e9f9d8b9722671c24a5761c4ce6763278aa1": {
+      "case_id": "2026-017",
+      "event_date": "2026-12-04",
+      "event_key": "cremation-per-death-certificate-2026-12-04",
+      "summary": "新浪新闻转引报道称，据 Red Canary Song 协助取得的纽约市死亡证明，她已于2026-12-04火化。此细节此前未记录，来源只是搜索摘要，需人工核对。这不是刑事案件的新进展。",
+      "signature": "a1d1a3eb9ea9ea93ca9733a743b961d0b71017be4eb4255c09f4081794de7d76",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "ad6ab6a5f63db2ea4e632388023c3ad33b5bc94014d2ba18d9d2b0a1220ff1b2": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-22",
+      "event_key": "korea-daily-column-double-standard-2026-12-22",
+      "summary": "Korea Daily 的记者专栏（12月23日发布）称她为韩裔女性，批评 SFPD 在同日另一起枪击中公开了更多信息，而本案只公布她的过往驾驶记录。专栏是意见，不是事实认定。其余法律状态未变：未见逮捕、起诉或已提起的诉讼，检方称案件尚未提交。",
+      "signature": "d74b8365a2d519aa81217cae4045bffbbbf7791d5ddc12b85ec4d6c928bc658d",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "3513989ccd949bbbb490ac273ec53a02903e393bbce96ad6e52d03e4eb150288": {
+      "case_id": "2026-019",
+      "event_date": "2026-12-16",
+      "event_key": "youtube-police-100-minute-response-earlier-call-2026-11",
+      "summary": "《美洲中央日报》援引 LAPD 公共事务人员称：11月28日下午3:02前后接到民氏对滋扰男子的报警，约4:42警员到场，被报警男子已离开；LAPD 称该报警优先级为最低的0级。这印证了此前只见于 YouTube 摘要的“100分钟”说法。LAPD 称目前未按仇恨犯罪处理。",
+      "signature": "8d6d1d9a6dfcfd700a977938f1aa8aefda35049b53d0e55829d6ea4ed2692034",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "33f1c2356c14f01590497a000f72662b034efb61c1709cd61f5c8f48c51f8e77": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "family-memorial-website-justiceforjinyu-2026-12",
+      "summary": "搜索发现一个自称由其丈夫和近亲运营的纪念及案件更新网站 justiceforjinyu.com。页面复述 11月21日逮捕和 12月9日检方升级指控为一级谋杀，并注明被告在被证实有罪前推定无罪。没有新的法律进展，属家属自述，未经独立核实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     }
   },
   "last_success": {
@@ -2052,27 +2169,28 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-27",
+    "2026-018": "2026-12-28",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-27",
-    "P-2026-01": "2026-12-27",
+    "2026-C02": "2026-12-28",
+    "P-2026-01": "2026-12-28",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-27",
-    "discovery-community": "2026-12-27",
-    "2026-016": "2026-12-27",
-    "discovery-social": "2026-12-27",
-    "2026-017": "2026-12-27",
+    "discovery-news": "2026-12-28",
+    "discovery-community": "2026-12-28",
+    "2026-016": "2026-12-28",
+    "discovery-social": "2026-12-28",
+    "2026-017": "2026-12-28",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-27",
-    "2026-019": "2026-12-27",
-    "2026-020": "2026-12-27",
-    "lead-5f0cfc5bee84859f": "2026-12-27"
+    "lead-4db572dc70902114": "2026-12-28",
+    "2026-019": "2026-12-28",
+    "2026-020": "2026-12-28",
+    "lead-5f0cfc5bee84859f": "2026-12-28",
+    "lead-2cb89326a673b724": "2026-12-28"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -2206,10 +2324,9 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "死因和死亡性质未公布，不能确认属暴力致死，也不能排除家庭内部案件。族裔仅见于世界日报，需人工复核。",
+      "scope_note": "来源称死者为华裔，但死因和死亡性质未公布，凶杀组介入也不等于已认定为他杀。若日后认定为家庭或亲密伴侣案件则应排除，需人工跟进。",
       "seed_urls": [
-        "https://www.pdcn.org/CivicAlerts.aspx?AID=15442",
-        "https://www.worldjournal.com/wj/story/121381/9914832"
+        "https://www.worldjournal.com/wj/story/121381/9914832?from=wj_catelistnews&zh-cn="
       ]
     },
     "lead-5aa17c1799d2282e": {
@@ -2276,6 +2393,19 @@
       "scope_note": "受伤、未见死亡；摘要称受害者为华裔，需读原文确认族裔表述。",
       "seed_urls": [
         "https://worldjournal.com/wj/story/121382/9964569"
+      ]
+    },
+    "lead-37c13a84988313fd": {
+      "id": "lead-37c13a84988313fd",
+      "name": "未具名华裔男子（Chino Hills 被绑架后遇害）",
+      "place": "Chino Hills, CA",
+      "incident": "",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "摘要称受害人为华裔且死于暴力，但日期早于本次检索下限，姓名与年份未明确，且登记册是否已有记录未知。涉及警员开枪的是嫌犯，不是被害人死因，但仍需人工核对警方说明。",
+      "seed_urls": [
+        "https://worldjournal.com/wj/story/121471/9661940?zh-cn="
       ]
     }
   }
