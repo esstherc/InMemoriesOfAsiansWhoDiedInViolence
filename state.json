@@ -710,7 +710,7 @@
       "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 260,164 美元，目标 30 万美元；此前记录为 248,910 美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -1949,10 +1949,10 @@
       "case_id": "lead-2cb89326a673b724",
       "event_date": "2026-12-24",
       "event_key": "queens-plaza-woman-punched-injury-lead-2026-12-24",
-      "summary": "世界新闻网（搜索摘要）称，12月24日下午，一名华裔女子下班后在皇后区长岛市皇后广场地铁站出口附近被人从背后击打，左眼一度失明，已就医。摘要未提姓名，也未提及死亡。仅作伤害事件停放，若日后死亡再升级。",
-      "signature": "d3ef47c1353b13d19e1371baef5503171794415ad4ca335f4d7fb5758a9604ba",
+      "summary": "世界新闻网2026-12-27报道：一名华裔金融交易从业者（化名）12月24日下午在皇后广场地铁站出口附近被陌生男子从背后击打，左眼一度看不见，已就医。警方已取得地面监控但面部不清，仍在调取MTA站内录像。报道未提死亡，也未提逮捕。仍为受伤线索。",
+      "signature": "475d9b925b7387402988a2b8a03b712f8414a5137a3023f996207d1236aa0c04",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     "9f9ecaf2c2c0064462f0186cf48dd3c123ffe25c83d01a43bad5a1ba653b48ca": {
       "case_id": "2026-019",
@@ -2105,7 +2105,7 @@
       "summary": "2026-12-27，家属抵达广东恩平圣堂镇老家。The Standard、星岛日报、Voco 等引述红星新闻采访的村民称，表弟吴继明一行当天上午到梁母家，她当日才得知儿子死讯，随后被接走。此前登记只有抵达广州，恩平之行至此有报道。属家属与纪念类进展，不是法律进展；牌位安放尚未见确认。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-29"
     },
     "57caf2739864b2f3bffaa3d30e423ddb4dda044159cfc727aecb3c21cc585796": {
       "case_id": "2026-017",
@@ -2151,6 +2151,141 @@
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28"
+    },
+    "449543ea9f81b9be77f4a78bb59bf9621fc4fa9ed2b5e468343b351ec4372d94": {
+      "case_id": "2024-014",
+      "event_date": "2026-12-18",
+      "event_key": "second-anniversary-memorial-2026-12-18",
+      "summary": "Korea Times（Canada，2026-12-27）称，韩裔公交司机 Shawn Yim 于2024-12-18 凌晨在西雅图大学区驾驶70路公交时被乘客攻击身亡，当时59岁。King County Metro 于2026-12-18 的两周年纪念日安排默哀。该报道未说明嫌犯和司法进展。需与登记册核对是否已有此案。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "48592e2a85668724824a91b6089475d29a9bb766cafcf6b77bf07c1c7613f481": {
+      "case_id": "lead-bdf48e357ad83af9",
+      "event_date": "",
+      "event_key": "remains-identified-homicide-ruled-2026-12-17",
+      "summary": "世界新闻网（2026-12-17）称，宾州 Berks County 去年在林地发现的遗骸，经鉴定为2013年失踪的47岁华裔女子朱劍蘭。法医发现其头部曾受严重创伤，已判定为他杀。报道称尚未锁定嫌疑人，也未公布具体死因。",
+      "signature": "d8b565a1739d7073a5205a8a17cfa14748adb6bdfc3a5869b4efb01185fa5cc0",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "5a348bdfe1949aecd4889e3f923c79e0c622a4dd032ae6e1157157b42f5f695c": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "vigils-march-city-hall-rally-2026-12",
+      "summary": "多个 YouTube 摘要（均为新闻视频）称，旧金山有数百人参加了周六晚的悼念活动、周日晚在 Sunset 区的游行，以及周二在市政厅台阶上的集会和悼念。此前登记只有周五的市政厅集会。摘要未写具体日期，需追到新闻原文。",
+      "signature": "5b297843eece24c0ac55694cb615ba2c5a459c6374980ec8d8980c85341fbda0",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "014c8b40da738234841c384bc2dbc7311365ddf694e899bd859c046cfa7e00ca": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-09",
+      "event_key": "changeorg-petition-judge-review-2026-12",
+      "summary": "Change.org 的 X 帖子（2026-12-08、12-09）称，包括两名被控谋杀的未成年人在内共三名未成年人被起诉，17岁者被送往少年拘留所，最小的12岁者案件留在家庭法庭。帖子称有超过14万人联署，要求法院领导审查法官的处理并改派。这是倡导账号对案情的说法，未经官方核实。",
+      "signature": "5658e3e67de0d8f31115c371257c435a4610297cfe19bd47c53cffc17585f4c9",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "18a464cb314f9b6c24723a5944fa548c236dc2433380a3cb3787d17f6c3ef4db": {
+      "case_id": "2026-016",
+      "event_date": "",
+      "event_key": "station-memorial-cbs-2026-12",
+      "summary": "CBS News 的 X 帖子称，案发的布鲁克林地铁站内有越来越多的悼念物，纽约市民前来致意。帖子未写具体日期，约在12月中旬前后。这属于纪念类进展，不是法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "25ec4d5574c71fda7bd6e0ba907b8d53cc65ac9118bee23e85027a4cb528f026": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-07",
+      "event_key": "gofundme-nearly-5m-2026-12-07",
+      "summary": "GoFundMe 官方 X 帖子（2026-12-07）称，家属发起的筹款已获超过7.5万名支持者，筹得近500万美元。这只是募款进展，不是法院事实，也不能单独证明案情。",
+      "signature": "219eadf144ce5962722a8ded34e0f632fa71cf3162ca6df0eac0ecfee98e202b",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "739189997096f0b25c7ce881ae2681f69b8c324d13d434a59d3edb84e9c3bb91": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-12",
+      "event_key": "national-jacky-liang-day-rallies-2026-12-12",
+      "summary": "维基百科“Stop Asian Hate”词条的搜索摘要称，2026-12-12 美国各地举行集会，由 United Chinese Americans 定为“National Jacky Liang Day”，约在100个城市举行。摘要还称，12月13日有海外声援集会。这是百科来源，需追到新闻报道核实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "fd548615e6aade127d1c319929e605d40a9c0a651488722298374f4d50410ff5": {
+      "case_id": "lead-37c13a84988313fd",
+      "event_date": "2026-07-31",
+      "event_key": "victim-identified-incident-2026-07-29",
+      "summary": "这是一起2026-07-29晚发生的案件，在登记册检索下限之后。警方称，受害人在 Chino Hills 家外检查电箱时被两名男子开枪并绑架，后在后车厢被开枪致死。圣贝纳迪诺县警长办公室 7月31日公布受害人身份为 Shukur Aikebaer，60岁。涉案司机被副警员击毙，乘客被捕。先前种子线索未给姓名和日期，现可补全。",
+      "signature": "3e5659a7870c947a3031102b014fda0358b6f89088e6bd3fd7a5400d3e4875f8",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "bda4b1736470ae0020c855aeefcc53518d21126664dc6bf5af8fac12e484d0f6": {
+      "case_id": "lead-37c13a84988313fd",
+      "event_date": "2026-08-04",
+      "event_key": "surviving-suspect-charged-arraigned-not-guilty",
+      "summary": "据圣贝纳迪诺县地检官办公室，幸存嫌犯（66岁）于2026-08-03被控谋杀，并附加协助绑架、使用枪支的指控。地检官称其依据“重罪谋杀”理论起诉。他于2026-08-04在 Rancho Cucamonga 出庭，作无罪答辩，不得保释。指控仅为指控，尚无裁决。",
+      "signature": "b8c3bc0d2723937ceffb0da2c52b1eb72ee000cc7eee4b80065ce6d284265db1",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "304b87d8583498f65d16cac6f7b126ac16ef21753fd79af4a08f9f68669b25ac": {
+      "case_id": "lead-37c13a84988313fd",
+      "event_date": "2026-07-30",
+      "event_key": "chino-hills-kidnap-shooting-lead",
+      "summary": "世界新闻网原始种子报道（2026-07-30 发布）：华人聚居的 Chino Hills 一名华裔男子在自家门前遭开枪、被塞入后车厢绑架，案发原因仍在调查。该稿未给出姓名。这只是对已有线索的重复报道，没有新进展，且稿中“华裔”表述与其他来源的维吾尔族说法并存。",
+      "signature": "c00cfac2e1858370f9909d99d3b90b90d8ea6b48c0c196bb3bafe624c6d7f388",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "c11b6294ff3069e4b62ca61f4276961615d0b590ab76c8fe2a3cae3b3a9f40d1": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "chineselivesmatter-zhwiki-memorial-pages-coverage-only",
+      "summary": "本次检索到 Chinese Lives Matter 纪念页和中文维基条目，内容重复已知事实：2026-12-04 起诉并提审，被告被无保释羁押，下次出庭 2027-01-15（已安排、尚未发生）。两页均未提供新的法律进展。另有中文报道称“黄少玲”是此前媒体的音译，当事人中文名写法不一，需人工核对。以上均为指控，未判决。",
+      "signature": "3591cc42d415b5facfe7c7cf6bd850451cde13d6ad847fe6ffa45016f5bce9fc",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "59619ac787714a6c7f56e0fcb2cd631cffcbfdf405091efa3a773347c83bbd2d": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-28",
+      "event_key": "medical-examiner-autopsy-homicide-2026-12-28",
+      "summary": "旧金山首席法医办公室于12月28日（周一）公布案卷：死因为胸部枪伤，死亡方式为他杀（homicide）。报道称一颗子弹由左肩射入，经胸部嵌于右背。法医的“他杀”分类不等于刑事认定。截至12月29日，KRON4 称开枪的休班 CBP 官员未被逮捕或起诉，检方尚未决定；家属仍在准备非正常死亡诉讼。",
+      "signature": "ad9154aa0946ca6cf908f9054d02b6633cdecabdefc430f4da53cc51b12e9339",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "66b9903a4f91c6ba6004dd6ef7fbb089ec06b407e4328e0f32a56eebf2bb3f7a": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-23",
+      "event_key": "singtao-bodycam-coverage-2026-12-23",
+      "summary": "星岛日报（2026-12-23）报道警方公布案件片段，称死者为71岁华裔男子 Eugene Wong（黄尤金）和73岁的 Sue Brown。其称被挟持的 Wong 之姊已康复。内容重复已知事实，没有新的法律进展。这是该报道的说法，不是家属陈述。",
+      "signature": "2eba5ed2cb8573d2c0fad910eb73ffba44b7a6eb2347a7e30ec8794efc639f31",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "6fbdca342d5c0d884c77e37dec6bb4c612df6b058714f649c9ee6537fa3c4855": {
+      "case_id": "2026-C02",
+      "event_date": "",
+      "event_key": "nextshark-repeat-coverage-next-hearing-2027-01-04",
+      "summary": "NextShark的综述重复已知事实：两名被告被控谋杀和两项谋杀未遂，未答辩，1月4日再次出庭（已排定、尚未发生）。该文还转述其中一名被告的父亲称儿子无辜，这是转述的说法，不是法院认定。窗口内没有新的法律进展、集会或追悼活动。",
+      "signature": "73e24546c5001c5c220ac430bc9e636b4c3e89669123d6454ceadcba18f5c306",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    "1e1cb1ac20dd322716e354271744cb9d24026e9c739e8f5ea3558bc17f8a2c6a": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "asianlivesmatter-memorial-listing-2026-12",
+      "summary": "asianlivesmatter.co 的纪念网站（搜索摘要）将 Jin Yu（Jinhua Yu）列入名单，称其为在美近 30 年的 62 岁中国移民，并提及被袭击后幸存的 66 岁住户。属纪念性收录，没有新的法律进展，运营方未核实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
     }
   },
   "last_success": {
@@ -2169,28 +2304,29 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-28",
+    "2026-018": "2026-12-29",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-28",
-    "P-2026-01": "2026-12-28",
+    "2026-C02": "2026-12-29",
+    "P-2026-01": "2026-12-29",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-28",
-    "discovery-community": "2026-12-28",
-    "2026-016": "2026-12-28",
-    "discovery-social": "2026-12-28",
-    "2026-017": "2026-12-28",
+    "discovery-news": "2026-12-29",
+    "discovery-community": "2026-12-29",
+    "2026-016": "2026-12-29",
+    "discovery-social": "2026-12-29",
+    "2026-017": "2026-12-29",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-28",
-    "2026-019": "2026-12-28",
-    "2026-020": "2026-12-28",
-    "lead-5f0cfc5bee84859f": "2026-12-28",
-    "lead-2cb89326a673b724": "2026-12-28"
+    "lead-4db572dc70902114": "2026-12-29",
+    "2026-019": "2026-12-29",
+    "2026-020": "2026-12-29",
+    "lead-5f0cfc5bee84859f": "2026-12-29",
+    "lead-2cb89326a673b724": "2026-12-29",
+    "lead-37c13a84988313fd": "2026-12-29"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -2390,20 +2526,20 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "受伤、未见死亡；摘要称受害者为华裔，需读原文确认族裔表述。",
+      "scope_note": "仅为伤害事件，无死亡报道；若日后死亡再升级。与此前已记录事实基本一致，仅补充了调查细节，无新的法律进展。",
       "seed_urls": [
-        "https://worldjournal.com/wj/story/121382/9964569"
+        "https://www.worldjournal.com/wj/story/121382/9964569"
       ]
     },
     "lead-37c13a84988313fd": {
       "id": "lead-37c13a84988313fd",
-      "name": "未具名华裔男子（Chino Hills 被绑架后遇害）",
+      "name": "Shukur Aikebaer（艾克贝尔，60岁）",
       "place": "Chino Hills, CA",
-      "incident": "",
+      "incident": "2026-07-29",
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "摘要称受害人为华裔且死于暴力，但日期早于本次检索下限，姓名与年份未明确，且登记册是否已有记录未知。涉及警员开枪的是嫌犯，不是被害人死因，但仍需人工核对警方说明。",
+      "scope_note": "与首个 finding 为同一事件，仅为早期报道，姓名和族裔需以后续来源核对。",
       "seed_urls": [
         "https://worldjournal.com/wj/story/121471/9661940?zh-cn="
       ]
