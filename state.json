@@ -584,7 +584,7 @@
       "summary": "本次检索到的新旧报道（Queens DA、QNS、World Journal、新浪等）重复已知事实：2026-12-04 大陪审团起诉并提审，被告被无保释羁押，下次出庭 2027-01-15（已安排、尚未发生）。以上均为指控，未判决。未发现新的法律进展。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-30"
     },
     "67eb6e670ff3cf0ee3b0d52388c42c9bae05c0ee339e76382c3325e1c3d1c7fd": {
       "case_id": "lead-e8cbeb3b8a361208",
@@ -710,7 +710,7 @@
       "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 260,164 美元，目标 30 万美元；此前记录为 248,910 美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -2012,10 +2012,10 @@
       "case_id": "2026-018",
       "event_date": "",
       "event_key": "policy-wire-civil-suit-claim-unverified",
-      "summary": "Policy Wire 的摘要称家属“已提起”民事诉讼，但同一文章正文称律师团队仅“计划”提起民权诉讼。ABC7（12月22日前后）、Yahoo/纽约邮报和 Bay Area Brief（12月26日）仍称家属正准备提起诉讼，官员未被起诉。未见诉讼已提起的可靠来源；以家属“准备中”为准。",
-      "signature": "88b54f8acfe19195fbf9072644ebfcbb52bac9e1ac7dfd3da6e6c537f9619641",
+      "summary": "SF Chronicle、SFGATE 和 Voice of San Francisco 仍称家属计划或准备提起非正常死亡诉讼。tldrdailynews 聚合页称家属“已提起”诉讼，与这些来源不一致。未找到诉讼已提起的原始来源。以“计划中、未提起”为准。",
+      "signature": "ec481a7bccfc90c0d8e28cf1111849eee6efc886c85081af9a62486d27a125d4",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27"
+      "last_seen": "2026-12-30"
     },
     "1c084fbf41bc7dd750bdbe356859e9799f45136a190f6dd33975cc6768a60e52": {
       "case_id": "2026-C02",
@@ -2255,10 +2255,10 @@
       "case_id": "2026-018",
       "event_date": "2026-12-28",
       "event_key": "medical-examiner-autopsy-homicide-2026-12-28",
-      "summary": "旧金山首席法医办公室于12月28日（周一）公布案卷：死因为胸部枪伤，死亡方式为他杀（homicide）。报道称一颗子弹由左肩射入，经胸部嵌于右背。法医的“他杀”分类不等于刑事认定。截至12月29日，KRON4 称开枪的休班 CBP 官员未被逮捕或起诉，检方尚未决定；家属仍在准备非正常死亡诉讼。",
-      "signature": "ad9154aa0946ca6cf908f9054d02b6633cdecabdefc430f4da53cc51b12e9339",
+      "summary": "ABC7（12月29日）和 SF Chronicle 报道尸检细节：一颗子弹自左肩射入，伤及肺、主动脉和脊髓，留在背部，未穿出。ABC7 称血液中检出大麻，但检测无法确定她是否受影响。Chronicle 称她肘、膝有擦伤和挫伤，面部有裂伤和瘀伤。死亡方式为他杀（homicide），这不是刑事认定。仍无起诉，检方称警方尚未移送案件。",
+      "signature": "17dbd07079a61dadb56bb4363ff32d4c064b1716e8cd0f8ccfc1d94a59bbab81",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     "66b9903a4f91c6ba6004dd6ef7fbb089ec06b407e4328e0f32a56eebf2bb3f7a": {
       "case_id": "2026-020",
@@ -2286,6 +2286,69 @@
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29"
+    },
+    "195f2e8d33b0d0e129d65ef2030ba62e53a97436c335a6b6467a5f670873f658": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-18",
+      "event_key": "funeral-wan-shou-2026-12-18",
+      "summary": "2026-12-18，梁杰财的公开葬礼在布鲁克林 Wan Shou 殡仪馆举行。Gothamist 称州长、市长、州检察长等官员出席，现场至少千人聚集，人群高呼“Justice for Jacky”。其表弟称 GoFundMe 已超过1,200万美元。这是追悼与家属进展，没有新的法律进展。",
+      "signature": "b79d0f5fa388c5433ef200ed5f6db52d99adadeb62e9af92d795ad20dbbc5cca",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    "feb1563d6b2a6bd9893137a2c96b857c5fef6dbf86f81e2c60a9ee67401498b5": {
+      "case_id": "lead-021fda8b7f4464e0",
+      "event_date": "2026-12-28",
+      "event_key": "georgia-korean-man-police-shooting-excluded-2026-12-23",
+      "summary": "Korea Daily 称，Glynn County 警方12月28日说，81岁韩裔男子在 Brunswick 家中被警员开枪打死。起因是12月23日的家庭暴力报警，GBI 称他不听口头命令、拔枪，警员为自卫开枪。GBI 正在调查。因由警员执勤时开枪致死，列为排除线索。",
+      "signature": "07a19c6162ce5025a9334820b760cc6b60414fde91e9fa38656f0a6d073761b0",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    "473f710179b66205f64710e713aef5c57cc998e796b585ddf125dba43bfa7421": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-29",
+      "event_key": "da-says-case-not-referred-no-conclusion-2026-12-29",
+      "summary": "Korea Daily 称，旧金山检方12月29日答复该报：警方调查尚未结束，案件尚未移送，检方对证据没有下结论。该报同时引述验尸报告：死因为胸部枪伤，死亡方式为“homicide”（他杀）。开枪者至今未被逮捕或起诉。这些是该报的说法，不是刑事认定。",
+      "signature": "242971ec3d32d2ba7db19aa68e3f5e7c95c87d8204ea6d27b2666bdccf76efb2",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    "77e9229f974ba4d5848a8528e1527a0a5a063b346d61db8d37898ef3a127f881": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-12",
+      "event_key": "vigils-march-city-hall-rally-2026-12",
+      "summary": "Mission Local 和旧金山纪事报的 X 帖子称，周六晚（12月12日）在 Sunset 区举行烛光悼念，约100人参加。Mission Local 帖称死者50岁，是 Lowell 高中教育工作者、两个孩子的母亲。这与此前 YouTube 摘要所称“数百人”不一致。帖子称开枪者是休班 CBP 官员，这是媒体账号的说法，不是刑事认定。",
+      "signature": "e49f4584224530127da513df1619800c5a321cab16905953c7b3d2fbe34b6a26",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    "bd74bf4f00b9e7e89d3b5e819c6eaba5d6d46634bfd0690d9acb9ecee45292dd": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-28",
+      "event_key": "family-wu-first-statement-after-enping-2026-12-28",
+      "summary": "星岛日报（12月28日）称，家属返回广东恩平老家后，表弟吴继明首次公开发言，说已将噩耗告知梁母，并分享了与梁杰财11岁儿子关于“好孩子”的对话。这是家属声明，不是法律进展。仅见搜索摘要，未打开原文。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    "2149dfd733e28aa43fbf8534ef5758affcfd72cad6763b5ff8113dd3f3113619": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-12",
+      "event_key": "windsor-canada-vigil-2026-12-12",
+      "summary": "CBC 报道，加拿大 Windsor 滨河区12月12日举行悼念梁杰财的守夜，并促成当地新的东亚社区外联项目。文中重复已知事实：11月25日遇袭，12月4日去世。这是海外社区回应，没有新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    "906b6f424d7be12de641c11f1e5bde357ab47c2fe1af8f97a0f569323db16963": {
+      "case_id": "2026-017",
+      "event_date": "2026-12-12",
+      "event_key": "houston-joint-vigil-2026-12-12",
+      "summary": "一条 X 帖子称，休斯顿社区将于2026-12-12 举行烛光悼念会，同时悼念她和 Jacky Liang。另有 Princeton Alumni Weekly 报道，12月9日普林斯顿大学学生悼念会上有组织者提到她。这些是社区回应，不是法律进展。Houston 活动是否举行尚未核实。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
     }
   },
   "last_success": {
@@ -2304,28 +2367,28 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-29",
+    "2026-018": "2026-12-30",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-29",
-    "P-2026-01": "2026-12-29",
+    "2026-C02": "2026-12-30",
+    "P-2026-01": "2026-12-30",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-29",
-    "discovery-community": "2026-12-29",
-    "2026-016": "2026-12-29",
-    "discovery-social": "2026-12-29",
-    "2026-017": "2026-12-29",
+    "discovery-news": "2026-12-30",
+    "discovery-community": "2026-12-30",
+    "2026-016": "2026-12-30",
+    "discovery-social": "2026-12-30",
+    "2026-017": "2026-12-30",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-29",
-    "2026-019": "2026-12-29",
-    "2026-020": "2026-12-29",
-    "lead-5f0cfc5bee84859f": "2026-12-29",
-    "lead-2cb89326a673b724": "2026-12-29",
+    "lead-4db572dc70902114": "2026-12-30",
+    "2026-019": "2026-12-30",
+    "2026-020": "2026-12-30",
+    "lead-5f0cfc5bee84859f": "2026-12-30",
+    "lead-2cb89326a673b724": "2026-12-30",
     "lead-37c13a84988313fd": "2026-12-29"
   },
   "candidates": {
