@@ -710,7 +710,7 @@
       "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 260,164 美元，目标 30 万美元；此前记录为 248,910 美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -2012,10 +2012,10 @@
       "case_id": "2026-018",
       "event_date": "",
       "event_key": "policy-wire-civil-suit-claim-unverified",
-      "summary": "SF Chronicle、SFGATE 和 Voice of San Francisco 仍称家属计划或准备提起非正常死亡诉讼。tldrdailynews 聚合页称家属“已提起”诉讼，与这些来源不一致。未找到诉讼已提起的原始来源。以“计划中、未提起”为准。",
-      "signature": "ec481a7bccfc90c0d8e28cf1111849eee6efc886c85081af9a62486d27a125d4",
+      "summary": "AsAmNews（12月29日）和 ABC7（12月23日）仍称家属“将提起”或“准备提起”民事诉讼，律师 Burris 说将提起。tldrdailynews 聚合页称“已提起”，该说法与上述来源不一致，仍未找到诉讼已提起的原始来源。以“计划中、未提起”为准；开枪者未被指控。",
+      "signature": "c0a6bb62f3e50e3e8ed53ec620f4ee3845013fac251b3e6970589a065acdb074",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     "1c084fbf41bc7dd750bdbe356859e9799f45136a190f6dd33975cc6768a60e52": {
       "case_id": "2026-C02",
@@ -2105,7 +2105,7 @@
       "summary": "2026-12-27，家属抵达广东恩平圣堂镇老家。The Standard、星岛日报、Voco 等引述红星新闻采访的村民称，表弟吴继明一行当天上午到梁母家，她当日才得知儿子死讯，随后被接走。此前登记只有抵达广州，恩平之行至此有报道。属家属与纪念类进展，不是法律进展；牌位安放尚未见确认。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-31"
     },
     "57caf2739864b2f3bffaa3d30e423ddb4dda044159cfc727aecb3c21cc585796": {
       "case_id": "2026-017",
@@ -2255,10 +2255,10 @@
       "case_id": "2026-018",
       "event_date": "2026-12-28",
       "event_key": "medical-examiner-autopsy-homicide-2026-12-28",
-      "summary": "ABC7（12月29日）和 SF Chronicle 报道尸检细节：一颗子弹自左肩射入，伤及肺、主动脉和脊髓，留在背部，未穿出。ABC7 称血液中检出大麻，但检测无法确定她是否受影响。Chronicle 称她肘、膝有擦伤和挫伤，面部有裂伤和瘀伤。死亡方式为他杀（homicide），这不是刑事认定。仍无起诉，检方称警方尚未移送案件。",
-      "signature": "17dbd07079a61dadb56bb4363ff32d4c064b1716e8cd0f8ccfc1d94a59bbab81",
+      "summary": "CBS San Francisco 和 Yahoo/Fox 2 重复报道12月28日法医办公室的尸检结果：死因为胸部枪伤，死亡方式为他杀（homicide，不是刑事认定）。报道称仍未宣布指控，当局仍在调查开枪者是否有正当防卫理由。与已登记的验尸事件重复，没有新的法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     "66b9903a4f91c6ba6004dd6ef7fbb089ec06b407e4328e0f32a56eebf2bb3f7a": {
       "case_id": "2026-020",
@@ -2291,10 +2291,10 @@
       "case_id": "2026-016",
       "event_date": "2026-12-18",
       "event_key": "funeral-wan-shou-2026-12-18",
-      "summary": "2026-12-18，梁杰财的公开葬礼在布鲁克林 Wan Shou 殡仪馆举行。Gothamist 称州长、市长、州检察长等官员出席，现场至少千人聚集，人群高呼“Justice for Jacky”。其表弟称 GoFundMe 已超过1,200万美元。这是追悼与家属进展，没有新的法律进展。",
-      "signature": "b79d0f5fa388c5433ef200ed5f6db52d99adadeb62e9af92d795ad20dbbc5cca",
+      "summary": "CNN 的 Facebook 动态（2026-12-18）称，纽约市长、纽约州总检察长和康涅狄格州总检察长等人在布鲁克林出席了梁杰财的葬礼，其11岁儿子和兄弟姐妹到场，有人从中国等地赶来。这重复已知的葬礼事实，没有新的法律进展。仅见搜索摘要。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     "feb1563d6b2a6bd9893137a2c96b857c5fef6dbf86f81e2c60a9ee67401498b5": {
       "case_id": "lead-021fda8b7f4464e0",
@@ -2349,6 +2349,69 @@
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30"
+    },
+    "c3737d0c243b6d2972a838e720b42c93d9bb4147319ad7d307f404172c7ef77a": {
+      "case_id": "lead-6ee570cb8fd1d4ae",
+      "event_date": "2026-11-20",
+      "event_key": "glen-ellyn-korean-woman-shot-ex-boyfriend-excluded-2026-11-20",
+      "summary": "Korea Daily（11月24日）称，伊利诺伊州 Glen Ellyn 一名22岁韩裔女子 Kaitlyn Kim Lee 于11月20日在住宅内中枪身亡。该报称嫌疑人是她的前男友，在警方追捕中似乎自杀身亡。警方未再追捕他人。因涉及前亲密伴侣，列为排除线索。发表日期早于本次检索下限。",
+      "signature": "07a19c6162ce5025a9334820b760cc6b60414fde91e9fa38656f0a6d073761b0",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "90f61c096500f89db769b114a62797d890e23749cfcca8b1094f0f68ef92675d": {
+      "case_id": "2026-018",
+      "event_date": "2026-12-13",
+      "event_key": "vigils-march-city-hall-rally-2026-12",
+      "summary": "Mission Local 和旧金山纪事报的 X 帖子重复已知事实：12月13日称周六晚在 Sunset 区约100人悼念，称开枪者是休班 CBP 官员，案件由 SFPD 调查。12月16日纪事报帖称其丈夫和 Lowell 高中同事在悼念会上向人群讲话。无新的法律进展。以上均为媒体账号的说法，不是刑事认定。",
+      "signature": "3d623ad43febfa7d67e40d1033fb7795957f81e4830ee0359fa3e075af12869c",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "b293be991147dfaf10dbffaa772cca060381f01d4f781f4df2e93e254ae598d7": {
+      "case_id": "2026-016",
+      "event_date": "2026-12-25",
+      "event_key": "dni-clayton-federal-intervention-one-month-2026-12-25",
+      "summary": "世界日报（据纽约邮报）称，国家情报总监Jay Clayton于12月25日（梁案满月）在电台访谈中说，若纽约无法保障地铁安全，联邦将介入，但未说明具体措施或时间。这是官员政策表态，与梁案被告的起诉无关，不是法律进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "e62fa4f7a4c6940aada4697800dafaf4619e27882040fbd9560a62db154b1b20": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "qns-year-in-review-2026-12-30",
+      "summary": "QNS 于 2026-12-30 发布 12 月年度回顾，重复已知案情：12-04 大陪审团起诉并在皇后区最高法院提审，被告被控三项一级谋杀等罪名。没有新的法律进展。下次出庭 2027-01-15，已安排、尚未发生。以上均为指控，未判决。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "d9f64a08dcb290a10dd9f37c42df80c9de0606da56d93fedf32841192bcf2de5": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "ethnicity-mission-local-obituary-mixed-cultures",
+      "summary": "Mission Local 讣告称她生于旧金山，家庭为“亚太裔”（Asian Pacific Islander），且是多种文化的混合。该来源未说明具体族裔，也未提到韩裔。这与 Korea Daily 转述 SFUSD 确认“韩裔”、以及另有“混血、父亲为韩国人”的说法并存，混血与具体族裔需人工审核。无新的法律进展。",
+      "signature": "5200b9efa365384f3be9796e477ef2350fba560ef85546d77ee00c7d47b8602c",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "c2a1ea0b32b1d86935b8b78a31f151ef09338264ce4a6b2de717833bfe8ec6fc": {
+      "case_id": "2026-019",
+      "event_date": "",
+      "event_key": "korea-daily-year-end-top10-mentions-case-2026-12-30",
+      "summary": "《美洲中央日报》12月30日的年度十大新闻综述提到，12月LA韩人区保安民红基（85岁）被殴致死。这是年终回顾，没有新的法律进展、家属表态或追悼活动，只算报道覆盖，不是新进展。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    "0d0c8f287ea8999e4fd8384df6dc91730a02df8568262f4988b0c7b985ae0525": {
+      "case_id": "lead-5f0cfc5bee84859f",
+      "event_date": "2026-12-11",
+      "event_key": "grand-jury-indicted-arraignment-expected-2027-01",
+      "summary": "世界新闻网（2026-12-12）称，曼哈顿地检12月11日表示，嫌疑人已被大陪审团起诉，待程序结束后正式提交起诉书，嫌疑人仍被羁押。该报12月15日称，受害人律师说起诉后的提堂预计在2027年1月，具体日期未说明。该日期是预计，不是已发生。这比此前记录的12月22日地检证实更早。指控尚未经审判证明。",
+      "signature": "1393d150fcd4a630b13e41b18a1623c064a1d987a690383a6dd57cec151086e2",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
     }
   },
   "last_success": {
@@ -2367,28 +2430,28 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-30",
+    "2026-018": "2026-12-31",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-30",
-    "P-2026-01": "2026-12-30",
+    "2026-C02": "2026-12-31",
+    "P-2026-01": "2026-12-31",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-30",
-    "discovery-community": "2026-12-30",
-    "2026-016": "2026-12-30",
-    "discovery-social": "2026-12-30",
-    "2026-017": "2026-12-30",
+    "discovery-news": "2026-12-31",
+    "discovery-community": "2026-12-31",
+    "2026-016": "2026-12-31",
+    "discovery-social": "2026-12-31",
+    "2026-017": "2026-12-31",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-30",
-    "2026-019": "2026-12-30",
-    "2026-020": "2026-12-30",
-    "lead-5f0cfc5bee84859f": "2026-12-30",
-    "lead-2cb89326a673b724": "2026-12-30",
+    "lead-4db572dc70902114": "2026-12-31",
+    "2026-019": "2026-12-31",
+    "2026-020": "2026-12-31",
+    "lead-5f0cfc5bee84859f": "2026-12-31",
+    "lead-2cb89326a673b724": "2026-12-31",
     "lead-37c13a84988313fd": "2026-12-29"
   },
   "candidates": {
@@ -2576,9 +2639,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "受害人存活，此为伤害案件的法律进展，不属于死亡案件。",
+      "scope_note": "受害人存活并已返工，此为伤害案件的法律进展，不属于死亡案件。族裔方面，律师和媒体称她是来自福州的中国移民，这是来源陈述。",
       "seed_urls": [
-        "https://www.singtaousa.com/2026/12/23/news/usa/nail-salon-attack-hate-crime/"
+        "https://www.worldjournal.com/wj/story/121390/9935735",
+        "https://www.worldjournal.com/wj/story/121381/9940515"
       ]
     },
     "lead-2cb89326a673b724": {
