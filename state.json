@@ -365,10 +365,10 @@
       "case_id": "P-2026-01",
       "event_date": "2027-01-13",
       "event_key": "next-hearing-2027-01-13",
-      "summary": "此前一次搜索未找到下次庭审日期，本次找到：CBS 纽约台报道，被告12月9日出庭并作无罪答辩，下次出庭日期为1月13日，目前仍在羁押。搜狐转载报道写明为2027年1月13日。这是已排定的庭审，尚未发生。检方指控均未经审判证实，被告在定罪前推定无罪。",
-      "signature": "daadf2c7b0e3b992fb57c7ab6013c913cc88e0de1e8a134b4ad9a4ee6741d2b4",
+      "summary": "NewsBreak 转载的电视台报道称，被告在12月9日出庭作无罪答辩，下次出庭日期为1月13日，仍在羁押。这与已记录的已排定庭审一致，不是新进展。该庭审尚未发生。检方指控未经审判证实，被告在定罪前推定无罪。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2027-01-01"
     },
     "b002f66d5af49eec8ab131a4e7f865e383e251c6dc5c2b2c3a2db8ff6eb54c2f": {
       "case_id": "P-2026-01",
@@ -710,7 +710,7 @@
       "summary": "没有新的法律进展。家属 GoFundMe 页面（搜索摘要）现显示已筹 260,164 美元，目标 30 万美元；此前记录为 248,910 美元。页面是其子的自述，称她 62 岁、在曼哈顿唐人街住了 28 年。这是募款进展，不是法院事实。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     "dafa79d160c143093636dcdfba58c50e938f2643ca49fe57071c378dde8333ac": {
       "case_id": "2026-016",
@@ -2210,10 +2210,10 @@
       "case_id": "2026-016",
       "event_date": "2026-12-12",
       "event_key": "national-jacky-liang-day-rallies-2026-12-12",
-      "summary": "维基百科“Stop Asian Hate”词条的搜索摘要称，2026-12-12 美国各地举行集会，由 United Chinese Americans 定为“National Jacky Liang Day”，约在100个城市举行。摘要还称，12月13日有海外声援集会。这是百科来源，需追到新闻报道核实。",
-      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "summary": "维基百科“Stop Asian Hate”条目（搜索摘要）称，2026年12月12日美国各地举行集会，联合华人（United Chinese Americans）将其定为“National Jacky Liang Day”，约100个城市参加；12月13日有国际声援集会。这是社区回应，不是法律进展。该说法尚未用新闻或组织方来源核实。",
+      "signature": "c1643ef14e006f3e5a233961ba23477c749502aceebd774fca32dd818da8b874",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2027-01-01"
     },
     "fd548615e6aade127d1c319929e605d40a9c0a651488722298374f4d50410ff5": {
       "case_id": "lead-37c13a84988313fd",
@@ -2412,6 +2412,60 @@
       "signature": "1393d150fcd4a630b13e41b18a1623c064a1d987a690383a6dd57cec151086e2",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31"
+    },
+    "e2a53e5ed958409d022995914362b270fdd56078d8af8704723da7da681242a9": {
+      "case_id": "lead-5beb9f1710f5b720",
+      "event_date": "2026-10-20",
+      "event_key": "long-beach-edward-kim-stabbing-2026-10-20",
+      "summary": "Korea Daily（10月26日）称，10月20日中午前后，Long Beach 一名39岁男子 Edward Kim 在与一男一女争执、互殴中被刺胸部身亡。警方以谋杀罪逮捕两名男女，保释金各200万美元。报道称他“推定为韩裔”，验尸官将其归类为“亚裔”。以上是该报说法，指控未经审判。",
+      "signature": "1da6c9eb700aeeaea64d58ee210e64a3ad11a93a0601d3236009ed54bd8bcf01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "7fbb4921b8d054bcbaece701baeb7a405f2ef1f2ca6195d99c73301b80079890": {
+      "case_id": "2026-020",
+      "event_date": "2026-12-21",
+      "event_key": "haight-bodycam-release-and-da-charges-2026-12-21",
+      "summary": "世界新闻网（12月23日）称，旧金山警方12月21日公布海特区公寓二死案的警员随身摄像画面。同报摘要称，旧金山检方已对嫌犯提起两项谋杀、一项杀人未遂和一项纵火指控，动机仍未完全厘清。该报称71岁华裔屋主黄尤金于12月12日伤重不治。指控未经审判。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "d35db1bc7d8f6c3e7298d553ebd1d2644246b4772367e31d9e9c703121a7c41e": {
+      "case_id": "lead-e37453577885711f",
+      "event_date": "2026-12-27",
+      "event_key": "sheboygan-nancy-moua-husband-charged-vigil-excluded-2026-12",
+      "summary": "NBC 26（经 NewsBreak 转载，12月28日）称，25岁的两个孩子的母亲 Nancy Moua 在 Sheboygan 中枪身亡，被指是其丈夫所为。约100人于周日（12月27日）参加烛光悼念，报道称丈夫面临一级故意杀人指控。具体死亡日期未见，仅称“本月早些时候”。指控未经审判。",
+      "signature": "b8491d4db193c96fce21c36552073ea9cd7dd9b0d0735ebbb2efb2a317082d04",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "ba9cbc82a022610f8039cdba47d4d3ae48ade7b3518448825445620125778cb1": {
+      "case_id": "lead-519f41c4622918c1",
+      "event_date": "2026-11-25",
+      "event_key": "hit-and-run-indictment-2026-12-09",
+      "summary": "CBS New York（2026-11-25）称，22 岁男子于周三被捕，面临过失杀人等指控，已作无罪答辩，律师称抓错了人。ABC7 New York 称起诉公告发布于周三，约在事发三个月后。这与已记录的 AsAmNews 2026-12-09 日期不一致。以上均为指控，尚无定罪。",
+      "signature": "661a5e823100a1f24fe19ef6f4a455816cce7d405abb7a0044cd52ca84e741f9",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "90808c5896f68731792cd281f37c78ec4be86d7f3523ba95c7c5b2ee80050aed": {
+      "case_id": "2026-016",
+      "event_date": "2027-01-16",
+      "event_key": "healing-summit-scheduled-2027-01-16",
+      "summary": "ABC7 New York的案件专题页列出一则12月21日的报道：梁杰财遇害后，将于2027年1月16日（周六，马丁·路德·金纪念日周末）举办“疗愈峰会”。该活动为已安排、尚未举行；属社区回应，不是刑事案件的法律进展。主办方和议程未读到，需打开原文核实。",
+      "signature": "fe69d2ea6a7a5f24195f5c9e7e3e769c14e1d168178f7caea21dedb348430393",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "7d7ae89455f33148aa9ce57695cb9d09155116074ad3b230277f4f9e93fb7c48": {
+      "case_id": "2026-011",
+      "event_date": "",
+      "event_key": "chino-hills-kidnap-shooting-2026-07-29",
+      "summary": "Fox LA 的报道称，当局说 Aikebaer 是来自中国的移民，属于当地维吾尔族社区。这为登记的维吾尔族裔提供了明确的来源表述。没有新的法律进展。此前记录指 NBC 未说明族裔，现补充了这一来源。",
+      "signature": "ff4ab6c5233fbc08f232f5e7d9b2ba2033afef57f22acc66d076b8c8edc33037",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
     }
   },
   "last_success": {
@@ -2439,20 +2493,25 @@
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2026-12-31",
-    "discovery-community": "2026-12-31",
+    "discovery-news": "2027-01-01",
+    "discovery-community": "2027-01-01",
     "2026-016": "2026-12-31",
-    "discovery-social": "2026-12-31",
+    "discovery-social": "2027-01-01",
     "2026-017": "2026-12-31",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2026-12-31",
+    "lead-4db572dc70902114": "2027-01-01",
     "2026-019": "2026-12-31",
     "2026-020": "2026-12-31",
-    "lead-5f0cfc5bee84859f": "2026-12-31",
-    "lead-2cb89326a673b724": "2026-12-31",
-    "lead-37c13a84988313fd": "2026-12-29"
+    "lead-5f0cfc5bee84859f": "2027-01-01",
+    "lead-2cb89326a673b724": "2027-01-01",
+    "lead-37c13a84988313fd": "2026-12-29",
+    "2024-006": "2027-01-01",
+    "2026-006": "2027-01-01",
+    "2026-007": "2027-01-01",
+    "2026-011": "2027-01-01",
+    "lead-519f41c4622918c1": "2027-01-01"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -2573,9 +2632,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "这是肇事逃逸的交通事故，被控过失杀人，不是典型的暴力致死，规则下可能属于事故，需要人工判断。来源没有写具体族裔，该缺口须注明。",
+      "scope_note": "这是肇事逃逸交通事故，被控过失杀人，不是典型的暴力致死，规则下可能属于事故，需人工判断。来源没有写明具体族裔，该缺口仍存在。",
       "seed_urls": [
-        "https://asamnews.com/2026/12/09/nurse-jiayi-zheng-killed-hit-and-run-justin-mercado/"
+        "https://www.cbsnews.com/newyork/news/nyu-nurse-brooklyn-hit-and-run-arrest/",
+        "https://abc7ny.com/story/arrest-made-deadly-hit-run-nurse-sunset-park-brooklyn/20079905/"
       ]
     },
     "lead-4db572dc70902114": {
@@ -2669,6 +2729,19 @@
       "scope_note": "与首个 finding 为同一事件，仅为早期报道，姓名和族裔需以后续来源核对。",
       "seed_urls": [
         "https://worldjournal.com/wj/story/121471/9661940?zh-cn="
+      ]
+    },
+    "lead-5beb9f1710f5b720": {
+      "id": "lead-5beb9f1710f5b720",
+      "name": "Edward Kim（에드워드 김）",
+      "place": "Long Beach, CA",
+      "incident": "2026-10-20",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "事发在美国、2021年之后，非亲密伴侣、非警方执法，属暴力致死。但来源只说“推定为韩裔”，验尸官只写“亚裔”，没有明确说明族裔，需人工核实。发表日期早于本次检索窗口，属延迟发现的线索。",
+      "seed_urls": [
+        "https://www.koreadaily.com/article/20261025202148561"
       ]
     }
   }
