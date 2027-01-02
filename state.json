@@ -584,7 +584,7 @@
       "summary": "本次检索到的新旧报道（Queens DA、QNS、World Journal、新浪等）重复已知事实：2026-12-04 大陪审团起诉并提审，被告被无保释羁押，下次出庭 2027-01-15（已安排、尚未发生）。以上均为指控，未判决。未发现新的法律进展。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-02"
     },
     "67eb6e670ff3cf0ee3b0d52388c42c9bae05c0ee339e76382c3325e1c3d1c7fd": {
       "case_id": "lead-e8cbeb3b8a361208",
@@ -1529,7 +1529,7 @@
       "summary": "明报12月22日报道，周日（12月20日）大批民众在皇后区出席烛光悼念会；CBS New York 12月20日也有报道，并重复已知法律事实。该守夜已在登记册中（amNY），属重复报道，无新的法律进展。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2027-01-02"
     },
     "5e237fbb982479ee92db30efeb5dabaea27390137c067c72f13023e1f381a050": {
       "case_id": "2026-017",
@@ -2048,10 +2048,10 @@
       "case_id": "lead-4db572dc70902114",
       "event_date": "2026-11-30",
       "event_key": "police-identify-victims-cause-undisclosed-2026-11-30",
-      "summary": "世界新闻网（2026-12-02）称，11月27日纳苏郡警方到 Levittown 一处住宅，发现44岁 Yan Lin 和10岁 Grace Lin 已死亡。警方11月30日公布身份，凶杀组负责调查，但未公布死因和死亡性质，称对公众无威胁。报道称母女为“华裔”。是否属暴力致死、是否属家庭案件，目前均无法确认。",
-      "signature": "e2e379c0ded24254480482b379b1545b5b761411e4e2f8bcf05df68aff589c0d",
+      "summary": "本期未发现新进展。纳苏郡警方和本地媒体仍称，两人11月27日在 Sugar Maple Road 住宅被发现死亡，凶杀组调查中，称为孤立事件，对公众无威胁。死因和死亡性质仍未公布。新检索到的报道只是重复已知事实。",
+      "signature": "bc952e5d425a302f6942b63e0cfafa94e236b5fc38e690851f9048c66e7e7121",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28"
+      "last_seen": "2027-01-02"
     },
     "633b247e92a10a502e3b34e5d87ffbe76590d8461ea944005e6be6c840a3c0a0": {
       "case_id": "lead-519f41c4622918c1",
@@ -2255,10 +2255,10 @@
       "case_id": "2026-018",
       "event_date": "2026-12-28",
       "event_key": "medical-examiner-autopsy-homicide-2026-12-28",
-      "summary": "CBS San Francisco 和 Yahoo/Fox 2 重复报道12月28日法医办公室的尸检结果：死因为胸部枪伤，死亡方式为他杀（homicide，不是刑事认定）。报道称仍未宣布指控，当局仍在调查开枪者是否有正当防卫理由。与已登记的验尸事件重复，没有新的法律进展。",
-      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "summary": "ABC7（12月29日）和旧金山纪事报重复报道验尸结果：一枚子弹从左肩入胸，未穿出；死亡方式为他杀（homicide，不是刑事认定）。ABC7 称血液中检出大麻，但无法确定是否受影响。这些是验尸细节，已登记事件的重复报道，不是新的法律进展。报道称开枪者未被指控，检方仍在评估。",
+      "signature": "6de1cf3469154bf02430fd4cd6b1d11ea69f381bdf00012a5f24d5642793852d",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-02"
     },
     "66b9903a4f91c6ba6004dd6ef7fbb089ec06b407e4328e0f32a56eebf2bb3f7a": {
       "case_id": "2026-020",
@@ -2294,7 +2294,7 @@
       "summary": "CNN 的 Facebook 动态（2026-12-18）称，纽约市长、纽约州总检察长和康涅狄格州总检察长等人在布鲁克林出席了梁杰财的葬礼，其11岁儿子和兄弟姐妹到场，有人从中国等地赶来。这重复已知的葬礼事实，没有新的法律进展。仅见搜索摘要。",
       "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-02"
     },
     "feb1563d6b2a6bd9893137a2c96b857c5fef6dbf86f81e2c60a9ee67401498b5": {
       "case_id": "lead-021fda8b7f4464e0",
@@ -2417,10 +2417,10 @@
       "case_id": "lead-5beb9f1710f5b720",
       "event_date": "2026-10-20",
       "event_key": "long-beach-edward-kim-stabbing-2026-10-20",
-      "summary": "Korea Daily（10月26日）称，10月20日中午前后，Long Beach 一名39岁男子 Edward Kim 在与一男一女争执、互殴中被刺胸部身亡。警方以谋杀罪逮捕两名男女，保释金各200万美元。报道称他“推定为韩裔”，验尸官将其归类为“亚裔”。以上是该报说法，指控未经审判。",
-      "signature": "1da6c9eb700aeeaea64d58ee210e64a3ad11a93a0601d3236009ed54bd8bcf01",
+      "summary": "Long Beach 警方称，10月20日约12:58在 Linden Ave 100街区发生持刀伤人事件，一名男子送医后死亡，一男一女因涉嫌谋杀被捕，保释金各200万美元。LA 县验尸官确认死者为39岁的 Edward Kim，死因是胸部锐器伤。报道称案件将移交地方检察官审议是否起诉，目前未见起诉或庭审报道，所有指控均未经审判。",
+      "signature": "3fcd585005ab41d05fe7e49137136d951b5e994f08109981c83e7372f9200b34",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     "7fbb4921b8d054bcbaece701baeb7a405f2ef1f2ca6195d99c73301b80079890": {
       "case_id": "2026-020",
@@ -2466,6 +2466,114 @@
       "signature": "ff4ab6c5233fbc08f232f5e7d9b2ba2033afef57f22acc66d076b8c8edc33037",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01"
+    },
+    "950b18b9e515df7f974b4595b8b183639c19b850d18c5bbeac4167b178846d39": {
+      "case_id": "lead-feccd1ac9147ab59",
+      "event_date": "2024-12-23",
+      "event_key": "claremont-kyung-chang-attack-death-2024-12-23",
+      "summary": "Korea Daily 英文版（2024-12-30）称，82岁韩裔老人 Kyung Chang 于2024-11-01在 Claremont 遭熟人殴打，12月23日在养老机构去世。洛杉矶县验尸官认定死因为钝器头部创伤后遗症、死亡方式为他杀。该报称一名56岁男子被控谋杀未遂等罪名，未见后续指控。指控未经审判。",
+      "signature": "28ee88decca4f50cd3135c4ccd779da6c0fd15d8b352d765cc8535e382097312",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "c4b45c3b656acc2ff7b8309c8af5d18c212bee9596b557e3c87e522085406965": {
+      "case_id": "lead-856b72b8f4b06288",
+      "event_date": "2023-05-29",
+      "event_key": "anchorage-shnon-choi-shooting-2023-05-29",
+      "summary": "Korea Daily 英文版（2023-06-13）称，34岁的 Shnon Choi 于5月29日凌晨在 Anchorage 中枪身亡。警方称他与嫌疑人相识，争执升级后被枪杀。该报称两名嫌疑人于6月7日被捕，一人涉一级和二级谋杀，另一人涉毁灭证据。指控未经审判。",
+      "signature": "bbf0f5ddfcf9bdbc781e713c8272473af2f08020dc7d88987cbf9b8f69d41f62",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "1e25759dfb9919f7a21d0da5b4b093daff676e8f2e65de29d7e0950dd5d32cab": {
+      "case_id": "lead-22058ead7068489c",
+      "event_date": "2026-02-18",
+      "event_key": "san-antonio-lounge-shooting-korean-man-2026-02-18",
+      "summary": "Korea Daily（2026-02-23）称，2月18日凌晨，圣安东尼奥一家休闲酒吧外发生枪击，50岁韩裔男子 이경 等两人死亡。警方称2月20日已逮捕两名嫌疑人，被控死刑罪谋杀（capital murder）。动机仍在调查。指控未经审判。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "03458ca283161370eefada456822720b3c24cf468750f2f0f4ffcb6097becbc7": {
+      "case_id": "lead-546204b908ed1144",
+      "event_date": "2026-05-05",
+      "event_key": "carrollton-ktown-plaza-shooting-2026-05-05",
+      "summary": "Korea Daily（2026-05-06）称，5月5日上午，卡罗尔顿一处韩人商场内，一名韩裔业主在商业会面中开枪，致2名韩裔死亡、3人受伤。警方已逮捕嫌疑人，据称起因是租金拖欠等商业纠纷。指控未经审判。死者姓名未见。",
+      "signature": "851bb44c806937f215452c936fd88ae36e7641c967c2f5a726edd6176c54d422",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "524e5840351af4e8bcf22f894e1fb2b739593e04bf5ee9e2af3a14e0ee9b1c5f": {
+      "case_id": "lead-b20d348cb1e857df",
+      "event_date": "2026-09-14",
+      "event_key": "harris-county-jay-young-jung-suspects-arrested-2026-09",
+      "summary": "Korea Daily（2026-09-14、09-16）称，2025年7月15日，35岁韩裔男子 제이 영 정 在哈里斯县一家酒吧争执后驾车离开时被枪杀。该报称一名嫌疑人2026-09-12被捕、9月13日被起诉，另一嫌疑人9月14日被捕。指控未经审判。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "3900127308d0f22bf1843c10f76b3f80f838de4335cf13c5656a580009453ab8": {
+      "case_id": "2026-020",
+      "event_date": "",
+      "event_key": "da-charges-manifesto-claim-2026-12",
+      "summary": "YouTube 上一则新闻视频的标题和摘要称，旧金山检方已对嫌犯提出两项谋杀指控，并说嫌犯持有“宣言”。这是已登记指控之外的新细节，仅见视频摘要，需要追查新闻报道或检方原始声明核实。指控未经审判；动机未确认。",
+      "signature": "db235025a52368f462c413cc0fd11c315dd15d34ec288ab1b718ab132ae54547",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "4d960467ed49976d14c6dd8a392d57d77bbc3559d221a3afaa1f193e3a449b61": {
+      "case_id": "2026-016",
+      "event_date": "2027-01-12",
+      "event_key": "nyc-council-subway-crime-hearing-scheduled-2027-01-12",
+      "summary": "newyorknews.app 聚合页（12月21日）称，纽约市议会公共安全与交通委员会将于2027年1月12日上午10点举行地铁犯罪特别联合听证，议长 Julie Menin 称将就梁杰财遇害后的地铁暴力向市警提问。这是已安排、尚未举行的政策回应，不是刑事案件的法律进展；来源为聚合页，仅作线索，需核对 PIX11 或纽约邮报原文。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "c6913d209884f89affdfe61f34127a00a1c44e46bf3edfbfd146b2a9b48436f3": {
+      "case_id": "2026-017",
+      "event_date": "",
+      "event_key": "huxiu-feature-ashes-fundraiser-total-2026-12",
+      "summary": "虎嗅网专题提到黄少灵的骨灰寄放在法拉盛一家寺庙，并称她的募款已超过 86 万美元（约 1.5 万笔）。这是社区和筹款信息，不是刑事案件的新进展。金额与此前记录的 27 万、38 万、53.5 万、66 万美元是不同时间点的数字，仅为搜索摘要，需人工核对。",
+      "signature": "89e4c51fbfb557c10ad94bc5bf938e684b5b7811346d0fb3960a70dfdab1696b",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "147e3ed77691878c80b41850f8fa771e6ca41222638062602a405d92e2977e21": {
+      "case_id": "2026-018",
+      "event_date": "",
+      "event_key": "year-end-coverage-korea-daily-mission-local-2026-12",
+      "summary": "Korea Daily（12月30日）年度十大新闻提到她遇害。Mission Local（约1月1日）的年度最多阅读榜中，有关她的报道占据前十中的六篇。这些是年终回顾，没有新的法律进展，也没有新的逮捕或起诉。",
+      "signature": "232b407dc61717d663398edad16b39cf8ad39f68724720a672cfd6b499a290a7",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "57ac5ab016839abd6cae0477b51c1d44e262be92f329655c2733ed23d3368e98": {
+      "case_id": "P-2026-01",
+      "event_date": "",
+      "event_key": "worldjournal-three-cases-status-roundup-2027-01-02",
+      "summary": "世界日报（2027-01-02）综述三起华人命案（余金花、黄少靈、梁傑財）2027年的审理进度，称余金花案被告最高罪名已升为一级谋杀，他仍不认罪。报道还提到案发前一天的保释裁定。没有新的法律进展，也未给出新的庭期。检方指控未经审判证实。",
+      "signature": "15b4faa5efa18acfed3ff6f145e490109fd258901f88135ce7fdb320b912314b",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "51eb9b75eab31ecd31e9ec5eb56d26135fca2b63ac91dc84e439c3c437c611c0": {
+      "case_id": "lead-5f0cfc5bee84859f",
+      "event_date": "2026-12-16",
+      "event_key": "threat-text-reported-after-attack-2026-12-16",
+      "summary": "世界新闻网称，12月16日纽约华人美甲联合会探访店主时获悉，她当天早上收到陌生号码发来的短信，扬言到店内报复，她已报警。发信人身份不明，该报称涉案嫌疑人仍被羁押。此为来源陈述，未经核实，且早于本次搜索窗口。",
+      "signature": "d3ef47c1353b13d19e1371baef5503171794415ad4ca335f4d7fb5758a9604ba",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
+    "bbb2e70952514435419446973ea46d0ca7521722bf6a0c5d545fb9f8ffc0364c": {
+      "case_id": "lead-5f0cfc5bee84859f",
+      "event_date": "",
+      "event_key": "survived-assault-hate-crime-classified-2026-12",
+      "summary": "窗口内没有找到新的法律进展。曼哈顿地检称仍在寻求仇恨犯罪指控，未公布起诉书罪名。除此之外只是对已知事实（仇恨犯罪认定、12月8日提堂、保释金、嫌疑人未获释）的重复报道。",
+      "signature": "608f9224ad48e47932371515dfe43bb2f2b9cdab05453387859fd6ed8e61ea39",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
     }
   },
   "last_success": {
@@ -2484,34 +2592,35 @@
     "2026-001": "2026-12-16",
     "2026-002": "2026-12-16",
     "2026-004": "2026-12-16",
-    "2026-018": "2026-12-31",
+    "2026-018": "2027-01-02",
     "2026-C01": "2026-12-18",
-    "2026-C02": "2026-12-31",
-    "P-2026-01": "2026-12-31",
+    "2026-C02": "2027-01-02",
+    "P-2026-01": "2027-01-02",
     "2024-007": "2026-12-18",
     "2024-008": "2026-12-18",
     "2024-009": "2026-12-18",
     "2024-010": "2026-12-18",
     "2024-011": "2026-12-18",
-    "discovery-news": "2027-01-01",
-    "discovery-community": "2027-01-01",
-    "2026-016": "2026-12-31",
-    "discovery-social": "2027-01-01",
-    "2026-017": "2026-12-31",
+    "discovery-news": "2027-01-02",
+    "discovery-community": "2027-01-02",
+    "2026-016": "2027-01-02",
+    "discovery-social": "2027-01-02",
+    "2026-017": "2027-01-02",
     "lead-d178baee9c998f5c": "2026-12-22",
     "lead-e8cbeb3b8a361208": "2026-12-22",
     "lead-1c470898a4991165": "2026-12-21",
-    "lead-4db572dc70902114": "2027-01-01",
-    "2026-019": "2026-12-31",
-    "2026-020": "2026-12-31",
-    "lead-5f0cfc5bee84859f": "2027-01-01",
-    "lead-2cb89326a673b724": "2027-01-01",
+    "lead-4db572dc70902114": "2027-01-02",
+    "2026-019": "2027-01-02",
+    "2026-020": "2027-01-02",
+    "lead-5f0cfc5bee84859f": "2027-01-02",
+    "lead-2cb89326a673b724": "2027-01-02",
     "lead-37c13a84988313fd": "2026-12-29",
     "2024-006": "2027-01-01",
     "2026-006": "2027-01-01",
     "2026-007": "2027-01-01",
     "2026-011": "2027-01-01",
-    "lead-519f41c4622918c1": "2027-01-01"
+    "lead-519f41c4622918c1": "2027-01-01",
+    "lead-5beb9f1710f5b720": "2027-01-02"
   },
   "candidates": {
     "lead-6053663c2c805469": {
@@ -2646,9 +2755,10 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "来源称死者为华裔，但死因和死亡性质未公布，凶杀组介入也不等于已认定为他杀。若日后认定为家庭或亲密伴侣案件则应排除，需人工跟进。",
+      "scope_note": "死因和死亡性质未公布，无法确认是否属暴力致死，也不能把凶杀组介入当作凶杀认定。世界日报称邻居推测为母亲杀女后自杀，未获官方证实；若认定为家庭案件则应排除。华裔一说仅见于中文媒体，需人工确认。",
       "seed_urls": [
-        "https://www.worldjournal.com/wj/story/121381/9914832?from=wj_catelistnews&zh-cn="
+        "https://longisland.news12.com/2026/11/30/police-identify-10-year-old-girl-woman-as-2-people-found-dead-inside-levittown-home/5z5CGQy9gi0198ZIlG2nQV",
+        "https://www.worldjournal.com/wj/story/121390/9917097"
       ]
     },
     "lead-5aa17c1799d2282e": {
@@ -2699,9 +2809,9 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "受害人存活并已返工，此为伤害案件的法律进展，不属于死亡案件。族裔方面，律师和媒体称她是来自福州的中国移民，这是来源陈述。",
+      "scope_note": "受害人存活，属非致命伤害，不属于死亡案件。",
       "seed_urls": [
-        "https://www.worldjournal.com/wj/story/121390/9935735",
+        "https://www.singtaousa.com/2026/12/23/news/usa/nail-salon-attack-hate-crime/",
         "https://www.worldjournal.com/wj/story/121381/9940515"
       ]
     },
@@ -2739,9 +2849,76 @@
       "died": "",
       "heritage": "",
       "aliases": [],
-      "scope_note": "事发在美国、2021年之后，非亲密伴侣、非警方执法，属暴力致死。但来源只说“推定为韩裔”，验尸官只写“亚裔”，没有明确说明族裔，需人工核实。发表日期早于本次检索窗口，属延迟发现的线索。",
+      "scope_note": "事发在美国，时间在2021年之后，属暴力致死，无亲密伴侣、家庭或执法因素。但来源只称其“推定为韩裔”，验尸官仅写“亚裔”，没有来源明确说明族裔，需人工核实。",
       "seed_urls": [
-        "https://www.koreadaily.com/article/20261025202148561"
+        "https://www.longbeach.gov/police/press-releases/murder-arrests-and-investigation--100-block-of-linden-avenue/",
+        "https://mynewsla.com/life/2026/10/23/authorities-release-name-of-victim-fatally-stabbed-in-long-beach/"
+      ]
+    },
+    "lead-feccd1ac9147ab59": {
+      "id": "lead-feccd1ac9147ab59",
+      "name": "Kyung Chang（张京，82岁，英文名以来源为准）",
+      "place": "Claremont, CA",
+      "incident": "2024-11-01",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "事发日期在2021-01-01之后，来源称受害者为 Korean-American，且死亡方式为他杀，符合范围。但来源只称双方是“熟人”，没有说明关系和动机，嫌疑人与受害者同姓，需人工排除亲属或家庭暴力。窗口内没有新进展，属旧案线索；原文发表于2024-12-30。",
+      "seed_urls": [
+        "https://en.koreadaily.com/elderly-korean-american-man-dies-following-brutal-attack-suspect-arrested/"
+      ]
+    },
+    "lead-856b72b8f4b06288": {
+      "id": "lead-856b72b8f4b06288",
+      "name": "Shnon Choi（34岁）",
+      "place": "Anchorage, AK",
+      "incident": "2023-05-29",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "事发日期在范围内且为暴力致死，但来源只称他“被认为是韩裔”，没有明确的族裔表述，需查找明确说明族裔的来源。目前按未核实族裔的线索处理。后续庭审和判决未查。",
+      "seed_urls": [
+        "https://en.koreadaily.com/a-man-believed-to-be-korean-american-shot-to-death-in-alaska/"
+      ]
+    },
+    "lead-22058ead7068489c": {
+      "id": "lead-22058ead7068489c",
+      "name": "이경（50岁，男）",
+      "place": "San Antonio, TX",
+      "incident": "2026-02-18",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "2026年在美国发生的暴力致死，该报称死者为韩裔（한인），与动机无关。英文姓名拼写、与嫌疑人的关系及后续进展未见，需人工核实。",
+      "seed_urls": [
+        "https://www.koreadaily.com/article/20260222193255807"
+      ]
+    },
+    "lead-546204b908ed1144": {
+      "id": "lead-546204b908ed1144",
+      "name": "未具名韩裔男子（Carrollton 购物中心枪击，2名死者之一）",
+      "place": "Carrollton, TX",
+      "incident": "2026-05-05",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "2026年在美国发生的暴力致死，死者被该报称为韩裔，与动机无关。共有2名死者，姓名未见，按规则应每名死者单独建档；需人工补充姓名并拆分。",
+      "seed_urls": [
+        "https://www.koreadaily.com/article/20260505221512913"
+      ]
+    },
+    "lead-b20d348cb1e857df": {
+      "id": "lead-b20d348cb1e857df",
+      "name": "제이 영 정（Jay Young Jung，35岁）",
+      "place": "Harris County, TX",
+      "incident": "2025-07-15",
+      "died": "",
+      "heritage": "",
+      "aliases": [],
+      "scope_note": "2025年的事件，发生在2021-01-01之后，由暴力致死，该报称死者为韩裔。英文姓名拼写和案件是否已在登记库中，需人工核实。",
+      "seed_urls": [
+        "https://www.koreadaily.com/article/20260914203508234",
+        "https://www.koreadaily.com/article/20260916223313099"
       ]
     }
   }
